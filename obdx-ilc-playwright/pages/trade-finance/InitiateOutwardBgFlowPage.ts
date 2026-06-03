@@ -113,15 +113,20 @@ export class InitiateOutwardBgFlowPage {
 
   // ────────────────────────────────────────────────────────────────────────
   // Tab 2 — Commitment Details
+  // Live IDs rescraped 2026-05-29 — Customer Reference Number was renamed
+  // to ContractReferenceNumber, Undertaking Amount is now a semantic kebab-
+  // case id (undertaking-amount), and Charges/Governing Law/Demand Indicator
+  // got new numeric suffixes. Loose substring matches updated to cover both.
   // ────────────────────────────────────────────────────────────────────────
-  private readonly customerReferenceNumberInput = this.page.getByRole('textbox', { name: /Customer Reference Number/i }).first()
-                                              .or(this.page.locator('input[id*="CustomerReferenceNumber"][id$="|input"]').first());
-  private readonly guaranteeCurrencyDropdown = this.page.getByRole('combobox', { name: /Currency/i }).first()
-                                              .or(this.page.locator('oj-select-one[id*="Currency" i]').first());
-  private readonly guaranteeAmountInput      = this.page.getByRole('textbox', { name: /Undertaking Amount|Guarantee Amount/i }).first()
-                                              .or(this.page.locator('input[id*="UndertakingAmount"][id$="|input"]').first());
+  private readonly customerReferenceNumberInput = this.page.getByRole('textbox', { name: /Customer Reference Number|Contract Reference Number/i }).first()
+                                              .or(this.page.locator('input[id*="ContractReferenceNumber"][id$="|input"], input[id*="CustomerReferenceNumber"][id$="|input"]').first());
+  private readonly guaranteeCurrencyDropdown = this.page.locator('#undertaking-amount_currency, oj-select-one[id="undertaking-amount_currency"]').first()
+                                              .or(this.page.getByRole('combobox', { name: /Currency/i }).first());
+  private readonly guaranteeAmountInput      = this.page.locator('input[id="undertaking-amount|input"]').first()
+                                              .or(this.page.locator('input[id*="UndertakingAmount"][id$="|input"]').first())
+                                              .or(this.page.getByRole('textbox', { name: /Undertaking Amount|Guarantee Amount/i }).first());
   private readonly additionalAmountInfoInput = this.page.getByRole('textbox', { name: /Additional Amount Information/i }).first()
-                                              .or(this.page.locator('textarea[id*="AdditionalAmount"]').first());
+                                              .or(this.page.locator('textarea[id*="AdditionalAmount"], textarea[id*="Narrative"]').first());
   private readonly effectiveDateInput       = this.page.getByRole('textbox', { name: /Effective Date/i }).first()
                                               .or(this.page.locator('input[id*="EffectiveDate"][id$="|input"]').first());
   private readonly transferIndicatorToggle  = this.page.getByRole('radiogroup', { name: /Transfer Indicator/i });
@@ -132,7 +137,7 @@ export class InitiateOutwardBgFlowPage {
   private readonly chargesInput             = this.page.getByRole('textbox', { name: /^Charges$|71D Charges/i }).first()
                                               .or(this.page.locator('textarea[id*="Charges" i]').first());
   private readonly governingLawInput        = this.page.getByRole('textbox', { name: /Governing Law/i }).first()
-                                              .or(this.page.locator('textarea[id*="GoverningLaw"]').first());
+                                              .or(this.page.locator('textarea[id*="GoverningLaw"], input[id*="GoverningLaw"][id$="|input"]').first());
   private readonly demandIndicatorDropdown  = this.page.getByRole('combobox', { name: /Demand Indicator/i }).first()
                                               .or(this.page.locator('oj-select-one[id*="DemandIndicator" i]').first());
 
@@ -158,7 +163,7 @@ export class InitiateOutwardBgFlowPage {
                                               .or(this.page.locator('input[id*="ClosureDate"][id$="|input"]').first());
   private readonly autoExtensionRequiredToggle = this.page.getByRole('radiogroup', { name: /Automatic Extension Required/i });
   private readonly autoExtensionPeriodDropdown = this.page.getByRole('combobox', { name: /Auto.*Extension.*Period|^Period$/i }).first()
-                                              .or(this.page.locator('oj-select-one[id*="AutoExtensionPeriod" i]').first());
+                                              .or(this.page.locator('oj-select-one[id*="AutomaticExtensionPeriod" i]').first());
   private readonly autoExtensionDetailsInput  = this.page.getByRole('textbox', { name: /Auto.*Extension.*Details|^Details$/i }).first()
                                               .or(this.page.locator('input[id*="AutoExtensionDetails"][id$="|input"]').first());
   private readonly autoExtensionNotificationInput = this.page.getByRole('textbox', { name: /Notification Period|Notification Days/i }).first()
@@ -243,6 +248,42 @@ export class InitiateOutwardBgFlowPage {
   async startNewBg(): Promise<void> {
     await this.initiateOutwardGuaranteeButton.click();
     await this.wait.shortPause(1500);
+    await this.dismissAutoSavePromptsIfAny();
+  }
+
+  /**
+   * Prior aborted runs leave auto-saved drafts. The AUT surfaces them in
+   * two different UI variants depending on timing:
+   *   1. Modal "Auto Save Draft Exists" with Yes/No buttons — fires
+   *      immediately on form open.
+   *   2. Inline alert "Your application … was auto saved …" with a
+   *      "Click to Proceed" link + Close button — fires on the next
+   *      auto-save tick.
+   * Both block the radio buttons on Tab 1. This helper dismisses
+   * whichever (or both) is present; safe to call when neither is.
+   */
+  async dismissAutoSavePromptsIfAny(): Promise<void> {
+    // Variant 1: modal
+    const modal = this.page.getByRole('dialog', { name: /Auto Save Draft Exists/i });
+    if (await modal.isVisible({ timeout: 2000 }).catch(() => false)) {
+      const noBtn = modal.getByRole('button', { name: /^No$/i }).first();
+      if (await noBtn.isVisible({ timeout: 1000 }).catch(() => false)) {
+        await noBtn.click();
+        await this.wait.shortPause(1200);
+      }
+    }
+    // Variant 2: inline banner. Match the banner by its heading text,
+    // then click its sibling Close button.
+    const banner = this.page.getByRole('alert').filter({
+      hasText: /auto saved.*resume your application/i,
+    }).first();
+    if (await banner.isVisible({ timeout: 1500 }).catch(() => false)) {
+      const closeBtn = banner.getByRole('button', { name: /^Close$/i }).first();
+      if (await closeBtn.isVisible({ timeout: 1000 }).catch(() => false)) {
+        await closeBtn.click();
+        await this.wait.shortPause(800);
+      }
+    }
   }
 
   async openTemplatesTab(): Promise<void> {
@@ -605,7 +646,7 @@ export class InitiateOutwardBgFlowPage {
     finalExpiryDate?: string;
   }): Promise<void> {
     if (d.period) {
-      const sel = 'oj-select-one[id*="AutoExtensionPeriod" i]';
+      const sel = 'oj-select-one[id*="AutomaticExtensionPeriod" i]';
       if (await this.page.locator(sel).count() > 0) {
         await this.oj.ojSelectWithSearch(sel, d.period, d.period);
       } else if (await this.autoExtensionPeriodDropdown.count() > 0) {
@@ -757,17 +798,51 @@ export class InitiateOutwardBgFlowPage {
   // Tab 9 — Attachments / Submit
   // ════════════════════════════════════════════════════════════════════════
 
-  async attachFile(filePath: string): Promise<void> {
+  async attachFile(filePath: string | string[]): Promise<void> {
+    const files = Array.isArray(filePath) ? filePath : [filePath];
     if (await this.fileInput.count() > 0) {
-      await this.fileInput.setInputFiles(filePath);
+      await this.fileInput.setInputFiles(files);
     } else {
       await this.fileUploadButton.scrollIntoViewIfNeeded();
       const chooserPromise = this.page.waitForEvent('filechooser', { timeout: 10000 });
       await this.fileUploadButton.click();
       const chooser = await chooserPromise;
-      await chooser.setFiles(filePath);
+      await chooser.setFiles(files);
     }
     await this.wait.shortPause(1200);
+  }
+
+  /**
+   * Read the names of attachment rows currently visible in the file list
+   * after upload. Used by TC-IOBG-046 to assert that multiple files were
+   * accepted.
+   */
+  async getAttachmentRowFilenames(): Promise<string[]> {
+    return this.page.evaluate(() => {
+      // OBDX renders each accepted file as a row inside the Attachments
+      // panel; the file name shows as text within the row. Collect every
+      // text node that ends in .pdf/.png/.jpeg/.exe etc.
+      const candidates = Array.from(document.querySelectorAll('span, td, div'))
+        .map(el => (el.textContent || '').trim())
+        .filter(t => /\.(pdf|png|jpe?g|exe|doc|docx)$/i.test(t) && t.length < 80);
+      return Array.from(new Set(candidates));
+    });
+  }
+
+  /**
+   * Returns whether the AUT showed an error after attempting to attach an
+   * unsupported file type. Used by TC-IOBG-N04. Matches any of the known
+   * OBDX phrasings ("Only files of type", "not allowed", "Invalid file
+   * format").
+   */
+  async getUnsupportedFileError(): Promise<string | null> {
+    const alert = this.page.getByRole('alert').filter({
+      hasText: /not allowed|invalid file|only files of type|unsupported|file type/i,
+    }).first();
+    if (await alert.isVisible({ timeout: 4000 }).catch(() => false)) {
+      return (await alert.textContent())?.trim() || null;
+    }
+    return null;
   }
 
   async setSaveAsTemplate(name: string, accessType: 'Private' | 'Public' = 'Private'): Promise<void> {
@@ -851,7 +926,119 @@ export class InitiateOutwardBgFlowPage {
   }
 
   async assertCollateralExceedsError(): Promise<void> {
-    await this.assertVisibleError(/Total Linkage Amount cannot exceed Undertaking Amount/i,
-                                   /Contribution.*exceed/i);
+    // Live AUT (scraped 2026-05-25): the canonical phrasing is
+    // "Contribution Amount cannot be more than Collateral Amount".
+    // Keep the older variants as fallbacks for older builds.
+    await this.assertVisibleError(
+      /Contribution Amount cannot be more than Collateral Amount/i,
+      /Total Linkage Amount cannot exceed Undertaking Amount/i,
+      /Contribution.*exceed/i
+    );
+  }
+
+  // ════════════════════════════════════════════════════════════════════════
+  // Tab 7 — Linkages: firm scraped locators (2026-05-25)
+  // ════════════════════════════════════════════════════════════════════════
+
+  private readonly collateralTable = this.page.locator('#CollateralLinkages401204, #collateral_table').first();
+  private readonly depositLinkagesTable = this.page.locator('#Linkages436302, #linkages_table').first();
+  private readonly addCollateralLinkageLink = this.page.getByRole('link', { name: /Click here to add Collateral Linkage/i }).first()
+                                              .or(this.page.locator('a.form-button-link', { hasText: /Add Account/i }).first());
+  private readonly addDepositLinkageLink = this.page.getByRole('link', { name: /Click here to add deposit linkage/i }).first()
+                                              .or(this.page.locator('a.form-button-link', { hasText: /Add Account/i }).nth(1));
+
+  /** Add a deposit row by clicking the "Click here to add deposit linkage" link. */
+  async clickAddDepositLinkageLink(): Promise<void> {
+    await this.addDepositLinkageLink.scrollIntoViewIfNeeded();
+    await this.addDepositLinkageLink.click();
+    await this.wait.shortPause(800);
+  }
+
+  /** Add a collateral row by clicking the "Click here to add Collateral Linkage" link. */
+  async clickAddCollateralLinkageLink(): Promise<void> {
+    await this.addCollateralLinkageLink.scrollIntoViewIfNeeded();
+    await this.addCollateralLinkageLink.click();
+    await this.wait.shortPause(800);
+  }
+
+  async getDepositRowCount(): Promise<number> {
+    return await this.depositLinkagesTable.locator('tbody tr').count();
+  }
+
+  async getCollateralRowCount(): Promise<number> {
+    return await this.collateralTable.locator('tbody tr').count();
+  }
+
+  /** Set Contribution Amount on the first collateral row (used by TC-IOBG-N03). */
+  async setCollateralContributionAmount(amount: string): Promise<void> {
+    const row = this.collateralTable.locator('tbody tr').first();
+    const input = row.locator('input[id="amount-check|input"], input[placeholder="€0.00"]').first();
+    await this.oj.ojFillLocator(input, amount);
+  }
+
+  // ════════════════════════════════════════════════════════════════════════
+  // Tab 4 — Liability Schedule sub-form: firm scraped locators (2026-05-25)
+  // ════════════════════════════════════════════════════════════════════════
+
+  private readonly liabilityChangeBasisRadio = this.page.locator('#LiabilityChangeBasis2629003')
+                                                .or(this.page.getByRole('radiogroup', { name: /Liability Change Basis|Change Basis/i }));
+  private readonly liabilityUnitDropdown   = this.page.locator('#Unit3772942')
+                                                .or(this.page.getByRole('combobox', { name: /^Unit$/i }).first());
+  private readonly liabilityFrequencyInput = this.page.locator('#Frequency6242365 input, oj-input-text[id="Frequency6242365"] input').first()
+                                                .or(this.page.getByRole('textbox', { name: /^Frequency$/i }).first());
+  private readonly liabilityAmountRadio    = this.page.locator('#Amount6655861')
+                                                .or(this.page.getByRole('radiogroup', { name: /^Amount$/i }).first());
+  private readonly liabilityPercentageInput = this.page.locator('#Percentage4626664 input, oj-input-number[id="Percentage4626664"] input').first()
+                                                .or(this.page.getByRole('textbox', { name: /^Percentage$/i }).first());
+  private readonly liabilityTypeRadio      = this.page.locator('#LiabilityType9691970')
+                                                .or(this.page.getByRole('radiogroup', { name: /Liability Type/i }).first());
+  private readonly getLiabilityScheduleButton = this.page.getByRole('button', { name: /Get Schedule/i }).first();
+
+  async setLiabilityChangeBasis(value: 'Event Base' | 'Time Base'): Promise<void> {
+    await this.liabilityChangeBasisRadio.scrollIntoViewIfNeeded();
+    await this.liabilityChangeBasisRadio.getByText(new RegExp(`^${value}$`, 'i')).first().click();
+    await this.wait.shortPause(300);
+  }
+
+  async setLiabilityUnit(value: 'Yearly' | 'Half yearly' | 'Quarterly' | 'Monthly'): Promise<void> {
+    if (await this.page.locator('#Unit3772942').count() > 0) {
+      await this.oj.ojSelectWithSearch('#Unit3772942', value, value);
+    } else if (await this.liabilityUnitDropdown.count() > 0) {
+      await this.liabilityUnitDropdown.click();
+      await this.page.locator('li[role="option"], .oj-listbox-result-label').filter({ hasText: value }).first().click();
+    }
+    await this.wait.shortPause(300);
+  }
+
+  async setLiabilityFrequency(text: string): Promise<void> {
+    if (await this.liabilityFrequencyInput.count() > 0) {
+      await this.oj.ojFillLocator(this.liabilityFrequencyInput, text);
+    }
+  }
+
+  async setLiabilityAmountBasis(value: 'In Percentage' | 'In Value'): Promise<void> {
+    await this.liabilityAmountRadio.scrollIntoViewIfNeeded();
+    await this.liabilityAmountRadio.getByText(new RegExp(`^${value}$`, 'i')).first().click();
+    await this.wait.shortPause(300);
+  }
+
+  async setLiabilityPercentage(text: string): Promise<void> {
+    if (await this.liabilityPercentageInput.count() > 0) {
+      await this.oj.ojFillLocator(this.liabilityPercentageInput, text);
+    }
+  }
+
+  async setLiabilityType(value: 'Increase' | 'Decrease' | 'Both'): Promise<void> {
+    await this.liabilityTypeRadio.scrollIntoViewIfNeeded();
+    await this.liabilityTypeRadio.getByText(new RegExp(`^${value}$`, 'i')).first().click();
+    await this.wait.shortPause(300);
+  }
+
+  async clickGetLiabilitySchedule(): Promise<void> {
+    if (await this.getLiabilityScheduleButton.count() > 0) {
+      await this.getLiabilityScheduleButton.scrollIntoViewIfNeeded();
+      await this.getLiabilityScheduleButton.click();
+      await this.wait.shortPause(800);
+    }
   }
 }

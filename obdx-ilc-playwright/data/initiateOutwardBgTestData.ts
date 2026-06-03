@@ -44,7 +44,7 @@ export const INITIATE_OUTWARD_BG_TEST_DATA = {
   instructingPartyName: 'OBL Pakistan',
   instructingPartyAddress: 'Karachi',
   instructingPartyCountry: 'Pakistan',
-  beneficiaryNameExisting: 'MARKS AND SPENCER',
+  beneficiaryNameExisting: 'Shehzad',
   beneficiaryNameNew: 'MARKS AND SPENCER PLC',
   beneficiaryAddress1: '100 Baker Street',
   beneficiaryCountry: 'United Kingdom',
@@ -99,6 +99,9 @@ export const INITIATE_OUTWARD_BG_TEST_DATA = {
 
   // ── Tab 9 — Attachments ────────────────────────────────────────────────
   fileName: 'outward_bg_supporting.pdf',
+  // For TC-IOBG-046 (Multiple attachments). All three PDFs are checked in
+  // under fixtures/attachments/ (2026-06-01).
+  fileNames: ['outward_bg_supporting.pdf', 'outward_bg_supporting_2.pdf', 'outward_bg_supporting_3.pdf'],
   fileNameOversize: 'outward_bg_oversize.pdf',
   fileNameUnsupported: 'outward_bg.exe',
   templateAccessType: 'Private' as 'Private' | 'Public',

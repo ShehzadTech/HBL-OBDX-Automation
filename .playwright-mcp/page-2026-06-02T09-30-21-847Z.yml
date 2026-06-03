@@ -1,0 +1,384 @@
+- generic [ref=e1]:
+  - generic [ref=e93]:
+    - link "Skip to main content" [ref=e674] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e95]:
+      - banner [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - generic "Toggle Menu" [ref=e675]:
+                - button "Open Menu" [active] [ref=e676] [cursor=pointer]:
+                  - generic [ref=e104]: 
+              - link "Open Dashboard" [ref=e677] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e678]
+            - generic "Search Transaction" [ref=e679]:
+              - generic [ref=e113]: 
+              - combobox "Search Transaction" [ref=e680]:
+                - textbox "Search Transaction" [ref=e681]:
+                  - /placeholder: Search
+            - generic [ref=e116]:
+              - generic "99+" [ref=e682]:
+                - button "99+" [ref=e683] [cursor=pointer]:
+                  - generic [ref=e122]:
+                    - text: 
+                    - generic [ref=e123]: 99+
+              - button "corpmaker2" [ref=e684] [cursor=pointer]:
+                - generic [ref=e127]:
+                  - img "corpmaker2" [ref=e685]:
+                    - generic [ref=e132]: CM
+                  - text:  
+          - generic [ref=e137]:
+            - generic "Back" [ref=e688]:
+              - button "Back" [ref=e689] [cursor=pointer]:
+                - generic [ref=e690]:
+                  - generic [ref=e692]: 
+                  - generic [ref=e693]: Back
+            - generic [ref=e138]:
+              - heading "Modify Bill" [level=1] [ref=e694]
+              - generic [ref=e695]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e148]:
+        - generic [ref=e716]:
+          - generic [ref=e725]:
+            - generic [ref=e727]:
+              - generic [ref=e729]:
+                - generic [ref=e732]: Related Party
+                - combobox "Related Party" [ref=e733]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW
+              - generic [ref=e735] [cursor=pointer]: 
+            - link "Search" [ref=e739] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e740]: 
+          - generic [ref=e743]:
+            - generic [ref=e746]:
+              - generic [ref=e747]:
+                - generic [ref=e749]: 26 Record(s)
+                - generic [ref=e751]:
+                  - button "Filters" [ref=e753] [cursor=pointer]:
+                    - generic [ref=e754]:
+                      - generic [ref=e756]: 
+                      - generic [ref=e757]: Filters
+                  - button "Download" [ref=e759] [cursor=pointer]:
+                    - generic [ref=e760]:
+                      - generic [ref=e761]: 
+                      - generic [ref=e762]: Download
+                      - generic [ref=e763]: 
+                  - button "Manage Columns" [ref=e765] [cursor=pointer]:
+                    - generic [ref=e766]:
+                      - generic [ref=e768]: 
+                      - generic [ref=e769]: Manage Columns
+              - generic [ref=e771]:
+                - generic [ref=e772]:
+                  - generic [ref=e775]: Filter
+                  - textbox "Filter" [ref=e776]:
+                    - /placeholder: ""
+                - generic [ref=e778] [cursor=pointer]: 
+              - generic "List of Export Bills" [ref=e779]:
+                - application "List of Export Bills" [ref=e781]:
+                  - rowgroup [ref=e790]:
+                    - row "Bill Reference Number Exporter Name Importer Name Released Against Transaction Date Bill Amount Equivalent Amount" [ref=e791]:
+                      - columnheader "Bill Reference Number" [ref=e792]:
+                        - generic [ref=e793]:
+                          - generic [ref=e794]: Bill Reference Number
+                          - generic [ref=e796]: 
+                      - columnheader "Exporter Name" [ref=e797]:
+                        - generic [ref=e798]:
+                          - generic [ref=e799]: Exporter Name
+                          - generic [ref=e801]: 
+                      - columnheader "Importer Name" [ref=e802]:
+                        - generic [ref=e803]:
+                          - generic [ref=e804]: Importer Name
+                          - generic [ref=e806]: 
+                      - columnheader "Released Against" [ref=e807]:
+                        - generic [ref=e808]:
+                          - generic [ref=e809]: Released Against
+                          - generic [ref=e811]: 
+                      - columnheader "Transaction Date" [ref=e812]:
+                        - generic [ref=e813]:
+                          - generic [ref=e814]: Transaction Date
+                          - generic [ref=e816]: 
+                      - columnheader "Bill Amount" [ref=e817]:
+                        - generic [ref=e818]:
+                          - generic [ref=e819]: Bill Amount
+                          - generic [ref=e821]: 
+                      - columnheader "Equivalent Amount" [ref=e822]:
+                        - generic [ref=e823]:
+                          - generic [ref=e824]: Equivalent Amount
+                          - generic [ref=e826]: 
+                  - rowgroup [ref=e827]:
+                    - row "PK2ISLA221108007 MARKS AND SPENCER GOODCARE PLC INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE 4/20/2022 £100.00 £100.00" [ref=e828]:
+                      - cell "PK2ISLA221108007" [ref=e829]:
+                        - link "PK2ISLA221108007" [ref=e834] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e835]
+                      - cell "GOODCARE PLC" [ref=e836]
+                      - cell "INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE" [ref=e837]
+                      - cell "4/20/2022" [ref=e838]:
+                        - generic [ref=e839]: 4/20/2022
+                      - cell "£100.00" [ref=e840]:
+                        - generic [ref=e841]: £100.00
+                      - cell "£100.00" [ref=e842]:
+                        - generic [ref=e843]: £100.00
+                    - row "PK2ISLA221108014 MARKS AND SPENCER GOODCARE PLC INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE 4/20/2022 £100.00 £100.00" [ref=e844]:
+                      - cell "PK2ISLA221108014" [ref=e845]:
+                        - link "PK2ISLA221108014" [ref=e850] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e851]
+                      - cell "GOODCARE PLC" [ref=e852]
+                      - cell "INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE" [ref=e853]
+                      - cell "4/20/2022" [ref=e854]:
+                        - generic [ref=e855]: 4/20/2022
+                      - cell "£100.00" [ref=e856]:
+                        - generic [ref=e857]: £100.00
+                      - cell "£100.00" [ref=e858]:
+                        - generic [ref=e859]: £100.00
+                    - row "PK2ISLA221108008 MARKS AND SPENCER GOODCARE PLC INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE 4/20/2022 £100.00 £100.00" [ref=e860]:
+                      - cell "PK2ISLA221108008" [ref=e861]:
+                        - link "PK2ISLA221108008" [ref=e866] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e867]
+                      - cell "GOODCARE PLC" [ref=e868]
+                      - cell "INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE" [ref=e869]
+                      - cell "4/20/2022" [ref=e870]:
+                        - generic [ref=e871]: 4/20/2022
+                      - cell "£100.00" [ref=e872]:
+                        - generic [ref=e873]: £100.00
+                      - cell "£100.00" [ref=e874]:
+                        - generic [ref=e875]: £100.00
+                    - row "PK2ISLA221108015 MARKS AND SPENCER GOODCARE PLC INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE 4/20/2022 £100.00 £100.00" [ref=e876]:
+                      - cell "PK2ISLA221108015" [ref=e877]:
+                        - link "PK2ISLA221108015" [ref=e882] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e883]
+                      - cell "GOODCARE PLC" [ref=e884]
+                      - cell "INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE" [ref=e885]
+                      - cell "4/20/2022" [ref=e886]:
+                        - generic [ref=e887]: 4/20/2022
+                      - cell "£100.00" [ref=e888]:
+                        - generic [ref=e889]: £100.00
+                      - cell "£100.00" [ref=e890]:
+                        - generic [ref=e891]: £100.00
+                    - row "PK2ISLA221108002 MARKS AND SPENCER GOODCARE PLC INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE 4/20/2022 £100.00 £100.00" [ref=e892]:
+                      - cell "PK2ISLA221108002" [ref=e893]:
+                        - link "PK2ISLA221108002" [ref=e898] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e899]
+                      - cell "GOODCARE PLC" [ref=e900]
+                      - cell "INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE" [ref=e901]
+                      - cell "4/20/2022" [ref=e902]:
+                        - generic [ref=e903]: 4/20/2022
+                      - cell "£100.00" [ref=e904]:
+                        - generic [ref=e905]: £100.00
+                      - cell "£100.00" [ref=e906]:
+                        - generic [ref=e907]: £100.00
+                    - row "PK2ISLA221108009 MARKS AND SPENCER GOODCARE PLC INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE 4/20/2022 £100.00 £100.00" [ref=e908]:
+                      - cell "PK2ISLA221108009" [ref=e909]:
+                        - link "PK2ISLA221108009" [ref=e914] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e915]
+                      - cell "GOODCARE PLC" [ref=e916]
+                      - cell "INCOMING CLEAN SIGHT BILLS UNDER LC ON ADVANCE" [ref=e917]
+                      - cell "4/20/2022" [ref=e918]:
+                        - generic [ref=e919]: 4/20/2022
+                      - cell "£100.00" [ref=e920]:
+                        - generic [ref=e921]: £100.00
+                      - cell "£100.00" [ref=e922]:
+                        - generic [ref=e923]: £100.00
+                    - row "PK2IUL1221106552 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 £100.00 £100.00" [ref=e924]:
+                      - cell "PK2IUL1221106552" [ref=e925]:
+                        - link "PK2IUL1221106552" [ref=e930] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e931]
+                      - cell "GOODCARE PLC" [ref=e932]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e933]
+                      - cell "4/20/2022" [ref=e934]:
+                        - generic [ref=e935]: 4/20/2022
+                      - cell "£100.00" [ref=e936]:
+                        - generic [ref=e937]: £100.00
+                      - cell "£100.00" [ref=e938]:
+                        - generic [ref=e939]: £100.00
+                    - row "PK2IUL1221106554 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 $10.00 £4.06" [ref=e940]:
+                      - cell "PK2IUL1221106554" [ref=e941]:
+                        - link "PK2IUL1221106554" [ref=e946] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e947]
+                      - cell "GOODCARE PLC" [ref=e948]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e949]
+                      - cell "4/20/2022" [ref=e950]:
+                        - generic [ref=e951]: 4/20/2022
+                      - cell "$10.00" [ref=e952]:
+                        - generic [ref=e953]: $10.00
+                      - cell "£4.06" [ref=e954]:
+                        - generic [ref=e955]: £4.06
+                    - row "PK2IUL1221106555 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 $10.00 £4.06" [ref=e956]:
+                      - cell "PK2IUL1221106555" [ref=e957]:
+                        - link "PK2IUL1221106555" [ref=e962] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e963]
+                      - cell "GOODCARE PLC" [ref=e964]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e965]
+                      - cell "4/20/2022" [ref=e966]:
+                        - generic [ref=e967]: 4/20/2022
+                      - cell "$10.00" [ref=e968]:
+                        - generic [ref=e969]: $10.00
+                      - cell "£4.06" [ref=e970]:
+                        - generic [ref=e971]: £4.06
+                    - row "PK2IUL1221106556 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 $1,000.00 £405.68" [ref=e972]:
+                      - cell "PK2IUL1221106556" [ref=e973]:
+                        - link "PK2IUL1221106556" [ref=e978] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e979]
+                      - cell "GOODCARE PLC" [ref=e980]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e981]
+                      - cell "4/20/2022" [ref=e982]:
+                        - generic [ref=e983]: 4/20/2022
+                      - cell "$1,000.00" [ref=e984]:
+                        - generic [ref=e985]: $1,000.00
+                      - cell "£405.68" [ref=e986]:
+                        - generic [ref=e987]: £405.68
+                    - row "PK2IUL1221106547 WELLS FARGO LA GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 £10.00 £10.00" [ref=e988]:
+                      - cell "PK2IUL1221106547" [ref=e989]:
+                        - link "PK2IUL1221106547" [ref=e994] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "WELLS FARGO LA" [ref=e995]
+                      - cell "GOODCARE PLC" [ref=e996]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e997]
+                      - cell "4/20/2022" [ref=e998]:
+                        - generic [ref=e999]: 4/20/2022
+                      - cell "£10.00" [ref=e1000]:
+                        - generic [ref=e1001]: £10.00
+                      - cell "£10.00" [ref=e1002]:
+                        - generic [ref=e1003]: £10.00
+                    - row "PK2IUL1221106544 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 $970.00 £393.51" [ref=e1004]:
+                      - cell "PK2IUL1221106544" [ref=e1005]:
+                        - link "PK2IUL1221106544" [ref=e1010] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e1011]
+                      - cell "GOODCARE PLC" [ref=e1012]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1013]
+                      - cell "4/20/2022" [ref=e1014]:
+                        - generic [ref=e1015]: 4/20/2022
+                      - cell "$970.00" [ref=e1016]:
+                        - generic [ref=e1017]: $970.00
+                      - cell "£393.51" [ref=e1018]:
+                        - generic [ref=e1019]: £393.51
+                    - row "PK2IUL1221106553 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 £100.00 £100.00" [ref=e1020]:
+                      - cell "PK2IUL1221106553" [ref=e1021]:
+                        - link "PK2IUL1221106553" [ref=e1026] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e1027]
+                      - cell "GOODCARE PLC" [ref=e1028]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1029]
+                      - cell "4/20/2022" [ref=e1030]:
+                        - generic [ref=e1031]: 4/20/2022
+                      - cell "£100.00" [ref=e1032]:
+                        - generic [ref=e1033]: £100.00
+                      - cell "£100.00" [ref=e1034]:
+                        - generic [ref=e1035]: £100.00
+                    - row "PK2IUL1221106540 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 $10.00 £4.06" [ref=e1036]:
+                      - cell "PK2IUL1221106540" [ref=e1037]:
+                        - link "PK2IUL1221106540" [ref=e1042] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e1043]
+                      - cell "GOODCARE PLC" [ref=e1044]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1045]
+                      - cell "4/20/2022" [ref=e1046]:
+                        - generic [ref=e1047]: 4/20/2022
+                      - cell "$10.00" [ref=e1048]:
+                        - generic [ref=e1049]: $10.00
+                      - cell "£4.06" [ref=e1050]:
+                        - generic [ref=e1051]: £4.06
+                    - row "PK2IUL1221106548 WELLS FARGO LA GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 £10.00 £10.00" [ref=e1052]:
+                      - cell "PK2IUL1221106548" [ref=e1053]:
+                        - link "PK2IUL1221106548" [ref=e1058] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "WELLS FARGO LA" [ref=e1059]
+                      - cell "GOODCARE PLC" [ref=e1060]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1061]
+                      - cell "4/20/2022" [ref=e1062]:
+                        - generic [ref=e1063]: 4/20/2022
+                      - cell "£10.00" [ref=e1064]:
+                        - generic [ref=e1065]: £10.00
+                      - cell "£10.00" [ref=e1066]:
+                        - generic [ref=e1067]: £10.00
+                    - row "PK2IUL1221106550 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 £1,000.00 £1,000.00" [ref=e1068]:
+                      - cell "PK2IUL1221106550" [ref=e1069]:
+                        - link "PK2IUL1221106550" [ref=e1074] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e1075]
+                      - cell "GOODCARE PLC" [ref=e1076]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1077]
+                      - cell "4/20/2022" [ref=e1078]:
+                        - generic [ref=e1079]: 4/20/2022
+                      - cell "£1,000.00" [ref=e1080]:
+                        - generic [ref=e1081]: £1,000.00
+                      - cell "£1,000.00" [ref=e1082]:
+                        - generic [ref=e1083]: £1,000.00
+                    - row "PK2IUL1221107006 CIF897194707606 GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 $10.00 £4.06" [ref=e1084]:
+                      - cell "PK2IUL1221107006" [ref=e1085]:
+                        - link "PK2IUL1221107006" [ref=e1090] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "CIF897194707606" [ref=e1091]
+                      - cell "GOODCARE PLC" [ref=e1092]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1093]
+                      - cell "4/20/2022" [ref=e1094]:
+                        - generic [ref=e1095]: 4/20/2022
+                      - cell "$10.00" [ref=e1096]:
+                        - generic [ref=e1097]: $10.00
+                      - cell "£4.06" [ref=e1098]:
+                        - generic [ref=e1099]: £4.06
+                    - row "PK2IUL1221106546 WELLS FARGO LA GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 £10.00 £10.00" [ref=e1100]:
+                      - cell "PK2IUL1221106546" [ref=e1101]:
+                        - link "PK2IUL1221106546" [ref=e1106] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "WELLS FARGO LA" [ref=e1107]
+                      - cell "GOODCARE PLC" [ref=e1108]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1109]
+                      - cell "4/20/2022" [ref=e1110]:
+                        - generic [ref=e1111]: 4/20/2022
+                      - cell "£10.00" [ref=e1112]:
+                        - generic [ref=e1113]: £10.00
+                      - cell "£10.00" [ref=e1114]:
+                        - generic [ref=e1115]: £10.00
+                    - row "PK2IUL1221106541 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 $10.00 £4.06" [ref=e1116]:
+                      - cell "PK2IUL1221106541" [ref=e1117]:
+                        - link "PK2IUL1221106541" [ref=e1122] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e1123]
+                      - cell "GOODCARE PLC" [ref=e1124]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1125]
+                      - cell "4/20/2022" [ref=e1126]:
+                        - generic [ref=e1127]: 4/20/2022
+                      - cell "$10.00" [ref=e1128]:
+                        - generic [ref=e1129]: $10.00
+                      - cell "£4.06" [ref=e1130]:
+                        - generic [ref=e1131]: £4.06
+                    - row "PK2IUL1221106543 MARKS AND SPENCER GOODCARE PLC INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE 4/20/2022 $970.00 £393.51" [ref=e1132]:
+                      - cell "PK2IUL1221106543" [ref=e1133]:
+                        - link "PK2IUL1221106543" [ref=e1138] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "MARKS AND SPENCER" [ref=e1139]
+                      - cell "GOODCARE PLC" [ref=e1140]
+                      - cell "INCOMING DOCUMENTARY USANCE BILLS UNDER LC ON ACCEPTANCE" [ref=e1141]
+                      - cell "4/20/2022" [ref=e1142]:
+                        - generic [ref=e1143]: 4/20/2022
+                      - cell "$970.00" [ref=e1144]:
+                        - generic [ref=e1145]: $970.00
+                      - cell "£393.51" [ref=e1146]:
+                        - generic [ref=e1147]: £393.51
+                - status [ref=e1148]
+                - generic [ref=e1153]: Select Row
+            - generic [ref=e1160]:
+              - generic [ref=e1161]: Total Equivalent Outstanding Amount £3,416.76
+              - generic [ref=e1162]:
+                - generic [ref=e1164]:
+                  - generic [ref=e1165]: 
+                  - text: All authorized and on hold transactions are listed here. Others will be listed once approved. Please contact the bank for details.
+                - generic [ref=e1167]:
+                  - generic [ref=e1168]: 
+                  - text: Displayed Local currency amount is indicative and actual amount may differ.
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

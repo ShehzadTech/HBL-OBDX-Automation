@@ -1,0 +1,119 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e92]:
+    - link "Skip to main content" [ref=e674] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e94]:
+      - banner [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - generic "Toggle Menu" [ref=e675]:
+                - button "Open Menu" [ref=e676] [cursor=pointer]:
+                  - generic [ref=e103]: 
+              - link "Open Dashboard" [ref=e677] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e678]
+            - generic "Search Transaction" [ref=e679]:
+              - generic [ref=e112]: 
+              - combobox "Search Transaction" [ref=e680]:
+                - textbox "Search Transaction" [ref=e681]:
+                  - /placeholder: Search
+            - generic [ref=e115]:
+              - generic "99+" [ref=e682]:
+                - button "99+" [ref=e683] [cursor=pointer]:
+                  - generic [ref=e121]:
+                    - text: 
+                    - generic [ref=e122]: 99+
+              - button "corpmaker2" [ref=e684] [cursor=pointer]:
+                - generic [ref=e126]:
+                  - img "corpmaker2" [ref=e685]:
+                    - generic [ref=e131]: CM
+                  - text:  
+          - generic [ref=e136]:
+            - generic [ref=e686]:
+              - generic "Back" [ref=e688]:
+                - button "Back" [ref=e689] [cursor=pointer]:
+                  - generic [ref=e690]:
+                    - generic [ref=e692]: 
+                    - generic [ref=e693]: Back
+              - button "View Bill Details" [ref=e1171] [cursor=pointer]:
+                - generic [ref=e1173]: View Bill Details
+            - generic [ref=e137]:
+              - heading "Modify Bills" [level=1] [ref=e1174]
+              - generic [ref=e1291]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e147]:
+        - generic [ref=e1181]:
+          - generic [ref=e1185]:
+            - generic [ref=e1188]:
+              - generic [ref=e1192]: Party Name
+              - generic [ref=e1292]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW
+            - generic [ref=e1194]:
+              - generic [ref=e1199]: Export Bill Reference No.
+              - text: ILC34970438621SG-CLM001
+              - generic [ref=e1200]: Active
+            - generic [ref=e1202]:
+              - generic [ref=e1207]: Product Name
+              - text: INCOMING CLEAN SIGHT BILLS UNDER LC ON PAYMENT
+            - generic [ref=e1209]:
+              - generic [ref=e1214]: Outstanding Amount
+              - text: £40,000.00
+            - link "More Information" [ref=e1216] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e1217]:
+            - generic [ref=e1307]:
+              - text: 
+              - tablist "Initiate Screens" [ref=e1310]:
+                - tab " Discount" [ref=e1311] [cursor=pointer]:
+                  - generic [ref=e1312]: 
+                  - generic [ref=e1314]: Discount
+                - tab " Forex Deals" [ref=e1315] [cursor=pointer]:
+                  - generic [ref=e1316]: 
+                  - generic [ref=e1318]: Forex Deals
+                - tab " Attachments" [selected] [ref=e1319] [cursor=pointer]:
+                  - generic [ref=e1320]: 
+                  - generic [ref=e1322]: Attachments
+              - text: 
+            - generic [ref=e1324]:
+              - generic [ref=e1335]:
+                - heading "Attachments" [level=2] [ref=e1338]
+                - generic "Attachments" [ref=e1340]:
+                  - generic [ref=e1342]:
+                    - generic [ref=e1350]:
+                      - button "Add Files. Drag and Drop. Select or drop files here." [ref=e1352]:
+                        - generic [ref=e1353]:
+                          - generic [ref=e1354]: Drag and Drop
+                          - generic [ref=e1355]: Select or drop files here.
+                      - generic [ref=e1356]:
+                        - text: "File size should not be more than 5 MB. Supported files: .JPEG, .PNG, .DOC, .PDF, .TXT. Multiple files can be uploaded at a time."
+                        - text: The characters that are available to be used for Document name (alphanumeric, dot, underscore and space)
+                        - text: Please click on Upload to attach the documents.
+                    - generic [ref=e1359]:
+                      - group "Standard Instructions" [ref=e1361]:
+                        - generic [ref=e1364]:
+                          - text: 
+                          - checkbox "Standard Instructions" [ref=e1365]
+                      - link "Kindly go through all the Standard Instructions" [ref=e1368] [cursor=pointer]:
+                        - /url: "#"
+                    - generic [ref=e1372]:
+                      - generic [ref=e1375]: Special Instructions
+                      - textbox "Special Instructions" [ref=e1376]:
+                        - /placeholder: ""
+                    - generic [ref=e1386]:
+                      - group "I accept Terms and Conditions" [ref=e1388]:
+                        - generic [ref=e1391]:
+                          - text: 
+                          - checkbox "I accept Terms and Conditions" [ref=e1392]
+                      - link "I accept the Terms & Conditions" [ref=e1394] [cursor=pointer]:
+                        - /url: "#"
+              - generic [ref=e1395]:
+                - button "Submit" [disabled] [ref=e1397]:
+                  - generic [ref=e1399]: Submit
+                - button "Cancel" [ref=e1401] [cursor=pointer]:
+                  - generic [ref=e1403]: Cancel
+                - button "Back" [ref=e1405] [cursor=pointer]:
+                  - generic [ref=e1407]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

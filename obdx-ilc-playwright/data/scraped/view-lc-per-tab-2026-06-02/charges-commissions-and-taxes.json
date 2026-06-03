@@ -1,0 +1,66 @@
+{
+  "content": "Skip to main content 99+ CM CM Welcome, Corp Maker Last login 6/2/2026, 7:22 PM Settings Logout Back View Import Letter Of Credit GULKBERG II LAHORE PAKISTAN | LC Reference No.ILC34970496526SG Active Obdx Reference Number Product LC Amount$5,555.00 Date of Expiry7/30/2026 LC Details Attached Documents Amendments Bills Shipping Guarantee Linkages Charges, Commissions and Taxes SWIFT Messages Banks Assignment Transferred LC Charges, Commissions and Taxes ChargesAccount NoDescription of ChargesAmountSplit Amount Borne by YouSplit Amount Borne by Other PartyNo data to display.Select Row <td> <div data-bind=\"id:'chargesAcc_' + $parent.domUtil.incrementIdCount()\"><oj-bind-if test=\"[[$parent.mode() === 'VIEW']]\"><span data-bind=\"text:$context.row.account.displayValue,data-id:'Text_Description_of_Charges',id:'chargeDesc_' + $parent.domUtil.incrementIdCount()\"></span></oj-bind-if><oj-bind-if test=\"[[$parent.mode() === 'REVIEW']]\"><account-input :id=\"[['chargesAccSelect_' + $parent.domUtil.incrementIdCount()]]\" task-code=\"{{$parent.taskCode}}\" account=\"{{account.value}}\" read-only=\"[[true]]\" hide-label=\"[[true]]\"></account-input></oj-bind-if></div> </td> <td><span data-bind=\"text:$context.row.chargesForAmendment,data-id:'Text_Description_of_Charges',id:'chargeDesc_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency($context.row.amount.amount,$context.row.amount.currency),data-id:'Text_Amount',id:'chargesAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency($context.row.splitAmountYou,$context.row.amount.currency),data-id:'Text_Amount',id:'chargesAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency($context.row.splitAmountOther,$context.row.amount.currency),data-id:'Text_Amount',id:'chargesAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> CommissionsAccount NoDescription of CommissionsAmountSplit Amount Borne by YouSplit Amount Borne by Other PartyNo data to display.Select Row <td> <div data-bind=\"id:'chargesAcc_' + $parent.domUtil.incrementIdCount()\"><oj-bind-if test=\"[[$parent.mode() === 'REVIEW']]\"><account-input :id=\"[['commAccSelect_' + $parent.domUtil.incrementIdCount()]]\" task-code=\"{{$parent.taskCode}}\" account=\"{{account.value}}\" read-only=\"[[true]]\" hide-label=\"[[true]]\"></account-input></oj-bind-if><oj-bind-if test=\"[[$parent.mode() === 'EDIT' &amp;&amp; $parent.chargesAccountType &amp;&amp; $parent.balanceLoaded()]]\"><account-input :id=\"[['commAccSelect_' + $parent.domUtil.incrementIdCount()]]\" task-code=\"{{$parent.taskCode}}\" type=\"[['balance']]\" account=\"{{account.value}}\" read-only=\"[[false]]\" additional-details=\"{{additionalSelectedAccountDetails}}\" hide-label=\"[[true]]\"></account-input></oj-bind-if><oj-bind-if test=\"[[$parent.mode() === 'VIEW']]\"><span data-bind=\"text:$context.row.account.displayValue,data-id:'Text_Commission_Description',id:'account_' + $parent.domUtil.incrementIdCount()\"></span></oj-bind-if></div> </td> <td><span data-bind=\"text:$context.row.commitment,data-id:'Text_Commission_Description',id:'commDesc_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency($context.row.amount.amount,$context.row.amount.currency),data-id:'Text_Amount_115',id:'commAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency(splitAmountYou,amount.currency),data-id:'Text_Amount',id:'chargesAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency(splitAmountOther,amount.currency),data-id:'Text_Amount',id:'chargesAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$context.row.account.displayValue,data-id:'Text_Commission_Description_117',id:'commDesc_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$context.row.commitment,data-id:'Text_Commission_Description_117',id:'commDesc_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatDate($context.row.valueDate,'dateFormat'),data-id:'Text_Value_Date_118',id:'commDate_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$context.row.commission,data-id:'Text_Percentage_119',id:'commPercent_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency($context.row.amount.amount,$context.row.amount.currency),data-id:'Text_Amount_120',id:'commAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency($context.row.localCurrency.amount,$context.row.localCurrency.currency),data-id:'Text_Equivalent_Amount_121',id:'commLocalAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> TaxesAccount NoDescription of TaxesValue DateAmountEquivalent AmountNo data to display.Select Row <td><span data-bind=\"text:$context.row.account.displayValue,data-id:'Text_Tax_Description_109',id:'taxesDesc_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$context.row.ruleName,data-id:'Text_Tax_Description_109',id:'taxesDesc_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatDate($context.row.valueDate,'dateFormat'),data-id:'Text_Value_Date',id:'taxesDate_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency($context.row.amount.amount,$context.row.amount.currency),data-id:'Text_Amount_110',id:'taxesAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> <td><span data-bind=\"text:$parent.formatter.getDomFormatter.formatCurrency($context.row.localCurrency.amount,$context.row.localCurrency.currency),data-id:'Text_Equivalent_Amount_111',id:'taxesLocalAmt_' + $parent.domUtil.incrementIdCount()\"></span></td> Back Displayed Local currency amount is indicative and actual amount may differ. Amend Back to Back LCYou are going to amend a Back to Back LC Continue Cancel Amend Cancelled LCCancelled LC cannot be amended Ok Amend Closed LCThis LC was closed are you sure you want to reopen it Continue Cancel Initiate Tracer Tracer charges will be applicable Accept Cancel Session Expired Your session has expired. Please try again. Ok Password Combination The document is password protected. The password is the first four letters of your name in capital letters, followed by your date of birth in the DDMM format. Example, if your name is Roopa Lal and date of birth is 23-12-1980, then your password is ROOP2312 Password Combination The document is password protected. The password is the first four letters of your name in capital letters, followed by last 4 digits of your registered mobile number. Example, if your name is Roopa Lal and mobile number is 9812342312, then your password is ROOP2312 Password Combination The document is password protected. The password is the first two letters of your username in capital letters, followed by last 4 digits of your registered mobile number. Example, if your username is RoopaLal123 and mobile number is 9812342312, then your password is RO2312 Session Warning Your user session is expiring. If your session expires, all of your unsaved data will be lost. Would you like to stay connected? Stay Connected Logout LogoutAre you sure you want to Logout? Cancel Logout Warning You have reached to the screen size limit. Please expand the screen to access. JavaScript must be enabled in order for you to use the application. However, it seems JavaScript is either disabled or not supported by your browser. To use the application, enable JavaScript by changing your browser options, then try again. PreviousImport Letter of Cred",
+  "grids": [
+    {
+      "headers": [
+        "Account No",
+        "Description of Charges",
+        "Amount",
+        "Split Amount Borne by You",
+        "Split Amount Borne by Other Party"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "Account No",
+        "Description of Charges",
+        "Amount",
+        "Split Amount Borne by You",
+        "Split Amount Borne by Other Party"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "Account No",
+        "Description of Commissions",
+        "Amount",
+        "Split Amount Borne by You",
+        "Split Amount Borne by Other Party"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "Account No",
+        "Description of Commissions",
+        "Amount",
+        "Split Amount Borne by You",
+        "Split Amount Borne by Other Party"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "Account No",
+        "Description of Taxes",
+        "Value Date",
+        "Amount",
+        "Equivalent Amount"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "Account No",
+        "Description of Taxes",
+        "Value Date",
+        "Amount",
+        "Equivalent Amount"
+      ],
+      "rows": []
+    }
+  ],
+  "pairs": {}
+}

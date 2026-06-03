@@ -1,0 +1,186 @@
+- generic [active] [ref=e1]:
+  - complementary "Messages" [ref=e111]:
+    - generic [ref=e114]:
+      - generic [ref=e115]:
+        - text: 
+        - generic [ref=e116]: Access denied. User does not have permission to perform this action.
+      - generic "Close" [ref=e119]:
+        - button "Close" [ref=e120] [cursor=pointer]:
+          - generic [ref=e121]:
+            - generic [ref=e123]: 
+            - generic [ref=e125]: Close
+  - generic [ref=e128]:
+    - link "Skip to main content" [ref=e129] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e130]:
+      - banner [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - generic "Toggle Menu" [ref=e135]:
+                - button "Open Menu" [ref=e136] [cursor=pointer]:
+                  - generic [ref=e139]: 
+              - link "Open Dashboard" [ref=e141] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e142]
+            - generic "Search Transaction" [ref=e146]:
+              - generic [ref=e148]: 
+              - combobox "Search Transaction" [ref=e149]:
+                - textbox "Search Transaction" [ref=e150]:
+                  - /placeholder: Search
+            - generic [ref=e151]:
+              - generic "99+" [ref=e153]:
+                - button "99+" [ref=e154] [cursor=pointer]:
+                  - generic [ref=e157]:
+                    - text: 
+                    - generic [ref=e158]: 99+
+              - button "corpmaker2" [ref=e161] [cursor=pointer]:
+                - generic [ref=e162]:
+                  - img "corpmaker2" [ref=e164]:
+                    - generic [ref=e167]: CM
+                  - text:  
+          - generic [ref=e173]:
+            - heading "Overview" [level=1] [ref=e174]
+            - generic "Personalization Menu" [ref=e177]:
+              - button "Personalization Menu" [ref=e178] [cursor=pointer]:
+                - generic [ref=e179]:
+                  - generic [ref=e180]: Personalization Menu
+                  - generic [ref=e181]: 
+      - main [ref=e183]:
+        - generic [ref=e193]:
+          - generic [ref=e199]:
+            - generic [ref=e201]:
+              - generic:
+                - generic:
+                  - heading [level=2]
+            - generic [ref=e206]:
+              - link "Current & Savings 2 Total Accounts Specific Account Details Displaying page 1 of 2 filmStripCardPagingControl0Pagination Page 1 Page 2" [ref=e209] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e210]:
+                  - generic [ref=e212]:
+                    - heading "Current & Savings" [level=3] [ref=e213]
+                    - text: 2 Total Accounts
+                  - application "Specific Account Details Displaying page 1 of 2" [ref=e218]:
+                    - generic [ref=e222]:
+                      - generic [ref=e223]: MVR6,834,628,902.00
+                      - generic [ref=e224]: MVR (1 Accounts)
+                    - generic [ref=e225]: Displaying page 1 of 2
+                  - generic [ref=e229]:
+                    - status [ref=e230]: Page 1 content loaded
+                    - generic [ref=e231]: filmStripCardPagingControl0Pagination
+                    - region "filmStripCardPagingControl0Pagination" [ref=e232]:
+                      - generic [ref=e236]:
+                        - generic "Go To Page 1" [ref=e237]:
+                          - generic [ref=e238]: Page
+                          - generic [ref=e240]: "1"
+                        - link "Page 2" [ref=e241]:
+                          - /url: "#"
+                          - generic [ref=e242]: Page
+                          - generic [ref=e244]: "2"
+              - link "Term Deposits 5 Total Accounts Specific Account Details Displaying page 1 of 1" [ref=e247] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e248]:
+                  - generic [ref=e250]:
+                    - heading "Term Deposits" [level=3] [ref=e251]
+                    - text: 5 Total Accounts
+                  - application "Specific Account Details Displaying page 1 of 1" [ref=e256]:
+                    - generic [ref=e260]:
+                      - generic [ref=e261]: £137,079.00
+                      - generic [ref=e262]: GBP (5 Accounts)
+                    - generic [ref=e263]: Displaying page 1 of 1
+              - generic [ref=e266]:
+                - heading "Loans and Finances" [level=3] [ref=e269]
+                - generic [ref=e274]: You do not have any Loans
+              - heading "Accounts Summary" [level=2] [ref=e287]
+          - generic [ref=e295]:
+            - heading "Bulk File Upload" [level=2] [ref=e300]
+            - generic [ref=e305]:
+              - generic [ref=e308]:
+                - combobox "Identifier" [ref=e309]:
+                  - generic [ref=e313]: Identifier
+                  - generic [ref=e315]: 
+                - text: 
+                - generic [ref=e318]: Required
+              - generic [ref=e321]:
+                - generic [ref=e325]: Upload
+                - generic [ref=e327]:
+                  - button " Choose File"
+                  - generic [ref=e328] [cursor=pointer]:  Choose File
+            - button "Submit" [ref=e333] [cursor=pointer]:
+              - generic [ref=e335]: Submit
+          - generic [ref=e341]:
+            - heading "Quick Links" [level=2] [ref=e346]
+            - list [ref=e350]:
+              - listitem [ref=e351]:
+                - link "Make Payment" [ref=e352] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e353]: Make Payment
+              - listitem [ref=e354]:
+                - link "File Upload" [ref=e355] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e356]: File Upload
+              - listitem [ref=e357]:
+                - link "Uploaded Files Inquiry" [ref=e358] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e359]: Uploaded Files Inquiry
+          - generic [ref=e364]:
+            - heading "Transactions" [level=2] [ref=e369]
+            - generic [ref=e372]:
+              - generic [ref=e376]:
+                - text: 
+                - tablist "Transactions Pending For Action" [ref=e379]:
+                  - tab "Pending For Approval" [selected] [ref=e380] [cursor=pointer]:
+                    - generic [ref=e382]: Pending For Approval
+                  - tab "My Initiated List" [ref=e383] [cursor=pointer]:
+                    - generic [ref=e385]: My Initiated List
+                  - tab "Transaction Log" [ref=e386] [cursor=pointer]:
+                    - generic [ref=e388]: Transaction Log
+                  - tab "My Approved List" [ref=e389] [cursor=pointer]:
+                    - generic [ref=e391]: My Approved List
+                  - tab "Modification Requested" [ref=e392] [cursor=pointer]:
+                    - generic [ref=e394]: Modification Requested
+                - text: 
+              - generic [ref=e398]:
+                - generic [ref=e401]:
+                  - generic [ref=e402]: All
+                  - generic [ref=e405]: "0"
+                - generic [ref=e408]:
+                  - generic [ref=e409]: Financial
+                  - generic [ref=e412]: "0"
+                - generic [ref=e415]:
+                  - generic [ref=e416]: Non Financial
+                  - generic [ref=e419]: "0"
+                - generic [ref=e422]:
+                  - generic [ref=e423]: Urgent
+                  - generic [ref=e426]: "0"
+              - generic [ref=e427]:
+                - toolbar "Account type" [ref=e429]:
+                  - generic [ref=e430] [cursor=pointer]:
+                    - generic [ref=e433]: Financial
+                    - radio "Financial" [checked] [ref=e434]
+                  - generic [ref=e435] [cursor=pointer]:
+                    - generic [ref=e438]: Non Financial
+                    - radio "Non Financial" [ref=e439]
+                - generic [ref=e440]:
+                  - toolbar [ref=e441]:
+                    - generic [ref=e442] [cursor=pointer]:
+                      - generic [ref=e445]: 隷
+                      - radio "隷" [checked] [ref=e446]
+                    - generic [ref=e447] [cursor=pointer]:
+                      - generic [ref=e450]: 
+                      - radio "" [ref=e451]
+                  - link "Search Filter" [ref=e453] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e454]: 
+              - 'application "Data Visualization: Chart" [ref=e457]':
+                - img [ref=e459]:
+                  - generic [ref=e465]: No data to display
+                - img [ref=e466]
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:   兩                                   
+  - log [ref=e467]:
+    - generic [ref=e468]: Messages region has new messages. Press F6 to navigate to the most recent message region.
+    - generic [ref=e469]: Message category Error. Access denied. User does not have permission to perform this action.. Detail is not available.

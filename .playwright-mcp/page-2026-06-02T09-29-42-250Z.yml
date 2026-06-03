@@ -1,0 +1,275 @@
+- generic [ref=e1]:
+  - dialog [ref=e165]:
+    - generic [ref=e168]:
+      - button "" [active] [ref=e170] [cursor=pointer]:
+        - generic [ref=e173]: 
+      - group "[[nls.rootLabel]]" [ref=e174]:
+        - generic [ref=e175]:
+          - generic [ref=e177]: Menu
+          - generic [ref=e178]: selected
+        - menu "Menu" [ref=e179]:
+          - button "" [ref=e180] [cursor=pointer]
+          - menuitem "兩 Accounts" [ref=e181] [cursor=pointer]:
+            - generic [ref=e182]: 兩
+            - generic [ref=e183]: Accounts
+          - text:   
+          - menuitem " Payments" [ref=e184] [cursor=pointer]:
+            - generic [ref=e185]: 
+            - generic [ref=e186]: Payments
+          - button "" [ref=e187] [cursor=pointer]
+          - menuitem " Trade Finance" [ref=e188] [cursor=pointer]:
+            - generic [ref=e189]: 
+            - generic [ref=e190]: Trade Finance
+          - text:             
+          - button "" [ref=e191] [cursor=pointer]
+          - menuitem " Bill Payments" [ref=e192] [cursor=pointer]:
+            - generic [ref=e193]: 
+            - generic [ref=e194]: Bill Payments
+          - button "" [ref=e195] [cursor=pointer]
+          - menuitem " File Upload" [ref=e196] [cursor=pointer]:
+            - generic [ref=e197]: 
+            - generic [ref=e198]: File Upload
+          - button "" [ref=e199] [cursor=pointer]
+          - menuitem " Reports" [ref=e200] [cursor=pointer]:
+            - generic [ref=e201]: 
+            - generic [ref=e202]: Reports
+          - button "" [ref=e203] [cursor=pointer]
+          - menuitem " Service Requests" [ref=e204] [cursor=pointer]:
+            - generic [ref=e205]: 
+            - generic [ref=e206]: Service Requests
+          - button "" [ref=e207] [cursor=pointer]
+          - menuitem " Workflow Transactions" [ref=e208] [cursor=pointer]:
+            - generic [ref=e209]: 
+            - generic [ref=e210]: Workflow Transactions
+          - button "" [ref=e211] [cursor=pointer]
+          - menuitem " Account Settings" [ref=e212] [cursor=pointer]:
+            - generic [ref=e213]: 
+            - generic [ref=e214]: Account Settings
+          - text: 
+          - button "" [ref=e215] [cursor=pointer]
+          - menuitem " Mailbox" [ref=e216] [cursor=pointer]:
+            - generic [ref=e217]: 
+            - generic [ref=e218]: Mailbox
+          - menuitem " Logout" [ref=e219] [cursor=pointer]:
+            - generic [ref=e220]: 
+            - generic [ref=e221]: Logout
+        - generic [ref=e222]: Use arrow keys to expand and collapse.
+  - generic [ref=e93]:
+    - link [ref=e223] [cursor=pointer]:
+      - /url: "#maincontent"
+      - text: Skip to main content
+    - generic [ref=e95]:
+      - banner [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - button [ref=e225] [cursor=pointer]:
+                - generic [ref=e104]: 
+              - link [ref=e226] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e227]
+            - generic [ref=e228]:
+              - generic [ref=e113]: 
+              - combobox [ref=e229]:
+                - textbox [ref=e230]:
+                  - /placeholder: Search
+            - generic [ref=e116]:
+              - button [ref=e232] [cursor=pointer]:
+                - generic [ref=e122]:
+                  - text: 
+                  - generic [ref=e123]: 99+
+              - button [ref=e233] [cursor=pointer]:
+                - generic [ref=e127]:
+                  - img [ref=e234]:
+                    - generic [ref=e132]: CM
+                  - text:  
+          - generic [ref=e138]:
+            - heading [level=1] [ref=e235]: Overview
+            - button [ref=e237] [cursor=pointer]:
+              - generic [ref=e144]:
+                - generic [ref=e145]: Personalization Menu
+                - generic [ref=e146]: 
+      - main [ref=e148]:
+        - generic [ref=e158]:
+          - generic [ref=e249]:
+            - link [ref=e252] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e253]:
+                - generic [ref=e255]:
+                  - heading [level=3] [ref=e256]: Current & Savings
+                  - text: 2 Total Accounts
+                - application [ref=e261]:
+                  - generic [ref=e265]:
+                    - generic [ref=e266]: MVR6,834,628,902.00
+                    - generic [ref=e267]: MVR (1 Accounts)
+                  - generic [ref=e268]: Displaying page 1 of 2
+                - generic [ref=e272]:
+                  - status [ref=e273]: Page 1 content loaded
+                  - generic [ref=e274]: filmStripCardPagingControl0Pagination
+                  - region [ref=e275]:
+                    - generic [ref=e279]:
+                      - generic [ref=e280]:
+                        - generic [ref=e281]: Page
+                        - generic [ref=e283]: "1"
+                      - link [ref=e284]:
+                        - /url: "#"
+                        - generic [ref=e285]: Page
+                        - generic [ref=e287]: "2"
+            - link [ref=e290] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e291]:
+                - generic [ref=e293]:
+                  - heading [level=3] [ref=e294]: Term Deposits
+                  - text: 5 Total Accounts
+                - application [ref=e299]:
+                  - generic [ref=e303]:
+                    - generic [ref=e304]: £137,079.00
+                    - generic [ref=e305]: GBP (5 Accounts)
+                  - generic [ref=e306]: Displaying page 1 of 1
+            - generic [ref=e309]:
+              - heading [level=3] [ref=e312]: Loans and Finances
+              - generic [ref=e317]: You do not have any Loans
+            - generic [ref=e325]:
+              - heading [level=2] [ref=e330]: Accounts Summary
+              - generic [ref=e341]:
+                - generic [ref=e342]:
+                  - generic [ref=e344]: 2 Record(s)
+                  - generic [ref=e346]:
+                    - button [ref=e348] [cursor=pointer]:
+                      - generic [ref=e349]:
+                        - generic [ref=e350]: 
+                        - generic [ref=e351]: Download
+                        - generic [ref=e352]: 
+                    - button [ref=e354] [cursor=pointer]:
+                      - generic [ref=e355]:
+                        - generic [ref=e357]: 
+                        - generic [ref=e358]: Manage Columns
+                - generic [ref=e359]:
+                  - application [ref=e361]:
+                    - rowgroup [ref=e367]:
+                      - row [ref=e368]:
+                        - columnheader [ref=e369]:
+                          - generic [ref=e370]:
+                            - generic [ref=e371]: Party Name
+                            - generic [ref=e373]: 
+                        - columnheader [ref=e374]:
+                          - generic [ref=e375]:
+                            - generic [ref=e376]: Account Number
+                            - generic [ref=e378]: 
+                        - columnheader [ref=e379]:
+                          - generic [ref=e380]:
+                            - generic [ref=e381]: Account Type
+                            - generic [ref=e383]: 
+                        - columnheader [ref=e384]:
+                          - generic [ref=e385]:
+                            - generic [ref=e386]: Available Balance
+                            - generic [ref=e388]: 
+                    - rowgroup [ref=e389]:
+                      - row [ref=e390]:
+                        - cell [ref=e391]: XYZCorp
+                        - cell [ref=e392]:
+                          - generic [ref=e400]:
+                            - generic [ref=e401]: Savings Account - Regular
+                            - link [ref=e403] [cursor=pointer]:
+                              - /url: "#"
+                              - text: AT30008010036
+                        - cell [ref=e404]:
+                          - generic [ref=e409]: Saving Account
+                        - cell [ref=e410]:
+                          - generic [ref=e411]: MVR6,834,628,902.00
+                      - row [ref=e412]:
+                        - cell [ref=e413]: XYZCorp
+                        - cell [ref=e414]:
+                          - generic [ref=e422]:
+                            - generic [ref=e423]: Savings Account - Regular
+                            - link [ref=e425] [cursor=pointer]:
+                              - /url: "#"
+                              - text: AT30008010014
+                        - cell [ref=e426]:
+                          - generic [ref=e431]: Current Account
+                        - cell [ref=e432]:
+                          - generic [ref=e433]: £125,453,433.00
+                  - status [ref=e434]
+                  - generic [ref=e439]: Select Row
+          - generic [ref=e446]:
+            - heading [level=2] [ref=e451]: Bulk File Upload
+            - generic [ref=e456]:
+              - generic [ref=e459]:
+                - combobox [ref=e460]:
+                  - generic [ref=e464]: Identifier
+                  - generic [ref=e466]: 
+                - text: 
+                - generic [ref=e469]: Required
+              - generic [ref=e472]:
+                - generic [ref=e476]: Upload
+                - generic [ref=e479] [cursor=pointer]:  Choose File
+            - button [ref=e484] [cursor=pointer]:
+              - generic [ref=e486]: Submit
+          - generic [ref=e491]:
+            - heading [level=2] [ref=e496]: Quick Links
+            - list [ref=e500]:
+              - listitem [ref=e501]:
+                - link [ref=e502] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e503]: Make Payment
+              - listitem [ref=e504]:
+                - link [ref=e505] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e506]: File Upload
+              - listitem [ref=e507]:
+                - link [ref=e508] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e509]: Uploaded Files Inquiry
+          - generic [ref=e513]:
+            - heading [level=2] [ref=e518]: Transactions
+            - generic [ref=e521]:
+              - generic [ref=e525]:
+                - text: 
+                - tablist [ref=e528]:
+                  - tab [selected] [ref=e529] [cursor=pointer]:
+                    - generic [ref=e531]: Pending For Approval
+                  - tab [ref=e532] [cursor=pointer]:
+                    - generic [ref=e534]: My Initiated List
+                  - tab [ref=e535] [cursor=pointer]:
+                    - generic [ref=e537]: Transaction Log
+                  - tab [ref=e538] [cursor=pointer]:
+                    - generic [ref=e540]: My Approved List
+                  - tab [ref=e541] [cursor=pointer]:
+                    - generic [ref=e543]: Modification Requested
+                - text: 
+              - generic [ref=e547]:
+                - generic [ref=e550]:
+                  - generic [ref=e551]: All
+                  - generic [ref=e554]: "0"
+                - generic [ref=e557]:
+                  - generic [ref=e558]: Financial
+                  - generic [ref=e561]: "0"
+                - generic [ref=e564]:
+                  - generic [ref=e565]: Non Financial
+                  - generic [ref=e568]: "0"
+                - generic [ref=e571]:
+                  - generic [ref=e572]: Urgent
+                  - generic [ref=e575]: "0"
+              - generic [ref=e576]:
+                - toolbar [ref=e578]:
+                  - generic [ref=e579] [cursor=pointer]:
+                    - generic [ref=e582]: Financial
+                    - radio [checked] [ref=e583]
+                  - generic [ref=e584] [cursor=pointer]:
+                    - generic [ref=e587]: Non Financial
+                    - radio [ref=e588]
+                - generic [ref=e589]:
+                  - toolbar [ref=e590]:
+                    - generic [ref=e591] [cursor=pointer]:
+                      - generic [ref=e594]: 隷
+                      - radio [checked] [ref=e595]
+                    - generic [ref=e596] [cursor=pointer]:
+                      - generic [ref=e599]: 
+                      - radio [ref=e600]
+                  - link [ref=e602] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e603]: 
+              - application [ref=e606]:
+                - img [ref=e608]:
+                  - generic [ref=e614]: No data to display
+                - img [ref=e615]

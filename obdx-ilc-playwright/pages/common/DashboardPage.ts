@@ -44,11 +44,28 @@ export class DashboardPage {
   private readonly cancelImportLC     = this.page.locator('[role="menuitem"]')
                                               .filter({ hasText: /\bcancel\s+(letter|import|lc)/i })
                                               .first();
+  // "View Import LC Bill" — anchor on "bill" to avoid matching the
+  // non-bill "View Import LC" entry that lives right above it in the
+  // submenu list.
+  private readonly viewImportLcBill   = this.page.locator('[role="menuitem"]')
+                                              .filter({ hasText: /\bview\s+import\s+(lc\s+)?bill/i })
+                                              .first();
   private readonly settlementImportBills = this.page.locator('[role="menuitem"]')
                                               .filter({ hasText: /settlement\s+of\s+bills?/i })
                                               .first();
   private readonly initiateTransferLC = this.page.locator('[role="menuitem"]')
                                               .filter({ hasText: /\binitiate\s+transfer\s+lc/i })
+                                              .first();
+  // Export-LC submenu carries both "Initiate Transfer LC" and "Amend
+  // Transfer LC". Anchor on "amend" + "transfer" so we don't match the
+  // Initiate entry that sits two rows above it.
+  private readonly amendTransferLC    = this.page.locator('[role="menuitem"]')
+                                              .filter({ hasText: /\bamend\s+transfer\s+lc/i })
+                                              .first();
+  // Export-LC submenu reads "Update Export LC Bills" (the TC sheet calls
+  // this flow "Modify Bill"). Anchor on "update" + "bill".
+  private readonly updateExportLcBills = this.page.locator('[role="menuitem"]')
+                                              .filter({ hasText: /\bupdate\s+export\s+lc\s+bills?/i })
                                               .first();
   private readonly exportLetterOfCredit = this.page.locator('[role="menuitem"]')
                                               .filter({ hasText: /Export\s+Letter\s+Of\s+Credit/i })
@@ -58,6 +75,10 @@ export class DashboardPage {
                                               .first();
   private readonly outwardBankGuarantee = this.page.locator('[role="menuitem"]')
                                               .filter({ hasText: /Outward\s+Bank\s+Guarantee/i })
+                                              .first();
+  // The live HBL menu reads "Amend Outward Guarantee/Stand By LC".
+  private readonly amendOutwardGuarantee = this.page.locator('[role="menuitem"]')
+                                              .filter({ hasText: /Amend\s+Outward\s+Guarantee/i })
                                               .first();
   // The live HBL menu reads "Initiate Outward Guarantee/Stand By LC"
   // (not "Initiate Bank Guarantee"). Match by "Initiate Outward Guarantee".
@@ -69,6 +90,14 @@ export class DashboardPage {
   // "View Outward Claim" further down the same submenu.
   private readonly viewOutwardGuarantee = this.page.locator('[role="menuitem"]')
                                               .filter({ hasText: /View\s+Outward\s+Guarantee/i })
+                                              .first();
+  // Checker / Approval flow (scraped 2026-05-25 on corpchecker2).
+  // Path: hamburger → Workflow Transactions → Pending for Approval.
+  private readonly workflowTransactionsMenu = this.page.locator('[role="menuitem"]')
+                                              .filter({ hasText: /^\s*Workflow\s+Transactions\s*$/i })
+                                              .first();
+  private readonly pendingForApprovalMenu   = this.page.locator('[role="menuitem"]')
+                                              .filter({ hasText: /^\s*Pending\s+for\s+Approval\s*$/i })
                                               .first();
 
   private wait: WaitHelper;
@@ -200,6 +229,35 @@ export class DashboardPage {
 
   /**
    * Open hamburger menu and navigate to:
+   *   Trade Finance → Letter Of Credit → Import LC → View Import LC Bill.
+   * Lands on the View Import Bill listing
+   * (URL contains `ojr=view-import-bill;module=bills`).
+   */
+  async navigateToViewImportLcBill(): Promise<void> {
+    await this.hamburgerMenu.click();
+    await this.wait.shortPause(800);
+
+    await this.tradeFinanceMenu.waitFor({ state: 'visible', timeout: 15000 });
+    await this.tradeFinanceMenu.click();
+    await this.wait.shortPause(600);
+
+    await this.letterOfCredit.waitFor({ state: 'visible', timeout: 10000 });
+    await this.letterOfCredit.click();
+    await this.wait.shortPause(600);
+
+    await this.importLC.waitFor({ state: 'visible', timeout: 10000 });
+    await this.importLC.click();
+    await this.wait.shortPause(600);
+
+    await this.viewImportLcBill.waitFor({ state: 'visible', timeout: 10000 });
+    await this.viewImportLcBill.click();
+
+    await this.wait.waitForUrlFragment('view-import-bill', 30000);
+    await this.wait.shortPause(1000);
+  }
+
+  /**
+   * Open hamburger menu and navigate to:
    *   Trade Finance → Letter Of Credit → Import LC → Cancel Letter of Credit.
    * Used by the C-9.13 Cancel LC flow.
    */
@@ -294,6 +352,70 @@ export class DashboardPage {
 
   /**
    * Open hamburger menu and navigate to:
+   *   Trade Finance → Letter Of Credit → Export Letter of Credit → Amend Transfer LC.
+   * Lands on the Amend Transfer LC listing screen
+   * (URL contains `ojr=view-amend-transfer-lc;module=letter-of-credit`).
+   *
+   * Sequence verified by scrape on 2026-06-01. Landing heading is
+   * "Amend Transfer Letter Of Credit".
+   */
+  async navigateToAmendTransferLC(): Promise<void> {
+    await this.hamburgerMenu.click();
+    await this.wait.shortPause(800);
+
+    await this.tradeFinanceMenu.waitFor({ state: 'visible', timeout: 15000 });
+    await this.tradeFinanceMenu.click();
+    await this.wait.shortPause(600);
+
+    await this.letterOfCredit.waitFor({ state: 'visible', timeout: 10000 });
+    await this.letterOfCredit.click();
+    await this.wait.shortPause(600);
+
+    await this.exportLetterOfCredit.waitFor({ state: 'visible', timeout: 10000 });
+    await this.exportLetterOfCredit.click();
+    await this.wait.shortPause(600);
+
+    await this.amendTransferLC.waitFor({ state: 'visible', timeout: 10000 });
+    await this.amendTransferLC.click();
+
+    await this.wait.waitForUrlFragment('view-amend-transfer-lc', 30000);
+    await this.wait.shortPause(800);
+  }
+
+  /**
+   * Open hamburger menu and navigate to:
+   *   Trade Finance → Letter Of Credit → Export Letter of Credit → Update Export LC Bills.
+   * Lands on the Modify Bill listing screen
+   * (URL contains `ojr=modify-bills;module=bills`).
+   *
+   * Sequence verified by scrape on 2026-06-02. Landing heading is
+   * "Modify Bill".
+   */
+  async navigateToModifyExportBills(): Promise<void> {
+    await this.hamburgerMenu.click();
+    await this.wait.shortPause(800);
+
+    await this.tradeFinanceMenu.waitFor({ state: 'visible', timeout: 15000 });
+    await this.tradeFinanceMenu.click();
+    await this.wait.shortPause(600);
+
+    await this.letterOfCredit.waitFor({ state: 'visible', timeout: 10000 });
+    await this.letterOfCredit.click();
+    await this.wait.shortPause(600);
+
+    await this.exportLetterOfCredit.waitFor({ state: 'visible', timeout: 10000 });
+    await this.exportLetterOfCredit.click();
+    await this.wait.shortPause(600);
+
+    await this.updateExportLcBills.waitFor({ state: 'visible', timeout: 10000 });
+    await this.updateExportLcBills.click();
+
+    await this.wait.waitForUrlFragment('modify-bills', 30000);
+    await this.wait.shortPause(800);
+  }
+
+  /**
+   * Open hamburger menu and navigate to:
    *   Trade Finance → Bank Guarantee → Outward Bank Guarantee → Initiate Bank Guarantee.
    */
   async navigateToInitiateOutwardBG(): Promise<void> {
@@ -319,6 +441,35 @@ export class DashboardPage {
                    .or(this.page.getByRole('button', { name: /Initiate Outward Guarantee/i }))
                    .first()
                    .waitFor({ state: 'visible', timeout: 30000 });
+    await this.wait.shortPause(800);
+  }
+
+  /**
+   * Open hamburger menu and navigate to:
+   *   Trade Finance → Bank Guarantee/Stand By LC → Outward Bank Guarantee/Stand By LC → Amend Outward Guarantee/Stand By LC.
+   * Lands on the Amend Outward Guarantee listing
+   * (URL contains `ojr=amend-guarantee-list;module=guarantee`).
+   */
+  async navigateToAmendOutwardBG(): Promise<void> {
+    await this.hamburgerMenu.click();
+    await this.wait.shortPause(800);
+
+    await this.tradeFinanceMenu.waitFor({ state: 'visible', timeout: 15000 });
+    await this.tradeFinanceMenu.click();
+    await this.wait.shortPause(600);
+
+    await this.bankGuarantee.waitFor({ state: 'visible', timeout: 10000 });
+    await this.bankGuarantee.click();
+    await this.wait.shortPause(600);
+
+    await this.outwardBankGuarantee.waitFor({ state: 'visible', timeout: 10000 });
+    await this.outwardBankGuarantee.click();
+    await this.wait.shortPause(600);
+
+    await this.amendOutwardGuarantee.waitFor({ state: 'visible', timeout: 10000 });
+    await this.amendOutwardGuarantee.click();
+
+    await this.wait.waitForUrlFragment('amend-guarantee-list', 30000);
     await this.wait.shortPause(800);
   }
 
@@ -350,6 +501,28 @@ export class DashboardPage {
     await this.viewOutwardGuarantee.click();
 
     await this.wait.waitForUrlFragment('outward-guarantee-list', 30000);
+    await this.wait.shortPause(800);
+  }
+
+  /**
+   * Open hamburger menu and navigate to:
+   *   Workflow Transactions → Pending for Approval.
+   * Lands on the Approval Queue landing page (URL fragment
+   * "pending-for-approvals-workflow"). Used by Maker/Checker flows
+   * (TC-BS-031 etc.).
+   */
+  async navigateToPendingForApproval(): Promise<void> {
+    await this.hamburgerMenu.click();
+    await this.wait.shortPause(800);
+
+    await this.workflowTransactionsMenu.waitFor({ state: 'visible', timeout: 15000 });
+    await this.workflowTransactionsMenu.click();
+    await this.wait.shortPause(600);
+
+    await this.pendingForApprovalMenu.waitFor({ state: 'visible', timeout: 10000 });
+    await this.pendingForApprovalMenu.click();
+
+    await this.wait.waitForUrlFragment('pending-for-approvals-workflow', 30000);
     await this.wait.shortPause(800);
   }
 }

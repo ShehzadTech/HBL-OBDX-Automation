@@ -1,0 +1,67 @@
+- generic [ref=e1]:
+  - complementary "Messages" [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - text: 
+        - generic [ref=e7]: Access denied. User does not have permission to perform this action.
+      - generic "Close" [ref=e10]:
+        - button "Close" [ref=e11] [cursor=pointer]:
+          - generic [ref=e12]:
+            - generic [ref=e14]: 
+            - generic [ref=e16]: Close
+  - generic [ref=e24]:
+    - toolbar [ref=e64]:
+      - generic "Selected colour mode is Light" [ref=e65]:
+        - button "Selected colour mode is Light" [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]:
+            - generic [ref=e68]: 麗
+            - generic [ref=e69]: Selected colour mode is Light
+            - generic [ref=e70]: 
+            - text: 麗  
+      - button "Selected Language is English" [ref=e72] [cursor=pointer]:
+        - generic [ref=e73]:
+          - generic [ref=e74]: English
+          - generic [ref=e75]: 
+      - button "Current Entity is Default Business Unit" [ref=e77] [cursor=pointer]:
+        - generic [ref=e78]:
+          - generic [ref=e79]: Default Business Unit
+          - generic [ref=e80]: 
+    - link "Skip to main content" [ref=e25] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e26]:
+      - text: 麗  麗     
+      - main [ref=e51]:
+        - generic [ref=e94]:
+          - generic [ref=e96]:
+            - generic [ref=e101]:
+              - generic [ref=e103]:
+                - generic [ref=e106]: Username
+                - textbox "Username" [active] [ref=e107]:
+                  - /placeholder: ""
+              - generic [ref=e108]:
+                - text: Click to use
+                - link "Virtual Keyboard" [ref=e109] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=e115]:
+              - generic [ref=e116]:
+                - generic [ref=e119]: Password
+                - textbox "Password" [ref=e120]:
+                  - /placeholder: ""
+              - button "Show password." [ref=e122] [cursor=pointer]:
+                - generic [ref=e123]: 
+          - generic [ref=e124]:
+            - link "Forgot Password" [ref=e125] [cursor=pointer]:
+              - /url: "#"
+            - text: /
+            - link "Username" [ref=e126] [cursor=pointer]:
+              - /url: "#"
+          - button "Login" [ref=e128] [cursor=pointer]:
+            - generic [ref=e130]: Login
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:        
+  - log [ref=e58]:
+    - generic [ref=e59]: Messages region has new messages. Press F6 to navigate to the most recent message region.
+    - generic [ref=e132]: Message category Error. Access denied. User does not have permission to perform this action.. Detail is not available.

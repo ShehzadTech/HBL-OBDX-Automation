@@ -1,0 +1,56 @@
+- generic [ref=e1]:
+  - generic [ref=e8]:
+    - toolbar [ref=e13]:
+      - generic "Selected colour mode is Light" [ref=e14]:
+        - button "Selected colour mode is Light" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]:
+            - generic [ref=e17]: 麗
+            - generic [ref=e18]: Selected colour mode is Light
+            - generic [ref=e19]: 
+            - text: 麗  
+      - button "Selected Language is English" [ref=e21] [cursor=pointer]:
+        - generic [ref=e22]:
+          - generic [ref=e23]: English
+          - generic [ref=e24]: 
+      - button "Current Entity is Default Business Unit" [ref=e26] [cursor=pointer]:
+        - generic [ref=e27]:
+          - generic [ref=e28]: Default Business Unit
+          - generic [ref=e29]: 
+    - link "Skip to main content" [ref=e30] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e31]:
+      - text: 麗  麗     
+      - main [ref=e33]:
+        - generic [ref=e51]:
+          - generic [ref=e53]:
+            - generic [ref=e60]:
+              - generic [ref=e63]: Username
+              - textbox "Username" [ref=e64]:
+                - /placeholder: ""
+                - text: corpmaker2
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - generic [ref=e73]:
+                  - generic [ref=e76]: Password
+                  - textbox "Password" [active] [ref=e77]:
+                    - /placeholder: ""
+                    - text: Admin@131
+                - button "Show password." [ref=e79] [cursor=pointer]:
+                  - generic [ref=e80]: 
+              - generic [ref=e89]:
+                - text: Click to use
+                - link "Virtual Keyboard" [ref=e90] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e81]:
+            - link "Forgot Password" [ref=e82] [cursor=pointer]:
+              - /url: "#"
+            - text: /
+            - link "Username" [ref=e83] [cursor=pointer]:
+              - /url: "#"
+          - button "Login" [ref=e85] [cursor=pointer]:
+            - generic [ref=e87]: Login
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:        

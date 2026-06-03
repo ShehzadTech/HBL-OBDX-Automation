@@ -1,0 +1,112 @@
+{
+  "scrapedAt": "2026-06-01",
+  "env": "http://172.20.3.113:7777",
+  "user": "corpmaker2",
+  "navigation": "Menu → Trade Finance → Letter Of Credit → Export Letter of Credit → Amend Transfer LC",
+  "listing": {
+    "url": "?ojr=view-amend-transfer-lc;module=letter-of-credit",
+    "heading": "Amend Transfer Letter Of Credit",
+    "note": "Landing screen shows a Related-Party search-select ('All Parties') and a Search link. The amendable-LC table only renders AFTER clicking Search.",
+    "relatedPartySelect": { "wrapperInput": "input#RelatedParty9918163|input", "filterInput": "input#oj-searchselect-filter-RelatedParty9918163|input (placeholder 'All Parties')" },
+    "searchLink": { "role": "link", "name": "Search", "note": "magnifier icon link beside the party select — must be clicked to populate the list" },
+    "table": "oj-table#enquiry-table",
+    "filterInput": "input#filter|input (the 'Filter' textbox above the grid)",
+    "buttons": ["Filters", "Download", "Manage Columns"],
+    "columns": ["LC Number", "Parent LC Number", "First Beneficiary Name", "Second Beneficiary Name", "Issue Date", "Date of Expiry", "LC Amount"],
+    "recordCount": 94,
+    "lcRefLink": { "idPattern": "LCNumber<digits> (session-scoped)", "class": "form-button-link", "matchBy": "link text == LC Number" },
+    "tcRefPresent": "PK2ELAC21126A336 (row 1, parent PK2ELAN230891001, First Bene Goodcare PLC, Second Bene 'UAE Walkin', Expiry 6/28/2023, £10,000.00)"
+  },
+  "detail": {
+    "url": "?ojr=amend-transfer-letter-of-credit;module=letter-of-credit",
+    "heading": "Amend Transfer Letter Of Credit",
+    "tablistName": "Initiate LC Screens",
+    "tabSelector": "a[title=\"Click here for {tab}\"]",
+    "tabs": ["LC Details", "Goods and Shipment Details", "Documents and Conditions", "Instructions", "Attachments"],
+    "headerSummary": { "lcReferenceNo": "PK2ELAC21126A336", "parentLcNumber": "PK2ELAN230891001", "status": "ACTIVE", "dateOfIssue": "4/28/2023", "moreInformationLink": "a#MoreInformation2605889" },
+    "commonButtons": { "next": "button 'Next'", "back": "button 'Back'", "cancel": "button 'Cancel'" }
+  },
+  "tab1LcDetails": {
+    "editableFields": {
+      "dateOfExpiry":            { "wrapper": "oj-input-date[id^=\"DateofExpiry\"]", "input": "input[id^=\"DateofExpiry\"][id$=\"|input\"]", "exampleValue": "7/27/2023" },
+      "placeOfExpiry":           { "wrapper": "oj-input-text[id^=\"PlaceofExpiry\"]", "input": "input[id^=\"PlaceofExpiry\"][id$=\"|input\"]", "exampleValue": "Chennai" },
+      "additionalAmountCovered": { "wrapper": "oj-text-area[id^=\"AdditionalAmountCovered\"]", "input": "textarea[id^=\"AdditionalAmountCovered\"][id$=\"|input\"]" }
+    },
+    "displayOnlyFields": [
+      "59 Second Beneficiary Name + Address Lines + Country (SecondBeneficiaryName/Address/Country... all readonly)",
+      "41A Credit Available By (renders as readonly text 'SIGHTPAYMENT')",
+      "41A Credit Available With",
+      "Drawee Bank",
+      "Drafts / Add Another Draft (no link surfaced)"
+    ],
+    "note": "Per the TC sheet 59 Secondary Beneficiary, 41A Credit Available By/With, Drawee Bank and the Add-Another-Draft affordance are supposed to be amendable. In this build they render display-only — no input, dropdown, radio or edit toggle. Same build-bug class as Amend Outward BG. TCs editing these are tagged [EXPECTED FAIL]."
+  },
+  "tab2GoodsAndShipment": {
+    "editableFields": {},
+    "displayOnlyFields": [
+      "43P Partial Shipment ('Allowed')", "43T Transhipment ('Allowed')",
+      "44A Place of Taking in Charge (PlaceofTaking... 'CHINA')",
+      "44E Port of Loading (PortofLoading... 'ANY PORT IN CHINA')",
+      "44F Port of Discharge (PortofDischarge... 'ANY PORT IN SINGAPORE')",
+      "44B Place of Final Destination (PlaceofFinalDestination... 'PAKISTAN')",
+      "44C/44D Shipment (Date) + Shipment Date (ShipmentDate... '5/4/2023')",
+      "Substitute documents ('Yes')"
+    ],
+    "note": "ENTIRE TAB is display-only in this build — confirmed by screenshot. No goods table inputs at all. All Tab-2 TCs (013, 015–019) and TC-ATLCBS-003 tagged [EXPECTED FAIL]."
+  },
+  "tab3DocumentsAndConditions": {
+    "editableFields": {
+      "additionalConditionCode":       { "combo": "oj-select-one[id^=\"ConditionCode\"]", "note": "3 pre-existing rows: ADDCONDISS / LCADV / SNDRRCVRINF2" },
+      "additionalConditionIdentifier": { "combo": "oj-select-one[id^=\"Identifier\"]", "note": "per-row Identifier dropdown ('Please Select')" },
+      "viewEditClauseLink":            { "link": "a[id^=\"ViewEdit\"]", "title": "View / Edit Additional Condition Description" },
+      "deleteConditionLink":           { "link": "a[id^=\"Delete\"]", "title": "Click here to remove Additional Condition." },
+      "referCodesLink":                { "link": "a[id^=\"ReferCodesandDescription\"]", "text": "Refer Codes and Description" },
+      "documentsWithinDays":           { "wrapper": "oj-input-number[id^=\"InputDays\"]", "input": "input[id^=\"InputDays\"][id$=\"|input\"]", "label": "Period of Presentation in Days (48)", "exampleValue": "15" }
+    },
+    "displayOnlyFields": [
+      "46B Selected Documents (EMPTY — no document rows; no Originals/Copies inputs)",
+      "Incoterms ('CIF-Cost, Insurance and Freight')"
+    ],
+    "note": "46B Selected Documents table is empty for this LC, so TC-ATLC-020 (per-document Originals/Copies) has no editable surface here → [EXPECTED FAIL]. 47B Additional Conditions and 48 Period-of-Presentation ARE editable."
+  },
+  "tab4Instructions": {
+    "editableFields": {
+      "confirmationInstructions":  { "radioset": "oj-radioset[id^=\"ConfirmationInstructions\"]", "options": ["Confirm", "May Add", "Without"], "current": "Without" },
+      "senderToReceiver72Z":       { "wrapper": "oj-text-area[id^=\"SendertoReceiverInformation\"]", "input": "textarea[id^=\"SendertoReceiverInformation\"][id$=\"|input\"]" },
+      "amendmentChargePayableBy71N": { "combo": "oj-select-one[id^=\"AmendmentChargePayableBy\"]", "current": "Beneficiary" },
+      "charges71D":                { "wrapper": "oj-text-area[id^=\"Charges\"]", "input": "textarea[id^=\"Charges\"][id$=\"|input\"]" },
+      "specialInstructions78D":    { "wrapper": "oj-text-area[id^=\"SpecialInstructions\"]", "input": "textarea[id^=\"SpecialInstructions\"][id$=\"|input\"]" }
+    },
+    "displayOnlyFields": [
+      "Advising Bank (CITIGB2LXXX / CITII BANK)", "Advise Through Bank",
+      "49G Special Payment Conditions for Beneficiary ('SPECIAL PAYMENT Conditions for Beneficiary FIELD')",
+      "49H Special Payment Conditions for Bank Only"
+    ],
+    "note": "49G (TC-ATLC-024) renders as display-only text — no input. 72Z, 71D Charges, 71N Charges Payable By, Confirmation Instructions and Special Instructions ARE editable."
+  },
+  "tab5Attachments": {
+    "dragDrop": { "text": "Drag and Drop / Select or drop files here.", "fileInput": "input[type=file] (hidden; use filechooser fallback)" },
+    "uploadConstraints": { "maxSizeMb": 5, "supportedExtensions": [".JPEG", ".PNG", ".DOC", ".PDF", ".TXT"] },
+    "termsCheckbox": { "wrapper": "oj-checkboxset[id^=\"AcceptTermsandConditions\"]", "innerCheckbox": "input[aria-label*=\"Terms\" i] (id is session-scoped ui-id-NNN|cb — DO NOT hard-code)", "visibleLabel": "I accept the Terms & Conditions" },
+    "submitButton": { "role": "button", "name": "Submit" }
+  },
+  "review": {
+    "url": "?ojr=amend-review-transfer-letter-of-credit;module=letter-of-credit",
+    "sections": ["LC Details", "Goods and Shipment", "Documents", "Instructions", "Attachments"],
+    "perSectionLinks": { "edit": "Edit", "compareWithPrevious": "a[id^=\"Comparewithpreviousvalues\"] text 'Compare with previous values' (4 instances; ids session-scoped → match by text)" },
+    "modifiedBadge": "A 'Modified' chip renders beside each changed field (verified: 31D showed Place of Expiry 'Karachi' after edit).",
+    "commitButton": { "role": "button", "name": "Submit", "note": "The review-screen commit button is labelled 'Submit', NOT 'Confirm'. The TC sheet's 'Confirm' step maps to this 'Submit'." },
+    "envNoise": "A generic 'System cannot process the request, please try again later.' toast appears in this env (same backend-noise as other modules). Did NOT click the final Submit during scrape to avoid posting a real amendment."
+  },
+  "tcEditableSurfaceMatrix": {
+    "editable":   ["TC-ATLC-004 Date of Expiry", "TC-ATLC-005 Place of Expiry", "TC-ATLC-007 Additional Amount Covered", "TC-ATLC-021 View/Edit clause", "TC-ATLC-022 Additional Condition Code/Identifier", "TC-ATLC-023 Documents within days", "TC-ATLC-025 72Z", "TC-ATLC-026 71D Charges", "TC-ATLC-027 71N Charges Payable By", "TC-ATLC-028 Attach PDF", "TC-ATLC-029 T&C", "TC-ATLC-030 Compare with previous", "TC-ATLC-031 review Submit"],
+    "expectedFail_displayOnly": ["TC-ATLC-006 Secondary Beneficiary", "TC-ATLC-008 Credit Available By", "TC-ATLC-010 Credit Available With", "TC-ATLC-011 Drawee Bank", "TC-ATLC-012 Add Another Draft", "TC-ATLC-013 44A", "TC-ATLC-015 44B", "TC-ATLC-016 44E", "TC-ATLC-017 44F", "TC-ATLC-018 Shipment Date", "TC-ATLC-019 Goods row", "TC-ATLC-020 Doc Originals/Copies", "TC-ATLC-024 49G", "TC-ATLCBS-002 Secondary Beneficiary", "TC-ATLCBS-003 Goods row"],
+    "sgEntity_runViaLoggedInDashboardSg": ["TC-ATLC-009 SG 41A Payment (C-9.10)", "TC-ATLC-014 SG 44A 65-char (C-9.11)", "TC-ATLC-032 SG back-office routing (C-9.18)"],
+    "fixme_buildBehaviourUnknown": ["TC-ATLC-N02 Submit-without-change (build may not enforce — mirror Amend Import LC TC-AMLC-N15)"],
+    "sgNote": "SG creds (corpmaker3 / OBDX_SG) are wired via the loggedInDashboardSg fixture, so @sg-only cases RUN on the SG entity rather than being skipped. They were NOT re-scraped on SG — locators reuse the entity-agnostic id-prefix strategy; tests open grid row 1 via openFirstLcForAmendment() since SG seeds different LC refs."
+  },
+  "knownEnvLimitations": {
+    "displayOnlyAmendForm": "The Amend Transfer LC form renders the bulk of the FSD-amendable fields (entire Tab 2, Second Beneficiary block, 41A, Drawee Bank, 49G, document Originals/Copies) as display-only. Only Date/Place of Expiry, Additional Amount Covered (Tab 1), Additional Conditions + Period-of-Presentation (Tab 3), and 72Z/71D/71N/Confirmation/Special-Instructions (Tab 4) are editable.",
+    "systemCannotProcessToast": "Generic OBDX backend-noise toast on this env; not specific to this flow."
+  }
+}

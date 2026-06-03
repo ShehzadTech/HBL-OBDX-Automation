@@ -6,7 +6,18 @@
       "mcp__playwright__browser_fill_form",
       "mcp__playwright__browser_click",
       "mcp__playwright__browser_evaluate",
-      "mcp__playwright__browser_press_key"
+      "mcp__playwright__browser_press_key",
+      "Bash(node -e \"const XLSX=require\\('xlsx'\\); const wb=XLSX.readFile\\('data/manual-test-cases.xlsx'\\); console.log\\('SHEETS:'\\); wb.SheetNames.forEach\\(\\(n,i\\)=>console.log\\(i, JSON.stringify\\(n\\)\\)\\);\")",
+      "Bash(node -e ' *)",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_take_screenshot",
+      "Bash(npx tsc *)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(rm -f atlc-tab2-goods.jpeg atlc-tab3-docs.jpeg atlc-tab4-instructions.jpeg atlc-review.jpeg atlc-tab5-attachments.jpeg)",
+      "Bash(ls atlc-*.jpeg)",
+      "Bash(curl -s -o /dev/null -w \"AUT: HTTP %{http_code} \\(%{time_total}s\\)\\\\n\" --max-time 10 http://172.20.3.113:7777/home.html)",
+      "Bash(node -e *)",
+      "mcp__playwright__browser_file_upload"
     ]
   }
 }

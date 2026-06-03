@@ -25,31 +25,9 @@ const SPEC = path.resolve(__dirname, '..', 'tests', 'trade-finance', 'ilc-create
 // Each entry: { pending, unblock }. Both rendered as JSDoc-style comments
 // inside the test body so they survive editor / lint passes.
 const FIXES = {
-  // ── Category A: confirmed absent in AE/corpmaker2 + ILC-INL Sight build ─
-  'TC-IMPLC-006': {
-    pending: 'Limits LOV + View Limit Details overlay + Reset are confirmed absent in the AE/corpmaker2 build per 2026-05-21 rescrape (no widget present).',
-    unblock: 'Run the test on an entity/user that has Limits-management entitlement (likely a different corporate party). Re-scrape Tab 1 in that session to capture the LOV + overlay + Reset locators.',
-  },
-  'TC-IMPLC-047': {
-    pending: 'Preview Draft Copy button is confirmed absent in this build (rescrape 2026-05-21 set previewDraftCopyPresent=false).',
-    unblock: 'Confirm with bank whether Preview Draft Copy is a future-build feature or a hidden entitlement. If entitlement, re-run rescrape on the entitled user.',
-  },
-  'TC-BS-021': {
-    pending: '40A "IRREVOCABLE STANDBY" value is not in the AE build — the visible 40A radio carries only [Transferable, Non Transferable] (see Tab 1 field[8] discrepancyNote in the scraped JSON). The 4-value 40A LOV is SG-entity-only per FSD.',
-    unblock: 'Build the SG-entity fixture (see TC-IMPLC-002) AND verify the LOV options on SG, then re-author this test to use the SG fixture.',
-  },
-  'TC-BS-022': {
-    pending: '40A "IRREVOCABLE TRANSFERABLE" value is not in the AE build (same reason as TC-BS-021).',
-    unblock: 'Same as TC-BS-021 — needs SG-entity fixture + SG-side LOV verification.',
-  },
-
   // ── Category B: product entitlement (corpmaker2 not entitled) ───────────
-  'TC-BS-036': {
-    pending: 'Product ILC-INU (Usance) is not visible in the product LOV for corpmaker2 — product entitlement missing.',
-    unblock: 'Coordinate with bank: confirm Usance product code is "ILC-INU" (or update LC_TEST_DATA.usanceProduct) AND grant corpmaker2 the Usance entitlement, OR provide a different user that has it. POM helpers setUsanceDays/setCreditDaysFrom/setDraweeBankSwift are already wired.',
-  },
   'TC-BS-038': {
-    pending: 'Revolving sub-fields (Revolving Type, Cumulative, Repeat Frequency) do not render for the ILC-INL Sight product — root cause as TC-BS-036.',
+    pending: 'Revolving sub-fields (Revolving Type, Cumulative, Repeat Frequency) do not render for the ILC-INL Sight product.',
     unblock: 'Need a Revolving-capable product code in LC_TEST_DATA (e.g. ILC-REV-*) accessible to the test user. Then this test can drive setRevolving({type:"Monthly", cycles:12}).',
   },
   'TC-IMPLC-007': {
@@ -74,20 +52,8 @@ const FIXES = {
     pending: 'SG-entity fixture missing. Locator for Field 41A LOV (CreditAvailableBy4735824) is captured by 2026-05-21 rescrape, but the "Payment" option only renders on SG entity.',
     unblock: 'Once SG fixture exists, open the 41A LOV via #CreditAvailableBy4735824 and assert the option list contains "Payment" (per SG customisation C-9.6).',
   },
-  'TC-IMPLC-015': {
-    pending: 'SG-entity fixture missing. 42A address fields enforce a SWIFT MT700 35-char limit only on SG entity.',
-    unblock: 'Once SG fixture exists, type a >35-char string into each of the Advising-Bank-by-Name-and-Address fields (#Name6443099, #Address3276872, #AddressLine5785752, #AddressLine8553367) and assert truncation/validation at 35 chars.',
-  },
-  'TC-IMPLC-018': {
-    pending: 'SG-entity fixture missing. SG enforces 65-char limit on 44A (Place of Taking) + 44B (Final Destination).',
-    unblock: 'Once SG fixture exists, type 70-char strings into #PlaceofTaking770471 + #PlaceofFinalDestination7797471 and assert truncation/validation at 65 chars.',
-  },
 
   // ── Category D: sub-panel rescrape needed (entry-link locator known) ────
-  'TC-IMPLC-024': {
-    pending: 'Documents checklist (Commercial Invoice / Bill of Lading / Packing List + Originals/Copies counts) sub-panel is not pre-rendered. Initial rescrape 2026-05-21 captured only the Tab 3 entry — the row checkboxes + count inputs need a 2nd-pass scrape after entering the panel.',
-    unblock: 'Drive a 2nd-pass scrape: after reaching Tab 3, identify the Document-add affordance (likely a per-row "Add" icon in a documents grid), click it, then capture the row checkbox + Originals input + Copies input locators. Add selectDocumentWithCounts(name, originals, copies) POM method.',
-  },
   'TC-IMPLC-025': {
     pending: 'Clauses sub-panel (LOV + Identifiers multi-select + Description textarea + Submit) renders only after clicking #ClauseMaintenance676292. Sub-panel locators not yet captured.',
     unblock: 'Drive a 2nd-pass scrape: click #ClauseMaintenance676292 then capture the panel\'s LOV/multi-select/textarea/Submit locators. Add addClause(name, identifiers[], description) POM method.',
@@ -108,29 +74,13 @@ const FIXES = {
     pending: 'Multi-account collateral (add 2, running total, delete one) needs the LOV-pick + per-row Delete + running-total cell locators — not in the 1st-pass scrape.',
     unblock: 'Drive a 2nd-pass scrape: click #AddAccount2665268 twice to add two rows, capture row IDs + Delete affordance + running-total readout. Add addCollateralAccount(account, amount) + deleteCollateralRow(idx) + getRunningCollateralTotal POM methods.',
   },
-  'TC-IMPLC-033': {
-    pending: 'Deposit Linkage section is a separate row on Tab 4 (likely opened via the second #AddAccount link, id=AddAccount7209291). Section contents not yet captured.',
-    unblock: 'Drive a 2nd-pass scrape: click #AddAccount7209291, capture deposit-account picker + linked-amount field + deposit-balance display. Add linkDepositAccount(account, amount) POM method.',
-  },
-  'TC-IMPLC-034': {
-    pending: 'Negative version of TC-IMPLC-033 — same locators needed.',
-    unblock: 'After TC-IMPLC-033 is unblocked, set linkedAmount > deposit balance and assert the validation error.',
-  },
   'TC-IMPLC-043': {
     pending: 'File upload drag-and-drop drop zone (oj-file-picker.oj-filepicker-dropzone) is captured but the hidden <input type="file"> inside it was not exposed by Playwright evaluate (fileInputs:[] in rescrape). Per-row Delete + Delete All buttons render only after at least one file is uploaded — not captured.',
     unblock: 'Drive a 2nd-pass scrape: programmatically attach a fixture file via page.locator(\'input[type="file"]\').setInputFiles(...) under the drop zone, then capture the resulting row + per-row Delete + "Delete All" affordances. Add uploadFiles(paths[]) + deleteAttachment(idx) + deleteAllAttachments POM methods.',
   },
-  'TC-IMPLC-044': {
-    pending: 'Negative version of TC-IMPLC-043 — additionally needs the error-banner locator for type/size rejections.',
-    unblock: 'After TC-IMPLC-043 is unblocked, attempt to upload a fixture .exe + a 25MB file, capture the resulting error banner DOM. Assert via the existing assertNextBlockedWithError helper or a new bannerError locator.',
-  },
   'TC-IMPLC-045': {
     pending: 'Save as Template "Yes" sub-state (Template Name input + Public Access radio) renders only after toggling #SaveAsTemplate1696954 to Yes. Sub-fields not yet captured.',
     unblock: 'Drive a 2nd-pass scrape: click the Yes radio under #SaveAsTemplate1696954, capture Template Name input + Access Type radio. Add setSaveAsTemplate({name, accessType:"Public"|"Private"}) POM method. Then add a Templates-listing page object to verify the saved template appears.',
-  },
-  'TC-BS-003': {
-    pending: 'Same blocker as TC-IMPLC-045 plus the Templates-listing page assertion.',
-    unblock: 'After TC-IMPLC-045 is unblocked, add navigation to the Templates listing page + a findTemplateByName helper.',
   },
   'TC-BS-007': {
     pending: 'Confirmation = "Confirm" reveals a dependent Confirming Bank section (SWIFT vs Name+Address radio + dependent inputs). The 2026-05-21 rescrape captured the Confirmation Instructions radio (id=ConfirmationInstructions2562782) but did NOT toggle to "Confirm" so the dependent section\'s locators are unknown.',
@@ -175,10 +125,6 @@ const FIXES = {
   'TC-BS-014': {
     pending: 'Negative test requires a specific SWIFT BIC that is NOT in the RMA list for the test environment. We don\'t have a known non-RMA SWIFT for this env.',
     unblock: 'Ask bank to confirm a SWIFT code that is verified-but-not-in-RMA in the test env (or how to construct one). Add the value to LC_TEST_DATA, then this test fills it, clicks Verify, and asserts the RMA rejection error.',
-  },
-  'TC-BS-028': {
-    pending: 'Cross-currency collateral negative requires a collateral account whose currency differs from LC currency (e.g. EUR account + USD LC). We don\'t have a verified EUR-denominated collateral account in this env.',
-    unblock: 'Ask bank for a seeded EUR (or non-USD) collateral account for corpmaker2. Add the account number to LC_TEST_DATA, then this test sets Currency=USD, attempts to add the EUR account as collateral, asserts the currency-mismatch error.',
   },
   'TC-BS-029': {
     pending: 'Invalid SWIFT BIC negative — needs a synthetic invalid value AND the rejection error wording to assert.',

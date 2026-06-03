@@ -1,0 +1,34 @@
+- generic [active] [ref=e1]:
+  - complementary "Messages" [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - text: 
+        - generic [ref=e7]: Access denied. User does not have permission to perform this action.
+      - generic "Close" [ref=e10]:
+        - button "Close" [ref=e11] [cursor=pointer]:
+          - generic [ref=e12]:
+            - generic [ref=e14]: 
+            - generic [ref=e16]: Close
+  - generic [ref=e24]:
+    - link "Skip to main content" [ref=e25] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e26]:
+      - banner [ref=e27]:
+        - generic [ref=e28]:
+          - img "Open Dashboard" [ref=e35]
+          - generic [ref=e41]:
+            - generic "Back" [ref=e44]:
+              - button "Back" [ref=e45] [cursor=pointer]:
+                - generic [ref=e46]:
+                  - generic [ref=e48]: 
+                  - generic [ref=e49]: Back
+            - generic:
+              - heading [level=1]
+      - main [ref=e51]
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text: 
+  - log [ref=e58]:
+    - generic [ref=e59]: Messages region has new messages. Press F6 to navigate to the most recent message region.

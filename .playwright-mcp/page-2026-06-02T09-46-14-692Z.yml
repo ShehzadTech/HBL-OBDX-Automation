@@ -1,0 +1,156 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e92]:
+    - link "Skip to main content" [ref=e674] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e94]:
+      - banner [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - generic "Toggle Menu" [ref=e675]:
+                - button "Open Menu" [ref=e676] [cursor=pointer]:
+                  - generic [ref=e103]: 
+              - link "Open Dashboard" [ref=e677] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e678]
+            - generic "Search Transaction" [ref=e679]:
+              - generic [ref=e112]: 
+              - combobox "Search Transaction" [ref=e680]:
+                - textbox "Search Transaction" [ref=e681]:
+                  - /placeholder: Search
+            - generic [ref=e115]:
+              - generic "99+" [ref=e682]:
+                - button "99+" [ref=e683] [cursor=pointer]:
+                  - generic [ref=e121]:
+                    - text: 
+                    - generic [ref=e122]: 99+
+              - button "corpmaker2" [ref=e684] [cursor=pointer]:
+                - generic [ref=e126]:
+                  - img "corpmaker2" [ref=e685]:
+                    - generic [ref=e131]: CM
+                  - text:  
+          - generic [ref=e136]:
+            - generic "Back" [ref=e688]:
+              - button "Back" [ref=e689] [cursor=pointer]:
+                - generic [ref=e690]:
+                  - generic [ref=e692]: 
+                  - generic [ref=e693]: Back
+            - heading "Modify Bills" [level=1] [ref=e1174]
+      - main [ref=e147]:
+        - generic [ref=e1596]:
+          - generic [ref=e1597]:
+            - generic [ref=e1600]:
+              - generic [ref=e1602]: Review
+              - generic [ref=e1603]: You initiated a request for Modify Bills Initiation. Please review details before you confirm.
+            - generic [ref=e1605]:
+              - generic [ref=e1607]:
+                - generic [ref=e1612]: Customer Name
+                - text: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW
+              - generic [ref=e1614]:
+                - generic [ref=e1619]: Import Bill reference No
+                - generic [ref=e1620]:
+                  - generic [ref=e1622]: ILC34970438621SG-CLM001
+                  - generic [ref=e1624]: Active
+              - generic [ref=e1626]:
+                - generic [ref=e1631]: Product Name
+                - text: INCOMING CLEAN SIGHT BILLS UNDER LC ON PAYMENT
+              - generic [ref=e1633]:
+                - generic [ref=e1638]: Outstanding Amount
+                - text: £40,000.00
+              - link "More Information" [ref=e1640] [cursor=pointer]:
+                - /url: "#"
+          - generic [ref=e1648]:
+            - generic [ref=e1651]:
+              - generic [ref=e1652]: Settlement Details
+              - link "Edit" [ref=e1653] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e1654]: Edit
+            - generic [ref=e1665]:
+              - generic [ref=e1668]:
+                - generic [ref=e1672]: Base Date
+                - generic [ref=e1674]: 3/22/2019
+              - generic [ref=e1681]: Tenor
+              - group "Pay with collateral" [ref=e1686]:
+                - generic [ref=e1688]:
+                  - generic [ref=e1689]:
+                    - text: 
+                    - checkbox "Pay with collateral" [disabled] [ref=e1690]
+                  - generic [ref=e1693]: Pay with collateral
+              - group "Settlement Account" [ref=e1698]:
+                - generic [ref=e1700]:
+                  - generic [ref=e1701]:
+                    - text: 
+                    - checkbox "Settlement Account" [disabled] [ref=e1702]
+                  - generic [ref=e1705]: Settlement Account
+              - group "Apply for Loans" [ref=e1710]:
+                - generic [ref=e1712]:
+                  - generic [ref=e1713]:
+                    - text: 
+                    - checkbox "Apply for Loans" [disabled] [ref=e1714]
+                  - generic [ref=e1717]: Apply for Loans
+            - generic [ref=e1720]:
+              - generic [ref=e1721]: Forex Linkage Details
+              - link "Edit" [ref=e1722] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e1723]: Edit
+            - generic [ref=e1732]: Deals are not available for the contract
+            - generic [ref=e1751]: Currently, there are no forex deals attached with this contract
+            - generic [ref=e1754]:
+              - generic [ref=e1755]: Attachments
+              - link "Edit" [ref=e1756] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e1757]: Edit
+            - generic "Attached Documents" [ref=e1768]:
+              - application "Attached Documents" [ref=e1770]:
+                - rowgroup [ref=e1777]:
+                  - row "Sr. No Document Id Document Category Document Type Remarks" [ref=e1778]:
+                    - columnheader "Sr. No" [ref=e1779]:
+                      - generic [ref=e1780]:
+                        - generic [ref=e1781]: Sr. No
+                        - generic [ref=e1783]: 
+                    - columnheader "Document Id" [ref=e1784]:
+                      - generic [ref=e1785]:
+                        - generic [ref=e1786]: Document Id
+                        - generic [ref=e1788]: 
+                    - columnheader "Document Category" [ref=e1789]:
+                      - generic [ref=e1790]:
+                        - generic [ref=e1791]: Document Category
+                        - generic [ref=e1793]: 
+                    - columnheader "Document Type" [ref=e1794]:
+                      - generic [ref=e1795]:
+                        - generic [ref=e1796]: Document Type
+                        - generic [ref=e1798]: 
+                    - columnheader "Remarks" [ref=e1799]:
+                      - generic [ref=e1800]:
+                        - generic [ref=e1801]: Remarks
+                        - generic [ref=e1803]: 
+                - rowgroup [ref=e1804]:
+                  - row "1 Document Id 69351 NOPASSPORT TESTING" [ref=e1805]:
+                    - cell "1" [ref=e1806]:
+                      - generic [ref=e1807]: "1"
+                    - cell "Document Id 69351" [ref=e1808]:
+                      - link "Document Id 69351" [ref=e1809] [cursor=pointer]:
+                        - /url: "#"
+                        - text: "69351"
+                    - cell "NOPASSPORT" [ref=e1810]:
+                      - generic [ref=e1811]: NOPASSPORT
+                    - cell "TESTING" [ref=e1812]:
+                      - generic [ref=e1813]: TESTING
+                    - cell [ref=e1814]
+              - status [ref=e1815]
+              - generic [ref=e1820]: Select Row
+            - generic [ref=e1824]:
+              - generic [ref=e1827]: Special Instructions
+              - text: 
+            - generic [ref=e1830]:
+              - button "Confirm" [ref=e1832] [cursor=pointer]:
+                - generic [ref=e1834]: Confirm
+              - button "Cancel" [ref=e1836] [cursor=pointer]:
+                - generic [ref=e1838]: Cancel
+              - button "Back" [ref=e1840] [cursor=pointer]:
+                - generic [ref=e1842]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

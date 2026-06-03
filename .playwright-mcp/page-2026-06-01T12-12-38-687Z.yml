@@ -1,0 +1,150 @@
+- generic [active] [ref=e1]:
+  - complementary "Messages" [ref=e505]:
+    - generic [ref=e508]:
+      - generic [ref=e509]:
+        - text: 
+        - generic [ref=e510]: System cannot process the request currently. Please try later.
+      - generic "Close" [ref=e513]:
+        - button "Close" [ref=e514] [cursor=pointer]:
+          - generic [ref=e515]:
+            - generic [ref=e517]: 
+            - generic [ref=e519]: Close
+  - generic [ref=e113]:
+    - link "Skip to main content" [ref=e483] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e115]:
+      - banner [ref=e116]:
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic "Toggle Menu" [ref=e484]:
+                - button "Open Menu" [ref=e485] [cursor=pointer]:
+                  - generic [ref=e124]: 
+              - link "Open Dashboard" [ref=e486] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e487]
+            - generic "Search Transaction" [ref=e488]:
+              - generic [ref=e133]: 
+              - combobox "Search Transaction" [ref=e489]:
+                - textbox "Search Transaction" [ref=e490]:
+                  - /placeholder: Search
+            - generic [ref=e136]:
+              - generic "99+" [ref=e491]:
+                - button "99+" [ref=e492] [cursor=pointer]:
+                  - generic [ref=e142]:
+                    - text: 
+                    - generic [ref=e143]: 99+
+              - button "corpmaker2" [ref=e493] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - img "corpmaker2" [ref=e494]:
+                    - generic [ref=e152]: CM
+                  - text:  
+          - generic [ref=e157]:
+            - generic "Back" [ref=e497]:
+              - button "Back" [ref=e498] [cursor=pointer]:
+                - generic [ref=e499]:
+                  - generic [ref=e501]: 
+                  - generic [ref=e502]: Back
+            - heading "Amend Outward Guarantee" [level=1] [ref=e503]
+      - main [ref=e168]:
+        - generic [ref=e526]:
+          - generic [ref=e535]:
+            - generic [ref=e537]:
+              - generic [ref=e539]:
+                - generic [ref=e542]: All Parties
+                - combobox "All Parties" [ref=e543]
+              - generic [ref=e545] [cursor=pointer]: 
+            - link "Search" [ref=e549] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e550]: 
+          - generic [ref=e553]:
+            - generic [ref=e556]:
+              - generic [ref=e557]:
+                - generic [ref=e559]: 1 Record(s)
+                - generic [ref=e561]:
+                  - button "Filters" [ref=e563] [cursor=pointer]:
+                    - generic [ref=e564]:
+                      - generic [ref=e566]: 
+                      - generic [ref=e567]: Filters
+                  - button "Download" [ref=e569] [cursor=pointer]:
+                    - generic [ref=e570]:
+                      - generic [ref=e571]: 
+                      - generic [ref=e572]: Download
+                      - generic [ref=e573]: 
+                  - button "Manage Columns" [ref=e575] [cursor=pointer]:
+                    - generic [ref=e576]:
+                      - generic [ref=e578]: 
+                      - generic [ref=e579]: Manage Columns
+              - generic [ref=e581]:
+                - generic [ref=e582]:
+                  - generic [ref=e585]: Filter
+                  - textbox "Filter" [ref=e586]:
+                    - /placeholder: ""
+                - generic [ref=e588] [cursor=pointer]: 
+              - generic "List of Amendable Outward Bank Guarantees" [ref=e589]:
+                - application "List of Amendable Outward Bank Guarantees" [ref=e591]:
+                  - rowgroup [ref=e601]:
+                    - row "Guarantee Number Customer Name Applicant Name Beneficiary Name Customer Reference Number Undertaking Amount Equivalent Undertaking Amount Transaction Type" [ref=e602]:
+                      - columnheader "Guarantee Number" [ref=e603]:
+                        - generic [ref=e604]:
+                          - generic [ref=e605]: Guarantee Number
+                          - generic [ref=e607]: 
+                      - columnheader "Customer Name" [ref=e608]:
+                        - generic [ref=e609]:
+                          - generic [ref=e610]: Customer Name
+                          - generic [ref=e612]: 
+                      - columnheader "Applicant Name" [ref=e613]:
+                        - generic [ref=e614]:
+                          - generic [ref=e615]: Applicant Name
+                          - generic [ref=e617]: 
+                      - columnheader "Beneficiary Name" [ref=e618]:
+                        - generic [ref=e619]:
+                          - generic [ref=e620]: Beneficiary Name
+                          - generic [ref=e622]: 
+                      - columnheader "Customer Reference Number" [ref=e623]:
+                        - generic [ref=e624]:
+                          - generic [ref=e625]: Customer Reference Number
+                          - generic [ref=e627]: 
+                      - columnheader "Undertaking Amount" [ref=e628]:
+                        - generic [ref=e629]:
+                          - generic [ref=e630]: Undertaking Amount
+                          - generic [ref=e632]: 
+                      - columnheader "Equivalent Undertaking Amount" [ref=e633]:
+                        - generic [ref=e634]:
+                          - generic [ref=e635]: Equivalent Undertaking Amount
+                          - generic [ref=e637]: 
+                      - columnheader "Transaction Type" [ref=e638]:
+                        - generic [ref=e639]:
+                          - generic [ref=e640]: Transaction Type
+                          - generic [ref=e642]: 
+                  - rowgroup [ref=e643]:
+                    - row "PK2GUIR211250504 GOODCARE PLC GOODCARE PLC MARKS AND SPENCER £90,000.00 £90,000.00" [ref=e644]:
+                      - cell "PK2GUIR211250504" [ref=e645]:
+                        - link "PK2GUIR211250504" [ref=e650] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "GOODCARE PLC" [ref=e651]
+                      - cell "GOODCARE PLC" [ref=e652]
+                      - cell "MARKS AND SPENCER" [ref=e653]
+                      - cell [ref=e654]
+                      - cell "£90,000.00" [ref=e655]:
+                        - generic [ref=e656]: £90,000.00
+                      - cell "£90,000.00" [ref=e657]:
+                        - generic [ref=e658]: £90,000.00
+                      - cell [ref=e659]
+                - status [ref=e660]
+                - generic [ref=e665]: Select Row
+            - generic [ref=e673]:
+              - generic [ref=e675]:
+                - generic [ref=e676]: 
+                - text: All authorized and on hold transactions are listed here. Others will be listed once approved. Please contact the bank for details.
+              - generic [ref=e678]:
+                - generic [ref=e679]: 
+                - text: Displayed Local currency amount is indicative and actual amount may differ.
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                
+  - log [ref=e680]:
+    - generic [ref=e681]: Messages region has new messages. Press F6 to navigate to the most recent message region.
+    - generic [ref=e682]: Message category Error. System cannot process the request currently. Please try later.. Detail is not available.

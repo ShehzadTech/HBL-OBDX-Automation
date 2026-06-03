@@ -1,0 +1,79 @@
+[    4723ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-common/user/v1/me?locale=en-US:0
+[    6500ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://172.20.3.113:7777/digx-common/lovlookup/cz/v1/lovlookup/OTP_TIMER/OTP_TIMER?locale=en-US:0
+[    6854ms] Error: Cannot find module 'ojL10n!ojtranslations/nls/en/ojtranslations'
+    at webpackEmptyContext (http://172.20.3.113:7777/js/main.bundle.js:23591:10)
+    at eval (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojconfig.js:120:255)
+[    7282ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://172.20.3.113:7777/?ojr=login-form-main%3Bmodule%3Dwidgets%252Fpre-login:0
+[    7563ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:184:63)
+[   33663ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:172:71)
+[   39344ms] Error: Cannot find module './corporateDashboard/recent-payments/loader.js'
+    at webpackContextResolve (http://172.20.3.113:7777/js/components_file-upload_file-input_loader_js-components_origination_add-zip-code_loader_js-fra-fc5e9e.bundle.js:294:11)
+    at webpackContext (http://172.20.3.113:7777/js/components_file-upload_file-input_loader_js-components_origination_add-zip-code_loader_js-fra-fc5e9e.bundle.js:289:11)
+    at Module.getComponent (webpack-internal:///./modules/widgets.js:8:12)
+    at eval (webpack-internal:///./framework/js/utils.js:136:23)
+[  136757ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/tradeproducts/letterofcredits/TRFS?transactionType=CONVENTIONAL&locale=en:0
+[  137111ms] TypeError: Cannot read properties of undefined (reading 'name')
+    at eval (webpack-internal:///./extensions/components/letter-of-credit/amend-transfer-letter-of-credit/hooks.js:840:60)
+[  137111ms] TypeError: Cannot read properties of undefined (reading 'periodIndicator')
+    at eval (webpack-internal:///./components/letter-of-credit/amend-lc-transfer-details-init/hooks.js:233:51)
+[  903096ms] TypeError: Cannot read properties of null (reading 'refresh')
+    at eval (webpack-internal:///./extensions/components/core/docked-menu/docked-menu.js:123:62)
+[  903332ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:172:71)
+[ 1046527ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/tradeproducts/letterofcredits/TRFS?transactionType=CONVENTIONAL&locale=en:0
+[ 1046626ms] TypeError: Cannot read properties of undefined (reading 'periodIndicator')
+    at eval (webpack-internal:///./components/letter-of-credit/amend-lc-transfer-details-init/hooks.js:233:51)
+[ 1047003ms] Error: 'Too much recursion' after processing 5000 task groups.
+    at b (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:38:17)
+    at MutationObserver.c (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:38:136)
+[ 1086170ms] TypeError: Cannot set properties of null (setting 'selection')
+    at eventHandler (webpack-internal:///./extensions/components/core/docked-menu/docked-menu.js:156:85)
+    at afterNavigation (webpack-internal:///./framework/js/plugins/navigation-helper.js:230:12)
+    at eval (webpack-internal:///./framework/js/navigation.js:364:108)
+[ 1086757ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/tradeproducts/letterofcredits/PK2ELAC21126A336?transactionType=CONVENTIONAL&locale=en:0
+[ 1086843ms] TypeError: Cannot read properties of undefined (reading 'name')
+    at eval (webpack-internal:///./extensions/components/letter-of-credit/amend-review-transfer-letter-of-credit/hooks.js:755:58)
+[ 1087453ms] ReferenceError: Unable to process binding "if: function(){return billingDraftsLoaded() }"
+Message: Unable to process binding "ifnot: function(){return domUtil.small() }"
+Message: Unable to process binding "_ojCustomElement: function () {
+            const isComposite = ojcustomelementRegistry.isComposite(name);
+            const isVComponent = ojcustomelementRegistry.isVComponent(name);
+            return { skipThrottling: isComposite || isVComponent };
+          }"
+Message: totalDraftLabelFunc is not defined
+    at eval (eval at createBindingExpressionEvaluator (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojkoshared.js), <anonymous>:7:77)
+    at eval (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojknockout-base.js:458:29)
+    at e.yd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:359)
+    at e.zd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:45)
+    at e.ha (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:58:384)
+    at a.o.a.$ (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:56:147)
+    at eval (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojknockout-base.js:454:49)
+    at Object.G (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:45:458)
+    at ExpressionPropertyUpdater.setupPropertyBinding (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojknockout-base.js:453:14)
+    at setup (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojknockout-base.js:990:32)
+[ 1103257ms] Error: Cannot find module './help/null.html'
+    at http://172.20.3.113:7777/js/main.bundle.js:30888:12
+[ 1103487ms] ReferenceError: Unable to process binding "_ojCustomElement: function () {
+            const isComposite = ojcustomelementRegistry.isComposite(name);
+            const isVComponent = ojcustomelementRegistry.isVComponent(name);
+            return { skipThrottling: isComposite || isVComponent };
+          }"
+Message: totalDraftLabelFunc is not defined
+    at eval (eval at createBindingExpressionEvaluator (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojkoshared.js), <anonymous>:7:77)
+    at eval (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojknockout-base.js:458:29)
+    at e.yd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:359)
+    at e.zd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:45)
+    at e.ha (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:58:384)
+    at a.o.a.$ (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:56:147)
+    at eval (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojknockout-base.js:454:49)
+    at Object.G (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:45:458)
+    at ExpressionPropertyUpdater.setupPropertyBinding (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojknockout-base.js:453:14)
+    at setup (webpack-internal:///./node_modules/@oracle/oraclejet/dist/js/libs/oj/debug/ojknockout-base.js:990:32)
+[ 1103506ms] TypeError: Cannot read properties of null (reading 'refresh')
+    at eval (webpack-internal:///./extensions/components/core/docked-menu/docked-menu.js:123:62)
+[ 1103567ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:172:71)
+[52744481ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ http://172.20.3.113:7777/static/fonts/OracleSans_W_Ltf2a2dc711b34a1d61967.woff2:0
+[52745394ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ http://172.20.3.113:7777/static/fonts/OracleSans_W_Ltf416ef6c694bf4f2df1d.woff:0

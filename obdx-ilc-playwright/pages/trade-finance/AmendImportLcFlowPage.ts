@@ -151,10 +151,14 @@ export class AmendImportLcFlowPage {
   private goodsGrossAt(rowIdx: number): Locator {
     return this.page.locator('#gross_amount\\|input, input[aria-label*="Gross" i]').nth(rowIdx);
   }
-  private readonly addGoodsRowButton    = this.page.getByRole('link',   { name: /^Add(\sGoods\sRow)?$|^\+/i }).first()
-                                              .or(this.page.getByRole('button', { name: /^Add(\sGoods\sRow)?$/i })).first();
-  private readonly deleteGoodsRowButton = this.page.getByRole('link',   { name: /Delete/i }).first()
-                                              .or(this.page.getByRole('button', { name: /Delete/i })).first();
+  // Live DOM (2026-05): `<a id="AddGoods{nnn}" title="Add Goods" aria-label="Add Goods">` —
+  // accessible name is just "Add Goods" (not "Add Row" / "+"). Delete row is an
+  // icon-only `<a id="Remove{nnn}" title="Delete" aria-label="Delete">` rendered
+  // alongside each non-first goods row.
+  private readonly addGoodsRowButton    = this.page.locator('a[id^="AddGoods"]').first()
+                                              .or(this.page.getByRole('link', { name: /^Add Goods$/i })).first();
+  private readonly deleteGoodsRowButton = this.page.locator('a[id^="Remove"][title="Delete"]').first()
+                                              .or(this.page.getByRole('link', { name: /^Delete$/i })).first();
 
   // ────────────────────────────────────────────────────────────────────────
   // Tab 3 — Documents & Conditions
@@ -192,8 +196,21 @@ export class AmendImportLcFlowPage {
                                                 .or(this.page.locator('textarea[id*="SpecialPaymentBank" i]')).first();
   private readonly confirmationInstructionsRadio  = this.page.getByRole('radiogroup', { name: /Confirmation Instructions?/i });
   private readonly requestedConfirmationParty     = this.page.getByRole('combobox', { name: /Requested Confirmation Party/i }).first();
-  private readonly confirmingBankSwiftInput       = this.page.getByRole('textbox', { name: /Confirming Bank.*SWIFT/i })
-                                                .or(this.page.locator('input[id*="ConfirmingBank" i]')).first();
+  // Live DOM (2026-05-29): the Confirming Bank section renders ONLY AFTER
+  // Requested Confirmation Party = "Confirming Bank" is selected. Then a
+  // new radioset `RequestedConfirmationPartyDescription{nnn}` appears with
+  // SWIFT Code (checked by default) / Bank Address radios. With SWIFT Code
+  // active, a textbox with accessible name "SWIFT Code" + "Lookup SWIFT
+  // Code" link + a Verify button render. The Advising Bank section in this
+  // build always shows Bank Name/Address (no SWIFT input), so the only
+  // SWIFT-Code textbox on Tab 4 belongs to the Confirming Bank section.
+  private readonly confirmingPartyDescriptionRadioset =
+    this.page.locator('oj-radioset[id^="RequestedConfirmationPartyDescription"]').first();
+  private readonly confirmingBankSwiftInput =
+    this.page.getByRole('textbox', { name: /^SWIFT Code$/ }).first()
+      .or(this.page.locator('input[id*="ConfirmingBank" i]')).first();
+  private readonly confirmingBankLookupSwiftLink =
+    this.page.getByRole('link', { name: /Lookup SWIFT Code/i }).first();
   // Confirming Bank — prefix-stable inner-input IDs (per user's DOM dump):
   //   BankName{nnn}|input, Address{nnn}|input (no "Line" in id),
   //   AddressLine{nnn}|input with placeholder="Address 2", "Address 3".
@@ -758,6 +775,20 @@ export class AmendImportLcFlowPage {
     await this.oj.ojFillLocator(this.confirmingBankSwiftInput, swift);
   }
 
+  /** Toggle the Requested Confirmation Party Description radio. The Confirming
+   *  Bank section's SWIFT Code radio is already checked by default the moment
+   *  "Confirming Bank" is selected in the Requested Confirmation Party combo;
+   *  call this only to switch to Bank Address mode or to be defensive. */
+  async setConfirmingBankSwiftRadio(value: 'SWIFT Code' | 'Bank Address' = 'SWIFT Code'): Promise<void> {
+    const radioset = this.confirmingPartyDescriptionRadioset;
+    if (await radioset.count() === 0) return; // section not surfaced yet
+    const label = radioset.getByText(new RegExp(`^${value}$`, 'i')).first();
+    if (await label.count() > 0) {
+      await label.click();
+      await this.wait.shortPause(300);
+    }
+  }
+
   async setSenderToReceiverInfo(text: string): Promise<void> {
     await this.fillNative(this.senderToReceiverInput, text);
   }
@@ -1020,10 +1051,16 @@ export class AmendImportLcFlowPage {
     expect(found, `Expected one of [${variants.map(String).join(' | ')}] to be visible`).toBeTruthy();
   }
 
+  /** Live DOM (2026-05) — `#goodsDialog` shows:
+   *    "Goods total amount (10000) should be equal to LC amount (7500)"
+   *  with the actual numbers interpolated. Match the literal "should be equal to"
+   *  phrasing plus legacy variants. */
   async assertGoodsTotalMismatchError(): Promise<void> {
     await this.assertVisibleError(
-      /Goods total amount must equal LC Amount/i,
-      /Goods total amount should equal LC amount/i,
+      /Goods total amount\s*\(.*?\)\s*should be equal to LC amount/i,
+      /Goods total amount.*should be equal to LC amount/i,
+      /Goods total amount.*must equal LC Amount/i,
+      /Goods total amount.*should equal LC amount/i,
     );
   }
 

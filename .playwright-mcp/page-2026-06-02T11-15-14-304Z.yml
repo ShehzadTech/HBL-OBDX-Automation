@@ -1,0 +1,59 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e96]:
+    - link "Skip to main content" [ref=e97] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e98]:
+      - banner [ref=e99]:
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - generic "Toggle Menu" [ref=e103]:
+                - button "Open Menu" [ref=e104] [cursor=pointer]:
+                  - generic [ref=e107]: 
+              - link "Open Dashboard" [ref=e109] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e110]
+            - generic "Search Transaction" [ref=e114]:
+              - generic [ref=e116]: 
+              - combobox "Search Transaction" [ref=e117]:
+                - textbox "Search Transaction" [ref=e118]:
+                  - /placeholder: Search
+            - generic [ref=e119]:
+              - generic "99+" [ref=e121]:
+                - button "99+" [ref=e122] [cursor=pointer]:
+                  - generic [ref=e125]:
+                    - text: 
+                    - generic [ref=e126]: 99+
+              - button "corpmaker2" [ref=e129] [cursor=pointer]:
+                - generic [ref=e130]:
+                  - img "corpmaker2" [ref=e132]:
+                    - generic [ref=e135]: CM
+                  - text:  
+          - generic [ref=e141]:
+            - heading "Overview" [level=1] [ref=e142]
+            - generic "Personalization Menu" [ref=e145]:
+              - button "Personalization Menu" [ref=e146] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - generic [ref=e148]: Personalization Menu
+                  - generic [ref=e149]: 
+      - main [ref=e151]:
+        - generic [ref=e170]:
+          - heading "Quick Links" [level=2] [ref=e175]
+          - list [ref=e179]:
+            - listitem [ref=e180]:
+              - link "Make Payment" [ref=e181] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e182]: Make Payment
+            - listitem [ref=e183]:
+              - link "File Upload" [ref=e184] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e185]: File Upload
+            - listitem [ref=e186]:
+              - link "Uploaded Files Inquiry" [ref=e187] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e188]: Uploaded Files Inquiry
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:   兩                                   

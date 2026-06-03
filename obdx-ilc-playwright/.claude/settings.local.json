@@ -24,7 +24,20 @@
       "Bash(grep -E \"^\\\\s+[a-z-]+:\\\\s*$|image:\" docker-compose.yml)",
       "WebSearch",
       "WebFetch(domain:github.com)",
-      "WebFetch(domain:raw.githubusercontent.com)"
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_wait_for",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_close",
+      "Bash(grep -E \"^\\(d|-\\).*?\\\\s+\\(\\\\..*|test-run\\\\.log|.*\\\\.log|.*\\\\.tmp|.*~|.*\\\\.bak\\)$\")",
+      "Bash(grep -iE \"\\(log|md|txt|html|json|bak|tmp\\)$\")",
+      "Read(//d/QA Artifacts/HBL-TradeFinance-Automation-main/**)",
+      "Read(//d//**)",
+      "Bash(grep -E \"\\\\.yml$|\\\\.png$|\\\\.html$\")",
+      "Bash(awk '{print $5, $NF}')"
     ]
   }
 }

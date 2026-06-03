@@ -191,6 +191,29 @@ export class ViewImportLcFlowPage {
     await expect(this.noRecordsMessage).toBeVisible({ timeout: 10000 });
   }
 
+  /**
+   * Filter the listing by an OBDX reference number OR LC Number. The single
+   * column-overlay Filter textbox matches across visible columns, so the same
+   * input works for either reference type. Used by TC-BS-030.
+   */
+  async filterByReference(ref: string): Promise<void> {
+    await this.filterByLcNumber(ref);
+  }
+
+  /**
+   * Assert a row containing the given reference text is visible in the listing.
+   * Used after `filterByReference` to confirm the LC surfaced. Matches either
+   * the LC Number cell or the Obdx Reference Number cell since both render as
+   * cell text in the same row.
+   */
+  async assertLcRowVisible(ref: string): Promise<void> {
+    const row = this.page
+      .getByRole('row', { name: new RegExp(ref, 'i') })
+      .or(this.page.locator('tr, [role="row"]').filter({ hasText: ref }))
+      .first();
+    await expect(row).toBeVisible({ timeout: 15000 });
+  }
+
   // ════════════════════════════════════════════════════════════════════════
   // Header summary bar — read-only assertions
   // ════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,275 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e92]:
+    - link "Skip to main content" [ref=e93] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e94]:
+      - banner [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - generic "Toggle Menu" [ref=e99]:
+                - button "Open Menu" [ref=e100] [cursor=pointer]:
+                  - generic [ref=e103]: 
+              - link "Open Dashboard" [ref=e105] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e106]
+            - generic "Search Transaction" [ref=e110]:
+              - generic [ref=e112]: 
+              - combobox "Search Transaction" [ref=e113]:
+                - textbox "Search Transaction" [ref=e114]:
+                  - /placeholder: Search
+            - generic [ref=e115]:
+              - generic "99+" [ref=e117]:
+                - button "99+" [ref=e118] [cursor=pointer]:
+                  - generic [ref=e121]:
+                    - text: 
+                    - generic [ref=e122]: 99+
+              - button "corpmaker2" [ref=e125] [cursor=pointer]:
+                - generic [ref=e126]:
+                  - img "corpmaker2" [ref=e128]:
+                    - generic [ref=e131]: CM
+                  - text:  
+          - generic [ref=e136]:
+            - generic "Back" [ref=e350]:
+              - button "Back" [ref=e351] [cursor=pointer]:
+                - generic [ref=e352]:
+                  - generic [ref=e354]: 
+                  - generic [ref=e355]: Back
+            - generic [ref=e137]:
+              - heading "View Import Letter Of Credit" [level=1] [ref=e356]
+              - generic [ref=e596]: GULKBERG II LAHORE PAKISTAN |
+      - main [ref=e147]:
+        - generic [ref=e604]:
+          - generic [ref=e616]:
+            - generic [ref=e618]:
+              - generic [ref=e625]:
+                - generic [ref=e628]: LC Reference No.
+                - textbox "LC Reference No." [ref=e630]
+              - generic [ref=e635]: Active
+            - generic [ref=e640]:
+              - generic [ref=e643]: Obdx Reference Number
+              - textbox "Obdx Reference Number" [ref=e645]
+            - generic [ref=e650]:
+              - generic [ref=e653]: Product
+              - textbox "Product" [ref=e655]
+            - generic [ref=e660]:
+              - generic [ref=e663]: LC Amount
+              - textbox "LC Amount" [ref=e665]
+            - generic [ref=e670]:
+              - generic [ref=e673]: Date of Expiry
+              - textbox "Date of Expiry" [ref=e675]
+          - generic [ref=e677]:
+            - generic [ref=e682]:
+              - text: 
+              - tablist "View LC Screens" [ref=e685]:
+                - tab "LC Details" [selected] [ref=e686] [cursor=pointer]:
+                  - generic [ref=e688]: LC Details
+                - tab "Attached Documents" [ref=e689] [cursor=pointer]:
+                  - generic [ref=e691]: Attached Documents
+                - tab "Amendments" [ref=e692] [cursor=pointer]:
+                  - generic [ref=e694]: Amendments
+                - tab "Bills" [ref=e695] [cursor=pointer]:
+                  - generic [ref=e697]: Bills
+                - tab "Shipping Guarantee" [ref=e698] [cursor=pointer]:
+                  - generic [ref=e700]: Shipping Guarantee
+                - tab "Linkages" [ref=e701] [cursor=pointer]:
+                  - generic [ref=e703]: Linkages
+                - tab "Charges, Commissions and Taxes" [ref=e704] [cursor=pointer]:
+                  - generic [ref=e706]: Charges, Commissions and Taxes
+                - tab "SWIFT Messages" [ref=e707] [cursor=pointer]:
+                  - generic [ref=e709]: SWIFT Messages
+                - tab "Banks" [ref=e710] [cursor=pointer]:
+                  - generic [ref=e712]: Banks
+                - tab "Assignment" [ref=e713] [cursor=pointer]:
+                  - generic [ref=e715]: Assignment
+                - tab "Transferred LC" [ref=e716] [cursor=pointer]:
+                  - generic [ref=e718]: Transferred LC
+              - text: 
+            - generic [ref=e720]:
+              - generic [ref=e724]:
+                - generic [ref=e730]: LC Details
+                - button "Copy & Initiate" [ref=e733] [cursor=pointer]:
+                  - generic [ref=e735]: Copy & Initiate
+              - generic [ref=e737]:
+                - generic [ref=e738]:
+                  - generic [ref=e739]:
+                    - generic [ref=e740]:
+                      - generic [ref=e741]: 51A
+                      - generic [ref=e742]:
+                        - generic [ref=e746]: Applicant
+                        - generic [ref=e748]: GULKBERG II LAHORE PAKISTAN
+                      - generic [ref=e753]: Address
+                      - generic [ref=e754]:
+                        - generic [ref=e758]: Country
+                        - generic [ref=e760]: Pakistan
+                      - generic [ref=e761]:
+                        - generic [ref=e765]: Date of Application
+                        - generic [ref=e767]: 11/21/2025
+                    - generic [ref=e768]:
+                      - generic [ref=e769]: 40A
+                      - generic [ref=e770]:
+                        - generic [ref=e774]: Type of Documentary Credit
+                        - generic [ref=e775]: Non Transferable
+                        - generic [ref=e777]: Non Revolving
+                      - generic [ref=e782]: LC Type
+                      - generic [ref=e787]: Product
+                  - generic [ref=e788]:
+                    - generic [ref=e789]:
+                      - generic [ref=e790]: 31D
+                      - generic [ref=e792]:
+                        - generic [ref=e794]:
+                          - generic [ref=e798]: Date of Expiry
+                          - generic [ref=e799]: 7/30/2026
+                        - generic [ref=e801]:
+                          - generic [ref=e805]: Place of Expiry
+                          - generic [ref=e806]: PAKISTAN
+                      - generic [ref=e807]:
+                        - generic [ref=e808]: 31B
+                        - generic [ref=e809]:
+                          - generic [ref=e813]: LC Amount
+                          - generic [ref=e814]: $5,555.00
+                          - generic [ref=e815]: "Local Currency Equivalent : MVR7,131.23"
+                    - generic [ref=e816]:
+                      - generic [ref=e817]: "59"
+                      - generic [ref=e818]:
+                        - generic [ref=e822]: Beneficiary Name
+                        - generic [ref=e824]: AGROCORP INTERNATIONAL PTE LTD
+                      - generic [ref=e825]:
+                        - generic [ref=e829]: Address
+                        - generic [ref=e831]: 10 ANSON ROAD HEX32-03
+                        - generic [ref=e833]: INTERNATIONAL PLAZA
+                        - generic [ref=e835]: SINGAPORE 079903
+                      - generic [ref=e836]:
+                        - generic [ref=e840]: Country
+                        - generic [ref=e842]: Singapore
+                  - link "View Availments" [ref=e846] [cursor=pointer]:
+                    - /url: "#"
+                  - link "More Information" [ref=e850] [cursor=pointer]:
+                    - /url: "#"
+                - generic [ref=e851]: Goods and Shipment
+                - generic [ref=e852]:
+                  - generic [ref=e853]:
+                    - generic [ref=e854]:
+                      - generic [ref=e856]: 43P
+                      - generic [ref=e857]:
+                        - generic [ref=e861]: Partial Shipment
+                        - generic [ref=e862]: Allowed
+                    - generic [ref=e863]:
+                      - generic [ref=e865]: 43T
+                      - generic [ref=e866]:
+                        - generic [ref=e870]: Transshipment
+                        - generic [ref=e871]: Allowed
+                  - generic [ref=e872]:
+                    - generic [ref=e873]:
+                      - generic [ref=e875]: 44A
+                      - generic [ref=e876]:
+                        - generic [ref=e880]: Place of Taking in Charge
+                        - generic [ref=e881]: CHINA
+                    - generic [ref=e882]:
+                      - generic [ref=e884]: 44E
+                      - generic [ref=e885]:
+                        - generic [ref=e889]: Port of Loading/Airport of Departure
+                        - generic [ref=e890]: ANY PORT IN CHINA
+                  - generic [ref=e891]:
+                    - generic [ref=e892]:
+                      - generic [ref=e894]: 44F
+                      - generic [ref=e895]:
+                        - generic [ref=e899]: Port of Discharge/Airport of Destination
+                        - generic [ref=e900]: ANY PORT IN SINGAPORE
+                    - generic [ref=e902]:
+                      - generic [ref=e904]: 44B
+                      - generic [ref=e908]: Place of Final Destination/For Transportation
+                      - generic [ref=e909]: PAKISTAN
+                  - generic [ref=e910]:
+                    - generic [ref=e912]: 44C/44D
+                    - generic [ref=e914]:
+                      - generic [ref=e918]: Shipment
+                      - generic [ref=e919]: Date
+                    - generic [ref=e921]:
+                      - generic [ref=e925]: Latest Shipment Date
+                      - generic [ref=e926]: 6/30/2026
+                - link "More Information" [ref=e930] [cursor=pointer]:
+                  - /url: "#"
+                - generic [ref=e931]: Documents
+                - generic [ref=e932]:
+                  - generic "Document Table" [ref=e936]:
+                    - application "Document Table" [ref=e938]:
+                      - rowgroup [ref=e944]:
+                        - row "Document Name Original Copies Clause" [ref=e945]:
+                          - columnheader "Document Name" [ref=e946]:
+                            - generic [ref=e948]: Document Name
+                          - columnheader "Original" [ref=e949]:
+                            - generic [ref=e951]: Original
+                          - columnheader "Copies" [ref=e952]:
+                            - generic [ref=e954]: Copies
+                          - columnheader "Clause" [ref=e955]:
+                            - generic [ref=e957]: Clause
+                      - rowgroup [ref=e958]:
+                        - row "47A 0/0 View" [ref=e959]:
+                          - cell "47A" [ref=e960]
+                          - cell "0/0" [ref=e961]
+                          - cell [ref=e962]
+                          - cell "View" [ref=e963]:
+                            - link "View" [ref=e964] [cursor=pointer]:
+                              - /url: "#"
+                        - row "46A 0/0 View" [ref=e965]:
+                          - cell "46A" [ref=e966]
+                          - cell "0/0" [ref=e967]
+                          - cell [ref=e968]
+                          - cell "View" [ref=e969]:
+                            - link "View" [ref=e970] [cursor=pointer]:
+                              - /url: "#"
+                        - row "45A 0/0 View" [ref=e971]:
+                          - cell "45A" [ref=e972]
+                          - cell "0/0" [ref=e973]
+                          - cell [ref=e974]
+                          - cell "View" [ref=e975]:
+                            - link "View" [ref=e976] [cursor=pointer]:
+                              - /url: "#"
+                        - row "48 0/0 View" [ref=e977]:
+                          - cell "48" [ref=e978]
+                          - cell "0/0" [ref=e979]
+                          - cell [ref=e980]
+                          - cell "View" [ref=e981]:
+                            - link "View" [ref=e982] [cursor=pointer]:
+                              - /url: "#"
+                    - status [ref=e983]
+                    - generic [ref=e988]: Select Row
+                  - link "More Information" [ref=e994] [cursor=pointer]:
+                    - /url: "#"
+                - generic [ref=e995]: Instruction
+                - generic [ref=e996]:
+                  - generic [ref=e997]:
+                    - generic [ref=e998]:
+                      - generic [ref=e999]: 49G
+                      - generic [ref=e1000]:
+                        - generic [ref=e1004]: Special Payment Conditions for Beneficiary
+                        - generic [ref=e1005]: SPECIAL PAYMENT Conditions for Beneficiary FIELD
+                    - generic [ref=e1006]:
+                      - generic [ref=e1007]: 49H
+                      - generic [ref=e1011]: Special Payment Conditions for Bank Only
+                      - generic [ref=e1012]: SPECIAL PAYMENT FOR BANK
+                  - generic [ref=e1013]:
+                    - generic [ref=e1015]: "49"
+                    - generic [ref=e1016]:
+                      - generic [ref=e1020]: Confirmation Instructions
+                      - generic [ref=e1021]: Confirm
+                    - generic [ref=e1022]:
+                      - generic [ref=e1026]: Confirmation Expiry Date
+                      - generic [ref=e1027]: 7/30/2026
+                  - generic [ref=e1029]:
+                    - generic [ref=e1030]: 58A
+                    - generic [ref=e1034]: Requested Confirmation Party
+                    - generic [ref=e1040]: "-"
+                  - link "More Information" [ref=e1044] [cursor=pointer]:
+                    - /url: "#"
+              - button "Back" [ref=e1047] [cursor=pointer]:
+                - generic [ref=e1049]: Back
+              - generic [ref=e1050]:
+                - generic [ref=e1051]: 
+                - text: Displayed Local currency amount is indicative and actual amount may differ.
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

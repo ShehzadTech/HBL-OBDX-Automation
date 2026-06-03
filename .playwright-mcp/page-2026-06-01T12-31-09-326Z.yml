@@ -1,0 +1,382 @@
+- generic [ref=e1]:
+  - generic [ref=e129]:
+    - link "Skip to main content" [ref=e737] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e131]:
+      - banner [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic "Toggle Menu" [ref=e738]:
+                - button "Open Menu" [ref=e739] [cursor=pointer]:
+                  - generic [ref=e140]: 
+              - link "Open Dashboard" [ref=e740] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e741]
+            - generic "Search Transaction" [ref=e742]:
+              - generic [ref=e149]: 
+              - combobox "Search Transaction" [ref=e743]:
+                - textbox "Search Transaction" [ref=e744]:
+                  - /placeholder: Search
+            - generic [ref=e152]:
+              - generic "99+" [ref=e745]:
+                - button "99+" [ref=e746] [cursor=pointer]:
+                  - generic [ref=e158]:
+                    - text: 
+                    - generic [ref=e159]: 99+
+              - button "corpmaker2" [ref=e747] [cursor=pointer]:
+                - generic [ref=e163]:
+                  - img "corpmaker2" [ref=e748]:
+                    - generic [ref=e168]: CM
+                  - text:  
+          - generic [ref=e173]:
+            - generic "Back" [ref=e751]:
+              - button "Back" [ref=e752] [cursor=pointer]:
+                - generic [ref=e753]:
+                  - generic [ref=e755]: 
+                  - generic [ref=e756]: Back
+            - generic [ref=e174]:
+              - heading "Amend Transfer Letter Of Credit" [level=1] [ref=e758]
+              - generic [ref=e759]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e184]:
+        - generic [ref=e779]:
+          - generic [ref=e788]:
+            - generic [ref=e790]:
+              - generic [ref=e792]:
+                - generic [ref=e795]: All Parties
+                - combobox "All Parties" [ref=e796]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW
+              - generic [ref=e798] [cursor=pointer]: 
+            - link "Search" [active] [ref=e802] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e803]: 
+          - generic [ref=e806]:
+            - generic [ref=e809]:
+              - generic [ref=e810]:
+                - generic [ref=e812]: 94 Record(s)
+                - generic [ref=e814]:
+                  - button "Filters" [ref=e816] [cursor=pointer]:
+                    - generic [ref=e817]:
+                      - generic [ref=e819]: 
+                      - generic [ref=e820]: Filters
+                  - button "Download" [ref=e822] [cursor=pointer]:
+                    - generic [ref=e823]:
+                      - generic [ref=e824]: 
+                      - generic [ref=e825]: Download
+                      - generic [ref=e826]: 
+                  - button "Manage Columns" [ref=e828] [cursor=pointer]:
+                    - generic [ref=e829]:
+                      - generic [ref=e831]: 
+                      - generic [ref=e832]: Manage Columns
+              - generic [ref=e834]:
+                - generic [ref=e835]:
+                  - generic [ref=e838]: Filter
+                  - textbox "Filter" [ref=e839]:
+                    - /placeholder: ""
+                - generic [ref=e841] [cursor=pointer]: 
+              - generic "List of Amendable Transfer Letter Of Credits" [ref=e842]:
+                - application "List of Amendable Transfer Letter Of Credits" [ref=e844]:
+                  - rowgroup [ref=e853]:
+                    - row "LC Number Parent LC Number First Beneficiary Name Second Beneficiary Name Issue Date Date of Expiry LC Amount" [ref=e854]:
+                      - columnheader "LC Number" [ref=e855]:
+                        - generic [ref=e856]:
+                          - generic [ref=e857]: LC Number
+                          - generic [ref=e859]: 
+                      - columnheader "Parent LC Number" [ref=e860]:
+                        - generic [ref=e861]:
+                          - generic [ref=e862]: Parent LC Number
+                          - generic [ref=e864]: 
+                      - columnheader "First Beneficiary Name" [ref=e865]:
+                        - generic [ref=e866]:
+                          - generic [ref=e867]: First Beneficiary Name
+                          - generic [ref=e869]: 
+                      - columnheader "Second Beneficiary Name" [ref=e870]:
+                        - generic [ref=e871]:
+                          - generic [ref=e872]: Second Beneficiary Name
+                          - generic [ref=e874]: 
+                      - columnheader "Issue Date" [ref=e875]:
+                        - generic [ref=e876]:
+                          - generic [ref=e877]: Issue Date
+                          - generic [ref=e879]: 
+                      - columnheader "Date of Expiry" [ref=e880]:
+                        - generic [ref=e881]:
+                          - generic [ref=e882]: Date of Expiry
+                          - generic [ref=e884]: 
+                      - columnheader "LC Amount" [ref=e885]:
+                        - generic [ref=e886]:
+                          - generic [ref=e887]: LC Amount
+                          - generic [ref=e889]: 
+                  - rowgroup [ref=e890]:
+                    - row "PK2ELAC21126A336 PK2ELAN230891001 Goodcare PLC UAE Walkin 3/30/2023 6/28/2023 £10,000.00" [ref=e891]:
+                      - cell "PK2ELAC21126A336" [ref=e892]:
+                        - link "PK2ELAC21126A336" [ref=e897] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230891001" [ref=e898]
+                      - cell "Goodcare PLC" [ref=e899]
+                      - cell "UAE Walkin" [ref=e900]
+                      - cell "3/30/2023" [ref=e901]:
+                        - generic [ref=e902]: 3/30/2023
+                      - cell "6/28/2023" [ref=e903]:
+                        - generic [ref=e904]: 6/28/2023
+                      - cell "£10,000.00" [ref=e905]:
+                        - generic [ref=e906]: £10,000.00
+                    - row "PK2TRFU230892007 PK2ELAN230891001 Goodcare PLC UAE Walkin 3/30/2023 6/28/2023 £10,000.00" [ref=e907]:
+                      - cell "PK2TRFU230892007" [ref=e908]:
+                        - link "PK2TRFU230892007" [ref=e913] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230891001" [ref=e914]
+                      - cell "Goodcare PLC" [ref=e915]
+                      - cell "UAE Walkin" [ref=e916]
+                      - cell "3/30/2023" [ref=e917]:
+                        - generic [ref=e918]: 3/30/2023
+                      - cell "6/28/2023" [ref=e919]:
+                        - generic [ref=e920]: 6/28/2023
+                      - cell "£10,000.00" [ref=e921]:
+                        - generic [ref=e922]: £10,000.00
+                    - row "PK2TRFU230892006 PK2ELAN230891001 Goodcare PLC UAE Walkin 3/30/2023 6/28/2023 £20,000.00" [ref=e923]:
+                      - cell "PK2TRFU230892006" [ref=e924]:
+                        - link "PK2TRFU230892006" [ref=e929] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230891001" [ref=e930]
+                      - cell "Goodcare PLC" [ref=e931]
+                      - cell "UAE Walkin" [ref=e932]
+                      - cell "3/30/2023" [ref=e933]:
+                        - generic [ref=e934]: 3/30/2023
+                      - cell "6/28/2023" [ref=e935]:
+                        - generic [ref=e936]: 6/28/2023
+                      - cell "£20,000.00" [ref=e937]:
+                        - generic [ref=e938]: £20,000.00
+                    - row "PK2TRFU230891503 PK2ELAN230891001 Goodcare PLC UAE Walkin 3/30/2023 6/28/2023 £5,000.00" [ref=e939]:
+                      - cell "PK2TRFU230891503" [ref=e940]:
+                        - link "PK2TRFU230891503" [ref=e945] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230891001" [ref=e946]
+                      - cell "Goodcare PLC" [ref=e947]
+                      - cell "UAE Walkin" [ref=e948]
+                      - cell "3/30/2023" [ref=e949]:
+                        - generic [ref=e950]: 3/30/2023
+                      - cell "6/28/2023" [ref=e951]:
+                        - generic [ref=e952]: 6/28/2023
+                      - cell "£5,000.00" [ref=e953]:
+                        - generic [ref=e954]: £5,000.00
+                    - row "PK2TRFS230890506 PK2ELAC230893006 Goodcare PLC UAE Walkin 3/30/2023 6/28/2023 £100.00" [ref=e955]:
+                      - cell "PK2TRFS230890506" [ref=e956]:
+                        - link "PK2TRFS230890506" [ref=e961] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAC230893006" [ref=e962]
+                      - cell "Goodcare PLC" [ref=e963]
+                      - cell "UAE Walkin" [ref=e964]
+                      - cell "3/30/2023" [ref=e965]:
+                        - generic [ref=e966]: 3/30/2023
+                      - cell "6/28/2023" [ref=e967]:
+                        - generic [ref=e968]: 6/28/2023
+                      - cell "£100.00" [ref=e969]:
+                        - generic [ref=e970]: £100.00
+                    - row "PK2TRFS230892065 PK2ELAC230893006 Goodcare PLC UAE Walkin 3/30/2023 6/28/2023 £2,000.00" [ref=e971]:
+                      - cell "PK2TRFS230892065" [ref=e972]:
+                        - link "PK2TRFS230892065" [ref=e977] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAC230893006" [ref=e978]
+                      - cell "Goodcare PLC" [ref=e979]
+                      - cell "UAE Walkin" [ref=e980]
+                      - cell "3/30/2023" [ref=e981]:
+                        - generic [ref=e982]: 3/30/2023
+                      - cell "6/28/2023" [ref=e983]:
+                        - generic [ref=e984]: 6/28/2023
+                      - cell "£2,000.00" [ref=e985]:
+                        - generic [ref=e986]: £2,000.00
+                    - row "PK2TRFS231511502 PK2ELAC231513009 Goodcare PLC NATIONAL FREIGHT CORP 5/31/2023 8/29/2023 £100.00" [ref=e987]:
+                      - cell "PK2TRFS231511502" [ref=e988]:
+                        - link "PK2TRFS231511502" [ref=e993] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAC231513009" [ref=e994]
+                      - cell "Goodcare PLC" [ref=e995]
+                      - cell "NATIONAL FREIGHT CORP" [ref=e996]
+                      - cell "5/31/2023" [ref=e997]:
+                        - generic [ref=e998]: 5/31/2023
+                      - cell "8/29/2023" [ref=e999]:
+                        - generic [ref=e1000]: 8/29/2023
+                      - cell "£100.00" [ref=e1001]:
+                        - generic [ref=e1002]: £100.00
+                    - row "PK2TRFS23184A6Y1 PK2ELAC23184AD49 Goodcare PLC Thuraya 7/3/2023 7/31/2023 £20,000.00" [ref=e1003]:
+                      - cell "PK2TRFS23184A6Y1" [ref=e1004]:
+                        - link "PK2TRFS23184A6Y1" [ref=e1009] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAC23184AD49" [ref=e1010]
+                      - cell "Goodcare PLC" [ref=e1011]
+                      - cell "Thuraya" [ref=e1012]
+                      - cell "7/3/2023" [ref=e1013]:
+                        - generic [ref=e1014]: 7/3/2023
+                      - cell "7/31/2023" [ref=e1015]:
+                        - generic [ref=e1016]: 7/31/2023
+                      - cell "£20,000.00" [ref=e1017]:
+                        - generic [ref=e1018]: £20,000.00
+                    - row "PK2TRFU231852502 PK2ELAN231856001 Goodcare PLC LuLu Group International 7/4/2023 9/30/2023 £100.00" [ref=e1019]:
+                      - cell "PK2TRFU231852502" [ref=e1020]:
+                        - link "PK2TRFU231852502" [ref=e1025] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN231856001" [ref=e1026]
+                      - cell "Goodcare PLC" [ref=e1027]
+                      - cell "LuLu Group International" [ref=e1028]
+                      - cell "7/4/2023" [ref=e1029]:
+                        - generic [ref=e1030]: 7/4/2023
+                      - cell "9/30/2023" [ref=e1031]:
+                        - generic [ref=e1032]: 9/30/2023
+                      - cell "£100.00" [ref=e1033]:
+                        - generic [ref=e1034]: £100.00
+                    - row "PK2TRFU231854001 PK2ELAN231857001 Goodcare PLC Emaar Properties 7/4/2023 1/4/2024 £100.00" [ref=e1035]:
+                      - cell "PK2TRFU231854001" [ref=e1036]:
+                        - link "PK2TRFU231854001" [ref=e1041] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN231857001" [ref=e1042]
+                      - cell "Goodcare PLC" [ref=e1043]
+                      - cell "Emaar Properties" [ref=e1044]
+                      - cell "7/4/2023" [ref=e1045]:
+                        - generic [ref=e1046]: 7/4/2023
+                      - cell "1/4/2024" [ref=e1047]:
+                        - generic [ref=e1048]: 1/4/2024
+                      - cell "£100.00" [ref=e1049]:
+                        - generic [ref=e1050]: £100.00
+                    - row "PK2TRFS230904508 PK2ELAC230310587 Goodcare PLC UAE Walkin 3/31/2023 5/1/2023 £1,000.00" [ref=e1051]:
+                      - cell "PK2TRFS230904508" [ref=e1052]:
+                        - link "PK2TRFS230904508" [ref=e1057] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAC230310587" [ref=e1058]
+                      - cell "Goodcare PLC" [ref=e1059]
+                      - cell "UAE Walkin" [ref=e1060]
+                      - cell "3/31/2023" [ref=e1061]:
+                        - generic [ref=e1062]: 3/31/2023
+                      - cell "5/1/2023" [ref=e1063]:
+                        - generic [ref=e1064]: 5/1/2023
+                      - cell "£1,000.00" [ref=e1065]:
+                        - generic [ref=e1066]: £1,000.00
+                    - row "PK2TRFU231810002 PK2ELAN231180002 Goodcare PLC Aldar Properties 6/30/2023 7/27/2023 £2,000.00" [ref=e1067]:
+                      - cell "PK2TRFU231810002" [ref=e1068]:
+                        - link "PK2TRFU231810002" [ref=e1073] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN231180002" [ref=e1074]
+                      - cell "Goodcare PLC" [ref=e1075]
+                      - cell "Aldar Properties" [ref=e1076]
+                      - cell "6/30/2023" [ref=e1077]:
+                        - generic [ref=e1078]: 6/30/2023
+                      - cell "7/27/2023" [ref=e1079]:
+                        - generic [ref=e1080]: 7/27/2023
+                      - cell "£2,000.00" [ref=e1081]:
+                        - generic [ref=e1082]: £2,000.00
+                    - row "PK2TRFU231811504 PK2ELAN231180002 Goodcare PLC Aldar Properties 6/30/2023 7/27/2023 £800.00" [ref=e1083]:
+                      - cell "PK2TRFU231811504" [ref=e1084]:
+                        - link "PK2TRFU231811504" [ref=e1089] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN231180002" [ref=e1090]
+                      - cell "Goodcare PLC" [ref=e1091]
+                      - cell "Aldar Properties" [ref=e1092]
+                      - cell "6/30/2023" [ref=e1093]:
+                        - generic [ref=e1094]: 6/30/2023
+                      - cell "7/27/2023" [ref=e1095]:
+                        - generic [ref=e1096]: 7/27/2023
+                      - cell "£800.00" [ref=e1097]:
+                        - generic [ref=e1098]: £800.00
+                    - row "PK2TRFU231511501 PK2ELAN231513001 Goodcare PLC National Bank of Abu Dhabi 5/31/2023 8/29/2023 £8,000.00" [ref=e1099]:
+                      - cell "PK2TRFU231511501" [ref=e1100]:
+                        - link "PK2TRFU231511501" [ref=e1105] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN231513001" [ref=e1106]
+                      - cell "Goodcare PLC" [ref=e1107]
+                      - cell "National Bank of Abu Dhabi" [ref=e1108]
+                      - cell "5/31/2023" [ref=e1109]:
+                        - generic [ref=e1110]: 5/31/2023
+                      - cell "8/29/2023" [ref=e1111]:
+                        - generic [ref=e1112]: 8/29/2023
+                      - cell "£8,000.00" [ref=e1113]:
+                        - generic [ref=e1114]: £8,000.00
+                    - row "PK2TRFU230902008 PK2ELAN230590014 Goodcare PLC UAE Walkin 3/31/2023 5/29/2023 €1,000.00" [ref=e1115]:
+                      - cell "PK2TRFU230902008" [ref=e1116]:
+                        - link "PK2TRFU230902008" [ref=e1121] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230590014" [ref=e1122]
+                      - cell "Goodcare PLC" [ref=e1123]
+                      - cell "UAE Walkin" [ref=e1124]
+                      - cell "3/31/2023" [ref=e1125]:
+                        - generic [ref=e1126]: 3/31/2023
+                      - cell "5/29/2023" [ref=e1127]:
+                        - generic [ref=e1128]: 5/29/2023
+                      - cell "€1,000.00" [ref=e1129]:
+                        - generic [ref=e1130]: €1,000.00
+                    - row "PK2TRFU230902018 PK2ELAN230590014 Goodcare PLC UAE Walkin 3/31/2023 5/29/2023 €1,000.00" [ref=e1131]:
+                      - cell "PK2TRFU230902018" [ref=e1132]:
+                        - link "PK2TRFU230902018" [ref=e1137] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230590014" [ref=e1138]
+                      - cell "Goodcare PLC" [ref=e1139]
+                      - cell "UAE Walkin" [ref=e1140]
+                      - cell "3/31/2023" [ref=e1141]:
+                        - generic [ref=e1142]: 3/31/2023
+                      - cell "5/29/2023" [ref=e1143]:
+                        - generic [ref=e1144]: 5/29/2023
+                      - cell "€1,000.00" [ref=e1145]:
+                        - generic [ref=e1146]: €1,000.00
+                    - row "PK2TRFU230902009 PK2ELAN230590014 Goodcare PLC UAE Walkin 3/31/2023 5/29/2023 €1,000.00" [ref=e1147]:
+                      - cell "PK2TRFU230902009" [ref=e1148]:
+                        - link "PK2TRFU230902009" [ref=e1153] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230590014" [ref=e1154]
+                      - cell "Goodcare PLC" [ref=e1155]
+                      - cell "UAE Walkin" [ref=e1156]
+                      - cell "3/31/2023" [ref=e1157]:
+                        - generic [ref=e1158]: 3/31/2023
+                      - cell "5/29/2023" [ref=e1159]:
+                        - generic [ref=e1160]: 5/29/2023
+                      - cell "€1,000.00" [ref=e1161]:
+                        - generic [ref=e1162]: €1,000.00
+                    - row "PK2TRFU230903509 PK2ELAN230590014 Goodcare PLC UAE Walkin 3/31/2023 5/29/2023 €1,000.00" [ref=e1163]:
+                      - cell "PK2TRFU230903509" [ref=e1164]:
+                        - link "PK2TRFU230903509" [ref=e1169] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230590014" [ref=e1170]
+                      - cell "Goodcare PLC" [ref=e1171]
+                      - cell "UAE Walkin" [ref=e1172]
+                      - cell "3/31/2023" [ref=e1173]:
+                        - generic [ref=e1174]: 3/31/2023
+                      - cell "5/29/2023" [ref=e1175]:
+                        - generic [ref=e1176]: 5/29/2023
+                      - cell "€1,000.00" [ref=e1177]:
+                        - generic [ref=e1178]: €1,000.00
+                    - row "PK2TRFU231510508 PK2ELAN230590014 Goodcare PLC LuLu Group International 5/31/2023 6/30/2023 €1,000.00" [ref=e1179]:
+                      - cell "PK2TRFU231510508" [ref=e1180]:
+                        - link "PK2TRFU231510508" [ref=e1185] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230590014" [ref=e1186]
+                      - cell "Goodcare PLC" [ref=e1187]
+                      - cell "LuLu Group International" [ref=e1188]
+                      - cell "5/31/2023" [ref=e1189]:
+                        - generic [ref=e1190]: 5/31/2023
+                      - cell "6/30/2023" [ref=e1191]:
+                        - generic [ref=e1192]: 6/30/2023
+                      - cell "€1,000.00" [ref=e1193]:
+                        - generic [ref=e1194]: €1,000.00
+                    - row "PK2TRFU230896013 PK2ELAN230590014 Goodcare PLC UAE Walkin 3/30/2023 5/29/2023 €1,000.00" [ref=e1195]:
+                      - cell "PK2TRFU230896013" [ref=e1196]:
+                        - link "PK2TRFU230896013" [ref=e1201] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "PK2ELAN230590014" [ref=e1202]
+                      - cell "Goodcare PLC" [ref=e1203]
+                      - cell "UAE Walkin" [ref=e1204]
+                      - cell "3/30/2023" [ref=e1205]:
+                        - generic [ref=e1206]: 3/30/2023
+                      - cell "5/29/2023" [ref=e1207]:
+                        - generic [ref=e1208]: 5/29/2023
+                      - cell "€1,000.00" [ref=e1209]:
+                        - generic [ref=e1210]: €1,000.00
+                - status [ref=e1211]
+                - generic [ref=e1216]: Select Row
+            - generic [ref=e1224]:
+              - generic [ref=e1226]:
+                - generic [ref=e1227]: 
+                - text: All authorized and on hold transactions are listed here. Others will be listed once approved. Please contact the bank for details.
+              - generic [ref=e1229]:
+                - generic [ref=e1230]: 
+                - text: Displayed Local currency amount is indicative and actual amount may differ.
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

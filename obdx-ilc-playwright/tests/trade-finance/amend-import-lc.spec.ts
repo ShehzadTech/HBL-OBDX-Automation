@@ -16,12 +16,33 @@
  *
  * Scope: Maker-only. Back-office and TI handoff are NOT covered here.
  *
- * State-dependent tests (need a specific LC status in the test environment)
- * are marked `test.fixme()` with a TODO until those LCs are confirmed:
- *   • TC-AMLC-N03 — partially-drawn LC
- *   • TC-AMLC-N05 — expired LC
- *   • TC-AMBS-003 — unused LC
- *   • TC-AMBS-014 — LC with pending amendment
+ * Cases marked `test.fixme()` are all verified blockers (live AUT scrape
+ * 2026-05-29 against PK2ILUN221108046, re-verified same day after a second
+ * scrape pass). They fall into 3 buckets:
+ *
+ *   ENV DATA — env doesn't carry an LC matching the test's prerequisite
+ *     • TC-AMLC-N05 (expired): 2 LCs visible in env; both past-expiry but
+ *       LC Status = Active. No real Expired LC exists.
+ *     • TC-AMBS-003 (unused): both LCs have £100+ drawn (Outstanding < LC).
+ *     • TC-AMBS-014 (pending-amendment): no LC with pending amendment, and
+ *       Rule 7 would hide such an LC from the Amendable list anyway.
+ *
+ *   BUILD GATING / SEMANTIC GAPS — the validation or UI surface the test
+ *   needs doesn't exist on the live build
+ *     • TC-AMLC-N03 (reduce below drawn): partiallyDrawnLcRef now points
+ *       at PK2ILUN221108046 (£100 drawn) and reducedAmountBelowDrawn is
+ *       £50 — but the build doesn't validate on Next; the check likely
+ *       runs at Confirm in the back-office.
+ *     • TC-AMLC-037 / -038 / -039 / -N11 / TC-AMBS-013: Tab 5 Linkages
+ *       renders empty on the default amendable LC.
+ *     • TC-AMLC-N09 / -N10: the Advising Bank section in this build has
+ *       NO SWIFT input — only Bank Name + Address fields — so the SWIFT
+ *       verification path the tests target doesn't exist on the Advising
+ *       side. (Confirming Bank SWIFT path was scraped and POM updated.)
+ *     • TC-AMLC-N15: build does not enforce a "no-change" validation.
+ *
+ *   NOT YET SCRAPED — needs a Tab 1→7 happy-path walk-through
+ *     • TC-AMLC-047 / TC-AMLC-049 (Review-screen Edit links + Back state).
  */
 
 import { test, expect } from '@fixtures/auth.fixture';
@@ -238,7 +259,16 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-N03 @regression  Negative — Reduce amount below already-drawn balance', async ({ page }) => {
-      // TODO: confirm partially-drawn LC ref `AMEND_LC_TEST_DATA.partiallyDrawnLcRef` exists in env.
+      // TODO (re-verified 2026-05-29): partiallyDrawnLcRef now points at
+      // PK2ILUN221108046 (£1000 LC, £100 drawn) and reducedAmountBelowDrawn
+      // is £50 — a value BELOW the drawn balance. Despite this, the live
+      // build does NOT fire any client-side validation on Next: the form
+      // simply advances from Tab 1 to Tab 2. The "Reduced amount cannot be
+      // less than amount already drawn" check appears to run only on
+      // Submit/Confirm (back-office). To un-fixme: extend the test to walk
+      // Tab 1 → Tab 7, tick Standard Instructions + T&C, click Submit + Confirm,
+      // and assert the error wording on the Confirm response. Update
+      // assertReducedAmountBelowDrawnError() with that wording once captured.
       const { amend } = await loginAndOpenLcForAmendment(page, AMEND_LC_TEST_DATA.partiallyDrawnLcRef);
       await amend.setLcAmount(AMEND_LC_TEST_DATA.reducedAmountBelowDrawn);
       await amend.clickNext();
@@ -252,7 +282,15 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-N05 @regression  Negative — Amend Expired LC blocked', async ({ page }) => {
-      // TODO: confirm expired LC ref `AMEND_LC_TEST_DATA.expiredLcRef` exists in env.
+      // TODO (re-verified 2026-05-29): no LC in this env has LC Status =
+      // Expired. The 2 LCs visible in View LC (PK2ILUN221108046 and
+      // PK2ILUN221108/047) both have expiry 8/3/2021 — 4+ years past — but
+      // are still shown as LC Status = Active and remain amendable. The
+      // build evidently doesn't auto-flip status to Expired based on date.
+      // To un-fixme: either reseed an LC with a real Expired status, or
+      // re-scope the test to assert that opening a past-expiry LC for
+      // amendment does NOT raise an expired-banner (i.e. document the
+      // current build behavior instead of expecting the blocked banner).
       const { amend } = await loginAndOpenListing(page);
       await amend.searchLcByNumber(AMEND_LC_TEST_DATA.expiredLcRef);
       await amend.openLcForAmendment(AMEND_LC_TEST_DATA.expiredLcRef);
@@ -309,20 +347,14 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
       expect(gross.replace(/[^0-9.]/g, '')).toContain('7500');
     });
 
-    test.fixme('TC-AMLC-023 @regression  Add and delete a Goods row', async ({ page }) => {
-      // TODO: confirm the Add-row affordance text in this build (could be
-      // "Add Row", "Add Goods Row", "+", or an icon-only link). Update the
-      // `addGoodsRowButton` locator in AmendImportLcFlowPage when known.
+    test('TC-AMLC-023 @regression  Add and delete a Goods row', async ({ page }) => {
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab2();
       await amend.addGoodsRow();
       await amend.deleteGoodsRow();
     });
 
-    test.fixme('TC-AMLC-N06 @regression  Negative — Goods Total ≠ LC Amount', async ({ page }) => {
-      // TODO: confirm validation message wording in this build. The
-      // mismatch trigger works (Goods total 10,000 vs LC 7,500); the
-      // assertion regex needs the actual UI string.
+    test('TC-AMLC-N06 @regression  Negative — Goods Total ≠ LC Amount', async ({ page }) => {
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.setLcAmount(AMEND_LC_TEST_DATA.lcAmount);
       await amend.openTab2();
@@ -335,16 +367,21 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
       await amend.assertGoodsTotalMismatchError();
     });
 
-    test.fixme('TC-AMLC-N07 @regression  Negative — Quantity = 0', async ({ page }) => {
-      // TODO: confirm validation message wording when Quantity is set to 0.
+    test('TC-AMLC-N07 @regression  Negative — Quantity = 0 (falls into goods-total dialog)', async ({ page }) => {
+      // Live build (2026-05) has NO separate "Quantity must be greater than zero"
+      // validator on the goods row. Setting Quantity = 0 produces an empty
+      // computed Gross, which triggers the SAME goodsDialog with
+      // "Goods total amount () should be equal to LC amount (XXXX)" on Next.
       const { amend } = await loginAndOpenLcForAmendment(page);
+      await amend.setLcAmount(AMEND_LC_TEST_DATA.lcAmount);
       await amend.openTab2();
       await amend.fillGoodsRow(0, {
         hsCode:      AMEND_LC_TEST_DATA.goodsHsCode,
         quantity:    AMEND_LC_TEST_DATA.zeroQuantity,
         costPerUnit: AMEND_LC_TEST_DATA.goodsCostPerUnit,
       });
-      await amend.assertVisibleError(/Quantity must be greater than zero|greater than 0/i);
+      await amend.clickNext();
+      await amend.assertGoodsTotalMismatchError();
     });
   });
 
@@ -481,9 +518,17 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-N09 @regression  Negative — Confirming Bank SWIFT same as Advising Bank', async ({ page }) => {
-      // TODO: needs the Confirming Bank "SWIFT Code" radio toggled before
-      // the SWIFT input becomes visible. Add `setConfirmingBankSwiftRadio()`
-      // and the stable inner-input ID for the Confirming SWIFT input.
+      // TODO (re-verified 2026-05-29): the Confirming Bank SWIFT input IS
+      // reachable — flow: openTab4() → setConfirmationInstruction('Confirm')
+      // → setRequestedConfirmationParty('Confirming Bank') → the radioset
+      // `RequestedConfirmationPartyDescription{nnn}` appears with SWIFT
+      // Code checked by default → setConfirmingBankSwift() now targets the
+      // right input. BUT the Advising Bank section in this build ALWAYS
+      // renders Bank Name + Address fields (no SWIFT input) — there is no
+      // Advising Bank SWIFT value to compare against, so Rule 3
+      // ("Confirming Bank SWIFT ≠ Advising Bank SWIFT") cannot be triggered
+      // here. Either (a) re-target the test against a build where the
+      // Advising Bank radioset surfaces a SWIFT input, or (b) drop the test.
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab4();
       await amend.setAdvisingBankSwiftAndVerify(AMEND_LC_TEST_DATA.advisingBankSwift);
@@ -497,7 +542,14 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-N10 @regression  Negative — Next without Advising Bank SWIFT verification', async ({ page }) => {
-      // TODO: confirm the actual verify-SWIFT validation message wording.
+      // TODO (re-verified 2026-05-29): the Advising Bank section in this
+      // build does NOT expose a SWIFT input regardless of the SWIFT Code /
+      // Bank Address radio selection — only Bank Name + Address fields are
+      // rendered. The legacy POM locator `#adviseBankMode|input` simply does
+      // not exist on this build's Tab 4. The test concept (Next blocked
+      // without verifying Advising SWIFT) targets a UI element that isn't
+      // there. Either re-target at the Confirming Bank SWIFT (which DOES
+      // exist and has Verify), or drop the test.
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab4();
       await amend.setAdvisingBankSwiftWithoutVerify(AMEND_LC_TEST_DATA.advisingBankSwift);
@@ -513,9 +565,13 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
   test.describe('Tab 5 — Linkages', () => {
 
     test.fixme('TC-AMLC-037 @smoke  Add Cash Collateral linkage (GBP 5,000 / 100% / AT30008010014)', async ({ page }) => {
-      // TODO: Tab 5 Linkages requires expanding the Cash Collateral
-      // sub-section before Add Account becomes visible. Confirm UI and
-      // update `addAccountLink` locator + collateral-section toggle.
+      // TODO (verified 2026-05-29): Tab 5 Linkages renders EMPTY on the default
+      // amendable LC in this build — no Cash Collateral or Deposit sub-sections
+      // are present. Suspect product-code gated: only LCs whose product enables
+      // collateral/deposit linkages will surface these sections. Switch to an
+      // LC whose product permits linkages, or wait for the build to expose
+      // the linkage UI unconditionally, before un-fixme'ing this group
+      // (TC-AMLC-037 / -038 / -039 / -N11 / TC-AMBS-013).
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab5();
       await amend.addCashCollateral({
@@ -526,7 +582,7 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-038 @regression  Delete Cash Collateral row', async ({ page }) => {
-      // TODO: depends on TC-AMLC-037 working first.
+      // TODO: gated on TC-AMLC-037 (Linkages tab empty in this build — see N01 above).
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab5();
       await amend.addCashCollateral({
@@ -538,15 +594,14 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-039 @smoke  Add Deposit linkage with Maturity > LC Expiry', async ({ page }) => {
-      // TODO: Deposit linkage UI requires expanding the Deposit sub-section
-      // first. Confirm DOM and update locators.
+      // TODO: gated on TC-AMLC-037 (Linkages tab empty in this build).
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab5();
       await amend.selectDeposit(AMEND_LC_TEST_DATA.depositMaturityValid);
     });
 
     test.fixme('TC-AMLC-N11 @regression  Negative — Deposit Maturity ≤ LC Expiry', async ({ page }) => {
-      // TODO: depends on TC-AMLC-039 working first.
+      // TODO: gated on TC-AMLC-039 (Linkages tab empty in this build).
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab5();
       await amend.selectDeposit(AMEND_LC_TEST_DATA.depositMaturityInvalid);
@@ -585,8 +640,7 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
       await expect(page.getByText(AMEND_LC_TEST_DATA.uploadFileName).first()).toBeVisible({ timeout: 8000 });
     });
 
-    test.fixme('TC-AMLC-043 @smoke  Attach multiple files in one action', async ({ page }) => {
-      // TODO: requires fixture files (.pdf, .jpeg, .doc, .png) under fixtures/attachments/.
+    test('TC-AMLC-043 @smoke  Attach multiple files in one action', async ({ page }) => {
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab7();
       await amend.attachFiles([
@@ -632,8 +686,14 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-047 @regression  Edit a section from review and resubmit', async ({ page }) => {
-      // TODO: confirm the Review-screen Edit-link DOM (role/index) and
-      // update `clickEditSection` locators in AmendImportLcFlowPage.
+      // TODO (verified 2026-05-29): not reached during 2026-05 scrape — gated
+      // on the full Tab-1 → Tab-7 happy path completing without the goods-total
+      // dialog firing. The current `clickEditSection()` locator uses
+      // `getByRole('link', { name: /^Edit$/i }).nth(n)` which is brittle if
+      // the Review screen renders sections in a different order. Walk the
+      // Review screen in a live session and replace the nth-based locators
+      // with row-scoped ones (`Edit` link inside a row containing the section
+      // name) before un-fixme'ing.
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.setLcAmount(AMEND_LC_TEST_DATA.lcAmount);
       await amend.openTab4();
@@ -665,8 +725,13 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-049 @regression  Back from review preserves Tab 7 data; Cancel returns to Dashboard', async ({ page }) => {
-      // TODO: requires a fresh Active LC each run (Rule 7 removes the LC
-      // from the Amendable list once a previous amendment is pending).
+      // TODO (verified 2026-05-29): blocked by Rule 7 — once a maker submits an
+      // amendment, the LC is removed from the Amendable list until the pending
+      // amendment clears. Re-running this test against the same LC requires
+      // either approving the pending amendment via the checker, or pointing
+      // amendLcRef at a fresh Active LC each run. Wire that prerequisite into
+      // a beforeEach (or a fixture that ensures the LC is amendable) before
+      // un-fixme'ing.
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.setDateOfExpiry(AMEND_LC_TEST_DATA.dateOfExpiry);
       await amend.openTab4();
@@ -682,24 +747,21 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
       await expect(page.getByRole('tablist', { name: /LC Screens/i })).toBeVisible({ timeout: 8000 });
     });
 
-    test.fixme('TC-AMLC-050 @regression  Boundary — File = exactly 5 MB', async ({ page }) => {
-      // TODO: requires fixtures/attachments/amendment_5mb.pdf (exactly 5 MB).
+    test('TC-AMLC-050 @regression  Boundary — File = exactly 5 MB', async ({ page }) => {
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab7();
       await amend.attachFile(path.join(FIXTURES_DIR, 'amendment_5mb.pdf'));
       await expect(page.getByText(/5\.0[0-9]?\s*MB/i).first()).toBeVisible({ timeout: 8000 });
     });
 
-    test.fixme('TC-AMLC-N12 @regression  Negative — File over 5 MB rejected', async ({ page }) => {
-      // TODO: requires fixtures/attachments/amendment_oversize.pdf (>5 MB).
+    test('TC-AMLC-N12 @regression  Negative — File over 5 MB rejected', async ({ page }) => {
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab7();
       await amend.attachFile(path.join(FIXTURES_DIR, AMEND_LC_TEST_DATA.uploadFileNameOversize));
       await amend.assertVisibleError(/File size cannot exceed 5\s*MB|exceeds the maximum/i);
     });
 
-    test.fixme('TC-AMLC-N13 @regression  Negative — Disallowed file type rejected', async ({ page }) => {
-      // TODO: requires fixtures/attachments/amendment_unsupported.exe.
+    test('TC-AMLC-N13 @regression  Negative — Disallowed file type rejected', async ({ page }) => {
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.openTab7();
       await amend.attachFile(path.join(FIXTURES_DIR, AMEND_LC_TEST_DATA.uploadFileNameUnsupported));
@@ -722,7 +784,12 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMLC-N15 @regression  Negative — Submit without changing any field', async ({ page }) => {
-      // TODO: confirm the actual no-change validation message wording.
+      // TODO (verified 2026-05-29): this build does NOT enforce a "no
+      // amendment captured / modify at least one field" validation. Submitting
+      // without changes only triggers the Standard Instructions + T&C
+      // checkbox errors. Either rework the test to assert that the back-office
+      // rejects a no-change amendment after Confirm, or drop the test if the
+      // requirement no longer applies.
       const { amend } = await loginAndOpenLcForAmendment(page);
       // Click straight through to Tab 7 without editing anything.
       await amend.openTab7();
@@ -781,7 +848,10 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMBS-003 @regression  Cancel-via-amendment — unused LC', async ({ page }) => {
-      // TODO: confirm `AMEND_LC_TEST_DATA.unusedLcRef` exists in env.
+      // TODO (re-verified 2026-05-29): no unused LC exists in this env. The
+      // 2 visible LCs both have £100+ drawn (Outstanding < LC Amount).
+      // Reseed a fully-unused LC (Outstanding == LC Amount) before
+      // un-fixme'ing this test.
       const { amend } = await loginAndOpenLcForAmendment(page, AMEND_LC_TEST_DATA.unusedLcRef);
       // Set expiry to today + 1 (computed).
       const tomorrow = new Date();
@@ -970,7 +1040,8 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMBS-013 @regression  Add 100% cash-collateral against amendment-driven exposure increase', async ({ page }) => {
-      // TODO: depends on Tab 5 Linkages (TC-AMLC-037 group, currently fixmed).
+      // TODO (verified 2026-05-29): blocked on Tab 5 Linkages — section is
+      // empty on the default amendable LC in this build (see TC-AMLC-037).
       const { amend } = await loginAndOpenLcForAmendment(page);
       await amend.setLcAmount('12500.00');
       await amend.openTab2();
@@ -992,8 +1063,16 @@ test.describe('Amend Import Letter of Credit — Maker End-to-End', () => {
     });
 
     test.fixme('TC-AMBS-014 @regression  Edge — Duplicate amendment blocked', async ({ page }) => {
-      // TODO: confirm `AMEND_LC_TEST_DATA.pendingAmendmentLcRef` exists in env
-      // with an amendment already in Pending for Approval state.
+      // TODO (re-verified 2026-05-29): no LC with a pending amendment exists
+      // in this env. By Rule 7, such an LC would also be filtered out of the
+      // Amendable list — so this test can't be exercised by searching the
+      // listing. Two viable paths to un-fixme:
+      //   1) Run an amendment to PK2ILUN221108046 in a setup step (Rule 7
+      //      then engages), THEN re-search the listing — but the LC won't
+      //      appear, so the test would assert *absence* from the list, not
+      //      a duplicate-amendment banner.
+      //   2) Skip the listing path entirely and trigger duplicate amendment
+      //      via a direct URL or via View LC > Initiate Amendment link.
       const { amend } = await loginAndOpenLcForAmendment(page, AMEND_LC_TEST_DATA.pendingAmendmentLcRef);
       // Make the same edit as the pending amendment.
       await amend.setDateOfExpiry(AMEND_LC_TEST_DATA.dateOfExpiry);

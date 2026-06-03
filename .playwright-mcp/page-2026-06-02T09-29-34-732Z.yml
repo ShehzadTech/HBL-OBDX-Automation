@@ -1,0 +1,44 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e93]:
+    - link "Skip to main content" [ref=e94] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e95]:
+      - banner [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - generic "Toggle Menu" [ref=e100]:
+                - button "Open Menu" [ref=e101] [cursor=pointer]:
+                  - generic [ref=e104]: 
+              - link "Open Dashboard" [ref=e106] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e107]
+            - generic "Search Transaction" [ref=e111]:
+              - generic [ref=e113]: 
+              - combobox "Search Transaction" [ref=e114]:
+                - textbox "Search Transaction" [ref=e115]:
+                  - /placeholder: Search
+            - generic [ref=e116]:
+              - generic "99+" [ref=e118]:
+                - button "99+" [ref=e119] [cursor=pointer]:
+                  - generic [ref=e122]:
+                    - text: 
+                    - generic [ref=e123]: 99+
+              - button "corpmaker2" [ref=e126] [cursor=pointer]:
+                - generic [ref=e127]:
+                  - img "corpmaker2" [ref=e129]:
+                    - generic [ref=e132]: CM
+                  - text:  
+          - generic [ref=e138]:
+            - heading "Overview" [level=1] [ref=e139]
+            - generic "Personalization Menu" [ref=e142]:
+              - button "Personalization Menu" [ref=e143] [cursor=pointer]:
+                - generic [ref=e144]:
+                  - generic [ref=e145]: Personalization Menu
+                  - generic [ref=e146]: 
+      - main [ref=e148]
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:   兩                                   

@@ -18,13 +18,23 @@ export const AMEND_LC_TEST_DATA = {
    *  Verified visible in the live test env's `List of Amendable Import
    *  Letter Of Credits`. Switch to the user's preferred LC if needed. */
   amendLcRef: 'PK2ILUN221108046',
-  /** Partially-drawn LC (drawn 5,000 of 7,500) — used by TC-AMLC-N03. */
-  partiallyDrawnLcRef: '032ELAN230891005',
-  /** Expired LC — used by TC-AMLC-N05 (negative). */
+  /** Partially-drawn LC. Verified 2026-05-29: PK2ILUN221108046 has LC Amount
+   *  £1,000.00 and Outstanding £900.00 — i.e. £100 already drawn. Same ref
+   *  as the default `amendLcRef` is intentional: this env only exposes 2 LCs
+   *  total and both are partially-drawn. Used by TC-AMLC-N03. */
+  partiallyDrawnLcRef: 'PK2ILUN221108046',
+  /** Expired LC — used by TC-AMLC-N05 (negative). Verified 2026-05-29: no LC
+   *  in this env carries an Expired status (both LCs have past expiry dates
+   *  but show LC Status = Active). Test remains fixme until an LC with a
+   *  real Expired status is seeded. */
   expiredLcRef: '032ELAN230891099',
-  /** Unused LC for cancel-via-amendment scenario — used by TC-AMBS-003. */
+  /** Unused LC for cancel-via-amendment scenario — used by TC-AMBS-003.
+   *  Verified 2026-05-29: no unused LC exists (both env LCs have £100+ drawn). */
   unusedLcRef: '032ELAN230891008',
-  /** LC with a pending amendment in the workflow — used by TC-AMBS-014 (Rule 7). */
+  /** LC with a pending amendment in the workflow — used by TC-AMBS-014 (Rule 7).
+   *  Verified 2026-05-29: no LC in env has a pending amendment in its
+   *  workflow. By Rule 7 such an LC would also be filtered out of the
+   *  Amendable list, so this test cannot be exercised on the current env. */
   pendingAmendmentLcRef: '032ELAN230891007',
 
   // ── Tab 1 — LC Details ────────────────────────────────────────────────
@@ -132,7 +142,11 @@ export const AMEND_LC_TEST_DATA = {
   // ── Negative-test data (same data type as positives) ──────────────────
   pastDateOfExpiry:        '01/15/2024',
   zeroAmount:              '0.00',
-  reducedAmountBelowDrawn: '4500.00',
+  /** Below the £100 already drawn on partiallyDrawnLcRef (PK2ILUN221108046,
+   *  Outstanding £900 of LC £1000 → £100 drawn). Verified 2026-05-29: this
+   *  build does NOT block Next when LcAmount drops below the drawn balance —
+   *  the validation may only fire later at Confirm or in back-office. */
+  reducedAmountBelowDrawn: '50.00',
   outOfRangeTolerance:     '150',
   zeroQuantity:            '0',
   goodsCostMismatchUnit:   '20.00', // 500 × 20 = 10,000 ≠ LC 7,500

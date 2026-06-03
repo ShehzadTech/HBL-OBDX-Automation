@@ -1,0 +1,189 @@
+- generic [active] [ref=e1]:
+  - complementary "Messages" [ref=e684]:
+    - generic [ref=e687]:
+      - generic [ref=e688]:
+        - text: 
+        - generic [ref=e689]: System cannot process the request, please try again later.
+      - generic "Close" [ref=e692]:
+        - button "Close" [ref=e693] [cursor=pointer]:
+          - generic [ref=e694]:
+            - generic [ref=e696]: 
+            - generic [ref=e698]: Close
+    - generic [ref=e702]:
+      - generic [ref=e703]:
+        - text: 
+        - generic [ref=e704]: System cannot process the request currently. Please try later.
+      - generic "Close" [ref=e707]:
+        - button "Close" [ref=e708] [cursor=pointer]:
+          - generic [ref=e709]:
+            - generic [ref=e711]: 
+            - generic [ref=e713]: Close
+  - generic [ref=e113]:
+    - link "Skip to main content" [ref=e483] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e115]:
+      - banner [ref=e116]:
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic "Toggle Menu" [ref=e484]:
+                - button "Open Menu" [ref=e485] [cursor=pointer]:
+                  - generic [ref=e124]: 
+              - link "Open Dashboard" [ref=e486] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e487]
+            - generic "Search Transaction" [ref=e488]:
+              - generic [ref=e133]: 
+              - combobox "Search Transaction" [ref=e489]:
+                - textbox "Search Transaction" [ref=e490]:
+                  - /placeholder: Search
+            - generic [ref=e136]:
+              - generic "99+" [ref=e491]:
+                - button "99+" [ref=e492] [cursor=pointer]:
+                  - generic [ref=e142]:
+                    - text: 
+                    - generic [ref=e143]: 99+
+              - button "corpmaker2" [ref=e493] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - img "corpmaker2" [ref=e494]:
+                    - generic [ref=e152]: CM
+                  - text:  
+          - generic [ref=e157]:
+            - generic "Back" [ref=e497]:
+              - button "Back" [ref=e498] [cursor=pointer]:
+                - generic [ref=e499]:
+                  - generic [ref=e501]: 
+                  - generic [ref=e502]: Back
+            - generic [ref=e158]:
+              - heading "Initiate Outward Guarantee Amendment" [level=1] [ref=e715]
+              - generic [ref=e716]: GOODCARE PLC | P000168
+      - main [ref=e168]:
+        - generic [ref=e724]:
+          - generic [ref=e727]:
+            - generic [ref=e729]:
+              - generic [ref=e732]: Guarantee Number
+              - text: PK2GUIR211250504
+              - generic [ref=e733]: ACTIVE
+            - generic [ref=e735]:
+              - generic [ref=e738]: Product
+              - text: Guarantee Issuance Reissuance upon receiving request
+            - generic [ref=e740]:
+              - generic [ref=e743]: Contract Amount
+              - text: £9,000.00
+            - generic [ref=e745]:
+              - generic [ref=e748]: Expiry Date
+              - text: 8/3/2021
+          - generic [ref=e751]:
+            - generic [ref=e756]:
+              - text: 
+              - tablist "Amend Bank Guarantee Screens" [ref=e759]:
+                - tab " Outward Guarantee Details" [selected] [ref=e760] [cursor=pointer]:
+                  - generic [ref=e761]: 
+                  - generic [ref=e763]: Outward Guarantee Details
+                - tab " Commitment Details" [ref=e764] [cursor=pointer]:
+                  - generic [ref=e765]: 
+                  - generic [ref=e767]: Commitment Details
+                - tab " Presentation Terms & Conditions" [ref=e768] [cursor=pointer]:
+                  - generic [ref=e769]: 
+                  - generic [ref=e771]: Presentation Terms & Conditions
+                - tab " Instructions" [ref=e772] [cursor=pointer]:
+                  - generic [ref=e773]: 
+                  - generic [ref=e775]: Instructions
+                - tab " Delivery Details" [ref=e776] [cursor=pointer]:
+                  - generic [ref=e777]: 
+                  - generic [ref=e779]: Delivery Details
+                - tab " Local Undertaking" [ref=e780] [cursor=pointer]:
+                  - generic [ref=e781]: 
+                  - generic [ref=e783]: Local Undertaking
+                - tab " Linkages" [ref=e784] [cursor=pointer]:
+                  - generic [ref=e785]: 
+                  - generic [ref=e787]: Linkages
+                - tab " Attachments" [ref=e788] [cursor=pointer]:
+                  - generic [ref=e789]: 
+                  - generic [ref=e791]: Attachments
+              - text: 
+            - generic [ref=e793]:
+              - generic [ref=e796]: Outward Guarantee Details
+              - generic [ref=e800]:
+                - generic [ref=e801]:
+                  - generic [ref=e802]:
+                    - generic [ref=e803]: "50"
+                    - generic [ref=e804]:
+                      - generic [ref=e808]: Applicant Name
+                      - generic [ref=e810]: GOODCARE PLC
+                    - generic [ref=e811]:
+                      - generic [ref=e815]: Address
+                      - generic [ref=e817]: 12 King Street
+                      - generic [ref=e819]: lane no 4
+                      - generic [ref=e821]: London
+                    - generic [ref=e822]:
+                      - generic [ref=e826]: Country
+                      - generic [ref=e828]: United Kingdom
+                    - generic [ref=e829]:
+                      - generic [ref=e833]: Date of Application
+                      - generic [ref=e834]: 5/5/2021
+                  - generic [ref=e835]:
+                    - text: 59A
+                    - generic [ref=e836]:
+                      - generic [ref=e840]: Beneficiary Name
+                      - generic [ref=e842]: MARKS AND SPENCER
+                    - generic [ref=e843]:
+                      - generic [ref=e847]: Address
+                      - generic [ref=e849]: MARGUS2SXXX
+                      - generic [ref=e851]: 87 knights street
+                      - generic [ref=e852]:
+                        - generic [ref=e856]: Country
+                        - generic [ref=e858]: United Kingdom
+                - generic [ref=e859]:
+                  - generic [ref=e860]:
+                    - generic [ref=e861]: "51"
+                    - generic [ref=e862]: Instructing Party
+                  - generic [ref=e863]:
+                    - generic [ref=e867]: Medium
+                    - generic [ref=e869]: SWIFT
+                    - generic [ref=e870]: 56A
+                    - generic [ref=e871]: Advising Bank
+                    - generic [ref=e872]:
+                      - generic [ref=e873]:
+                        - generic [ref=e874]: Address
+                        - generic [ref=e876]: CITIGB2LRRR
+                        - generic [ref=e878]: new tech park
+                        - generic [ref=e880]: plot no 21
+                      - generic "Reset" [ref=e881]:
+                        - button "Reset" [ref=e882] [cursor=pointer]:
+                          - generic [ref=e884]: Reset
+                    - generic [ref=e885]: 57A
+                    - generic [ref=e886]: Advising Through Bank
+                - generic [ref=e888]:
+                  - generic [ref=e889]:
+                    - generic [ref=e893]: Product
+                    - generic [ref=e894]: Guarantee Issuance Reissuance upon receiving request
+                  - generic [ref=e899]: Type of Guarantee
+                - generic [ref=e901]:
+                  - text: 22A
+                  - generic [ref=e902]:
+                    - generic [ref=e906]: Purpose of Message
+                    - generic [ref=e909]:
+                      - generic "Purpose of Message" [ref=e910]:
+                        - generic [ref=e911]: Amendment to undertaking
+                        - generic: 
+                      - text: 
+                - generic [ref=e913]:
+                  - generic [ref=e914]: 39F
+                  - generic [ref=e915]: Supplementary Information About Amount
+              - generic [ref=e916]:
+                - button "Next" [ref=e918] [cursor=pointer]:
+                  - generic [ref=e920]: Next
+                - button "Cancel" [ref=e922] [cursor=pointer]:
+                  - generic [ref=e924]: Cancel
+                - button "Back" [ref=e926] [cursor=pointer]:
+                  - generic [ref=e928]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                
+  - log [ref=e929]:
+    - generic [ref=e930]: Messages region has new messages. Press F6 to navigate to the most recent message region.
+    - generic [ref=e931]: Message category Error. System cannot process the request, please try again later.. Detail is not available.
+    - generic [ref=e932]: Message category Error. System cannot process the request currently. Please try later.. Detail is not available.

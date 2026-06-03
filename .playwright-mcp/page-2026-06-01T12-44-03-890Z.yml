@@ -1,0 +1,195 @@
+- generic [ref=e1]:
+  - generic [ref=e129]:
+    - link "Skip to main content" [ref=e737] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e131]:
+      - banner [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic "Toggle Menu" [ref=e738]:
+                - button "Open Menu" [ref=e739] [cursor=pointer]:
+                  - generic [ref=e140]: 
+              - link "Open Dashboard" [ref=e740] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e741]
+            - generic "Search Transaction" [ref=e742]:
+              - generic [ref=e149]: 
+              - combobox "Search Transaction" [ref=e743]:
+                - textbox "Search Transaction" [ref=e744]:
+                  - /placeholder: Search
+            - generic [ref=e152]:
+              - generic "99+" [ref=e745]:
+                - button "99+" [ref=e746] [cursor=pointer]:
+                  - generic [ref=e158]:
+                    - text: 
+                    - generic [ref=e159]: 99+
+              - button "corpmaker2" [ref=e747] [cursor=pointer]:
+                - generic [ref=e163]:
+                  - img "corpmaker2" [ref=e748]:
+                    - generic [ref=e168]: CM
+                  - text:  
+          - generic [ref=e173]:
+            - generic "Back" [ref=e751]:
+              - button "Back" [ref=e752] [cursor=pointer]:
+                - generic [ref=e753]:
+                  - generic [ref=e755]: 
+                  - generic [ref=e756]: Back
+            - generic [ref=e174]:
+              - heading "Amend Transfer Letter Of Credit" [level=1] [ref=e758]
+              - generic [ref=e1343]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e184]:
+        - generic [ref=e1238]:
+          - generic [ref=e1240]:
+            - generic [ref=e1241]:
+              - generic [ref=e1246]:
+                - generic [ref=e1253]:
+                  - generic [ref=e1256]: LC Reference No.
+                  - textbox "LC Reference No." [ref=e1258]
+                - generic [ref=e1265]: ACTIVE
+              - generic [ref=e1270]:
+                - generic [ref=e1273]: Parent LC Number
+                - textbox "Parent LC Number" [ref=e1275]
+              - generic [ref=e1280]:
+                - generic [ref=e1283]: Product
+                - textbox "Product" [ref=e1285]
+              - generic [ref=e1290]:
+                - generic [ref=e1293]: Date of Issue
+                - textbox "Date of Issue" [ref=e1295]
+            - link "More Information" [ref=e1296] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e1303]:
+            - text: 
+            - tablist "Initiate LC Screens" [ref=e1306]:
+              - tab " LC Details" [ref=e1307] [cursor=pointer]:
+                - generic [ref=e1308]: 
+                - generic [ref=e1310]: LC Details
+              - tab " Goods and Shipment Details" [ref=e1311] [cursor=pointer]:
+                - generic [ref=e1312]: 
+                - generic [ref=e1314]: Goods and Shipment Details
+              - tab " Documents and Conditions" [active] [selected] [ref=e1315] [cursor=pointer]:
+                - generic [ref=e1316]: 
+                - generic [ref=e1318]: Documents and Conditions
+              - tab " Instructions" [ref=e1319] [cursor=pointer]:
+                - generic [ref=e1320]: 
+                - generic [ref=e1322]: Instructions
+              - tab " Attachments" [ref=e1323] [cursor=pointer]:
+                - generic [ref=e1324]: 
+                - generic [ref=e1326]: Attachments
+            - text: 
+          - generic [ref=e1345]:
+            - generic [ref=e1683]:
+              - heading "Documents and Conditions" [level=2] [ref=e1686]
+              - generic "Documents and Conditions" [ref=e1688]:
+                - generic [ref=e1690]:
+                  - generic [ref=e1693]: 46B
+                  - generic [ref=e1698]: Selected Documents
+                  - generic [ref=e1704]: 47B
+                  - generic [ref=e1707]:
+                    - generic [ref=e1712]: Additional Conditions
+                    - link "Refer Codes and Description" [ref=e1714] [cursor=pointer]:
+                      - /url: "#"
+                      - generic [ref=e1715]: Refer Codes and Description
+                  - generic "Additional Conditions" [ref=e1718]:
+                    - application "Additional Conditions" [ref=e1720]:
+                      - rowgroup [ref=e1726]:
+                        - row "Condition Code Identifier Description" [ref=e1727]:
+                          - columnheader "Condition Code" [ref=e1728]:
+                            - generic [ref=e1729]:
+                              - generic [ref=e1730]: Condition Code
+                              - generic [ref=e1732]: 
+                          - columnheader "Identifier" [ref=e1733]:
+                            - generic [ref=e1734]:
+                              - generic [ref=e1735]: Identifier
+                              - generic [ref=e1737]: 
+                          - columnheader "Description" [ref=e1738]:
+                            - generic [ref=e1739]:
+                              - generic [ref=e1740]: Description
+                              - generic [ref=e1742]: 
+                          - columnheader [ref=e1743]
+                      - rowgroup [ref=e1744]:
+                        - row "View / Edit Additional Condition Description Click here to remove Additional Condition." [ref=e1745]:
+                          - cell [ref=e1746]:
+                            - generic [ref=e1747]:
+                              - combobox [ref=e1748]:
+                                - generic [ref=e1750]: ADDCONDISS
+                                - generic [ref=e1751]: 
+                              - text: 
+                          - cell [ref=e1754]:
+                            - generic [ref=e1755]:
+                              - combobox [ref=e1756]:
+                                - generic [ref=e1758]: Please Select
+                                - generic [ref=e1759]: 
+                              - text: 
+                          - cell "View / Edit Additional Condition Description" [ref=e1762]:
+                            - link "View / Edit Additional Condition Description" [ref=e1764] [cursor=pointer]:
+                              - /url: "#"
+                              - text: View / Edit
+                          - cell "Click here to remove Additional Condition." [ref=e1765]:
+                            - link "Click here to remove Additional Condition." [ref=e1767] [cursor=pointer]:
+                              - /url: "#"
+                              - generic [ref=e1768]: 
+                        - row "View / Edit Additional Condition Description Click here to remove Additional Condition." [ref=e1769]:
+                          - cell [ref=e1770]:
+                            - generic [ref=e1771]:
+                              - combobox [ref=e1772]:
+                                - generic [ref=e1774]: LCADV
+                                - generic [ref=e1775]: 
+                              - text: 
+                          - cell [ref=e1778]:
+                            - generic [ref=e1779]:
+                              - combobox [ref=e1780]:
+                                - generic [ref=e1782]: Please Select
+                                - generic [ref=e1783]: 
+                              - text: 
+                          - cell "View / Edit Additional Condition Description" [ref=e1786]:
+                            - link "View / Edit Additional Condition Description" [ref=e1788] [cursor=pointer]:
+                              - /url: "#"
+                              - text: View / Edit
+                          - cell "Click here to remove Additional Condition." [ref=e1789]:
+                            - link "Click here to remove Additional Condition." [ref=e1791] [cursor=pointer]:
+                              - /url: "#"
+                              - generic [ref=e1792]: 
+                        - row "View / Edit Additional Condition Description Click here to remove Additional Condition." [ref=e1793]:
+                          - cell [ref=e1794]:
+                            - generic [ref=e1795]:
+                              - combobox [ref=e1796]:
+                                - generic [ref=e1798]: SNDRRCVRINF2
+                                - generic [ref=e1799]: 
+                              - text: 
+                          - cell [ref=e1802]:
+                            - generic [ref=e1803]:
+                              - combobox [ref=e1804]:
+                                - generic [ref=e1806]: Please Select
+                                - generic [ref=e1807]: 
+                              - text: 
+                          - cell "View / Edit Additional Condition Description" [ref=e1810]:
+                            - link "View / Edit Additional Condition Description" [ref=e1812] [cursor=pointer]:
+                              - /url: "#"
+                              - text: View / Edit
+                          - cell "Click here to remove Additional Condition." [ref=e1813]:
+                            - link "Click here to remove Additional Condition." [ref=e1815] [cursor=pointer]:
+                              - /url: "#"
+                              - generic [ref=e1816]: 
+                    - status [ref=e1817]
+                    - generic [ref=e1822]: Select Row
+                  - generic [ref=e1829]: "48"
+                  - generic [ref=e1832]: Documents to be presented within/beyond days after the date of shipment but within validity of this credit
+                  - textbox "Period of Presentation in Days" [ref=e1839]:
+                    - /placeholder: ""
+                    - text: "15"
+                  - generic [ref=e1846]:
+                    - generic [ref=e1849]: Incoterms
+                    - textbox "Incoterms" [ref=e1851]
+            - generic [ref=e1534]:
+              - button "Next" [ref=e1536] [cursor=pointer]:
+                - generic [ref=e1538]: Next
+              - button "Cancel" [ref=e1540] [cursor=pointer]:
+                - generic [ref=e1542]: Cancel
+              - button "Back" [ref=e1544] [cursor=pointer]:
+                - generic [ref=e1546]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

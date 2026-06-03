@@ -17,8 +17,8 @@
     "Usance LC reveals two extra mandatory sub-fields: 'Credit Days From' (textbox, defaults to 'Sight') and 42A 'Drawee Swift Code' + its own Verify button (nth(1)). Sight LC does not render these.",
     "Rescrape merge (rescrape-2026-05-21): 28 test.skip-blocker locators appended across Tabs 1-7. Each merged field carries source=\"rescrape-2026-05-21\" + unblocks=[\"TC-...\"] so future readers can trace them. The rescrape source file is in data/scraped/initiate-import-lc-locators-rescrape.json.",
     "OBDX renders the 7 Initiate-LC tabs as <a href=\"#\"> anchor links (NOT role=tab elements). Click them directly by accessible text to bypass Next-button validation. See scripts/scrape-initiate-import-lc.js for the multi-strategy entry pattern that survives draft-state pollution.",
-    "Confirmed absent in the AE/corpmaker2 + ILC-INL Sight build: Limits LOV + View Limit Details + Reset (TC-IMPLC-006); Preview Draft Copy button (TC-IMPLC-047); 4-value 40A LOV (\"IRREVOCABLE\",\"IRREVOCABLE TRANSFERABLE\",\"IRREVOCABLE STANDBY\",\"IRREVOC TRANS STANDBY\") — those test.skip cases need entity/entitlement changes, not better selectors.",
-    "Sub-panels that exist but only render after explicit \"Add\" clicks (not captured in initial rescrape, need a 2nd scrape pass to capture): Documents checklist (TC-IMPLC-024), Deposit Linkage on Tab 4 (TC-IMPLC-033/034), Refer Codes overlay on Tab 3 (TC-IMPLC-027), Save-as-Template Yes-state sub-fields on Tab 7 (TC-IMPLC-045)."
+    "Confirmed absent in the AE/corpmaker2 + ILC-INL Sight build: 4-value 40A LOV (\"IRREVOCABLE\",\"IRREVOCABLE TRANSFERABLE\",\"IRREVOCABLE STANDBY\",\"IRREVOC TRANS STANDBY\") — those test.skip cases need entity/entitlement changes, not better selectors.",
+    "Sub-panels that exist but only render after explicit \"Add\" clicks (not captured in initial rescrape, need a 2nd scrape pass to capture): Refer Codes overlay on Tab 3 (TC-IMPLC-027), Save-as-Template Yes-state sub-fields on Tab 7 (TC-IMPLC-045)."
   ],
   "menu": [
     {
@@ -126,7 +126,7 @@
           "primaryId": "Transferable1086972",
           "selector": "oj-radioset#Transferable1086972",
           "fallback": "oj-radioset[id^='Transferable']",
-          "discrepancyNote": "Rescrape 2026-05-21 against AE/corpmaker2 confirms this radio is rendered with options [\"Transferable\",\"Non Transferable\"], NOT the SG 4-value LOV [\"IRREVOCABLE\",\"IRREVOCABLE TRANSFERABLE\",\"IRREVOCABLE STANDBY\",\"IRREVOC TRANS STANDBY\"]. The 4-value 40A LOV is SG-entity-only — tests TC-BS-021/022 cannot be unblocked on the AE build."
+          "discrepancyNote": "Rescrape 2026-05-21 against AE/corpmaker2 confirms this radio is rendered with options [\"Transferable\",\"Non Transferable\"], NOT the SG 4-value LOV [\"IRREVOCABLE\",\"IRREVOCABLE TRANSFERABLE\",\"IRREVOCABLE STANDBY\",\"IRREVOC TRANS STANDBY\"]. The 4-value 40A LOV is SG-entity-only."
         },
         {
           "field": "LC Type (Sight / Usance)",
@@ -744,9 +744,7 @@
           "source": "rescrape-2026-05-21",
           "unblocks": [
             "TC-IMPLC-031",
-            "TC-IMPLC-032",
-            "TC-IMPLC-033",
-            "TC-IMPLC-034"
+            "TC-IMPLC-032"
           ],
           "field": "Add Account (opens collateral account picker)",
           "type": "link",
@@ -812,8 +810,7 @@
         {
           "source": "rescrape-2026-05-21",
           "unblocks": [
-            "TC-IMPLC-037",
-            "TC-IMPLC-015"
+            "TC-IMPLC-037"
           ],
           "field": "Advising Bank Name (visible when Advising Bank = Name and Address)",
           "type": "oj-input-text",
@@ -913,7 +910,6 @@
             "TC-IMPLC-039",
             "TC-IMPLC-040",
             "TC-BS-005",
-            "TC-BS-006",
             "TC-BS-007"
           ],
           "field": "Confirmation Instructions (radio — Confirm / May Add / Without)",
@@ -1046,8 +1042,7 @@
         {
           "source": "rescrape-2026-05-21",
           "unblocks": [
-            "TC-IMPLC-045",
-            "TC-BS-003"
+            "TC-IMPLC-045"
           ],
           "field": "Save As Template (radio — Yes / No)",
           "type": "radioset",
@@ -1064,7 +1059,6 @@
           "source": "rescrape-2026-05-21",
           "unblocks": [
             "TC-IMPLC-043",
-            "TC-IMPLC-044",
             "TC-BS-035"
           ],
           "field": "File-picker (drag-and-drop attachments zone)",

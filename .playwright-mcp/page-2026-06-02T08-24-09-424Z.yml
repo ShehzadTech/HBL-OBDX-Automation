@@ -1,0 +1,134 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e92]:
+    - link "Skip to main content" [ref=e93] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e94]:
+      - banner [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - generic "Toggle Menu" [ref=e99]:
+                - button "Open Menu" [ref=e100] [cursor=pointer]:
+                  - generic [ref=e103]: 
+              - link "Open Dashboard" [ref=e105] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e106]
+            - generic "Search Transaction" [ref=e110]:
+              - generic [ref=e112]: 
+              - combobox "Search Transaction" [ref=e113]:
+                - textbox "Search Transaction" [ref=e114]:
+                  - /placeholder: Search
+            - generic [ref=e115]:
+              - generic "99+" [ref=e117]:
+                - button "99+" [ref=e118] [cursor=pointer]:
+                  - generic [ref=e121]:
+                    - text: 
+                    - generic [ref=e122]: 99+
+              - button "corpmaker2" [ref=e125] [cursor=pointer]:
+                - generic [ref=e126]:
+                  - img "corpmaker2" [ref=e128]:
+                    - generic [ref=e131]: CM
+                  - text:  
+          - generic [ref=e137]:
+            - heading "Overview" [level=1] [ref=e138]
+            - generic "Personalization Menu" [ref=e141]:
+              - button "Personalization Menu" [ref=e142] [cursor=pointer]:
+                - generic [ref=e143]:
+                  - generic [ref=e144]: Personalization Menu
+                  - generic [ref=e145]: 
+      - main [ref=e147]:
+        - generic [ref=e157]:
+          - generic [ref=e165]:
+            - generic:
+              - generic:
+                - heading [level=2]
+          - generic [ref=e172]:
+            - heading "Bulk File Upload" [level=2] [ref=e177]
+            - generic [ref=e182]:
+              - generic [ref=e185]:
+                - combobox "Identifier" [ref=e186]:
+                  - generic [ref=e190]: Identifier
+                  - generic [ref=e192]: 
+                - text: 
+                - generic [ref=e195]: Required
+              - generic [ref=e198]:
+                - generic [ref=e202]: Upload
+                - generic [ref=e204]:
+                  - button " Choose File"
+                  - generic [ref=e205] [cursor=pointer]:  Choose File
+            - button "Submit" [ref=e210] [cursor=pointer]:
+              - generic [ref=e212]: Submit
+          - generic [ref=e219]:
+            - heading "Quick Links" [level=2] [ref=e224]
+            - list [ref=e228]:
+              - listitem [ref=e229]:
+                - link "Make Payment" [ref=e230] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e231]: Make Payment
+              - listitem [ref=e232]:
+                - link "File Upload" [ref=e233] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e234]: File Upload
+              - listitem [ref=e235]:
+                - link "Uploaded Files Inquiry" [ref=e236] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e237]: Uploaded Files Inquiry
+          - generic [ref=e242]:
+            - heading "Transactions" [level=2] [ref=e247]
+            - generic [ref=e250]:
+              - generic [ref=e254]:
+                - text: 
+                - tablist "Transactions Pending For Action" [ref=e257]:
+                  - tab "Pending For Approval" [selected] [ref=e258] [cursor=pointer]:
+                    - generic [ref=e260]: Pending For Approval
+                  - tab "My Initiated List" [ref=e261] [cursor=pointer]:
+                    - generic [ref=e263]: My Initiated List
+                  - tab "Transaction Log" [ref=e264] [cursor=pointer]:
+                    - generic [ref=e266]: Transaction Log
+                  - tab "My Approved List" [ref=e267] [cursor=pointer]:
+                    - generic [ref=e269]: My Approved List
+                  - tab "Modification Requested" [ref=e270] [cursor=pointer]:
+                    - generic [ref=e272]: Modification Requested
+                - button [ref=e274] [cursor=pointer]:
+                  - generic [ref=e275]: 
+              - generic [ref=e279]:
+                - generic [ref=e282]:
+                  - generic [ref=e283]: All
+                  - generic [ref=e286]: "0"
+                - generic [ref=e289]:
+                  - generic [ref=e290]: Financial
+                  - generic [ref=e293]: "0"
+                - generic [ref=e296]:
+                  - generic [ref=e297]: Non Financial
+                  - generic [ref=e300]: "0"
+                - generic [ref=e303]:
+                  - generic [ref=e304]: Urgent
+                  - generic [ref=e307]: "0"
+              - generic [ref=e308]:
+                - toolbar "Account type" [ref=e310]:
+                  - generic [ref=e311] [cursor=pointer]:
+                    - generic [ref=e314]: Financial
+                    - radio "Financial" [checked] [ref=e315]
+                  - generic [ref=e316] [cursor=pointer]:
+                    - generic [ref=e319]: Non Financial
+                    - radio "Non Financial" [ref=e320]
+                - generic [ref=e321]:
+                  - toolbar [ref=e322]:
+                    - generic [ref=e323] [cursor=pointer]:
+                      - generic [ref=e326]: 隷
+                      - radio "隷" [checked] [ref=e327]
+                    - generic [ref=e328] [cursor=pointer]:
+                      - generic [ref=e331]: 
+                      - radio "" [ref=e332]
+                  - link "Search Filter" [ref=e334] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e335]: 
+              - 'application "Data Visualization: Chart" [ref=e338]':
+                - img [ref=e340]:
+                  - generic [ref=e346]: No data to display
+                - img [ref=e347]
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:   兩                                   

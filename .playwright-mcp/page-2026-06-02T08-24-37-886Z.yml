@@ -1,0 +1,188 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e92]:
+    - link "Skip to main content" [ref=e93] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e94]:
+      - banner [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - generic "Toggle Menu" [ref=e99]:
+                - button "Open Menu" [ref=e100] [cursor=pointer]:
+                  - generic [ref=e103]: 
+              - link "Open Dashboard" [ref=e105] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e106]
+            - generic "Search Transaction" [ref=e110]:
+              - generic [ref=e112]: 
+              - combobox "Search Transaction" [ref=e113]:
+                - textbox "Search Transaction" [ref=e114]:
+                  - /placeholder: Search
+            - generic [ref=e115]:
+              - generic "99+" [ref=e117]:
+                - button "99+" [ref=e118] [cursor=pointer]:
+                  - generic [ref=e121]:
+                    - text: 
+                    - generic [ref=e122]: 99+
+              - button "corpmaker2" [ref=e125] [cursor=pointer]:
+                - generic [ref=e126]:
+                  - img "corpmaker2" [ref=e128]:
+                    - generic [ref=e131]: CM
+                  - text:  
+          - generic [ref=e136]:
+            - generic "Back" [ref=e350]:
+              - button "Back" [ref=e351] [cursor=pointer]:
+                - generic [ref=e352]:
+                  - generic [ref=e354]: 
+                  - generic [ref=e355]: Back
+            - generic [ref=e137]:
+              - heading "View Import Letter Of Credit" [level=1] [ref=e356]
+              - generic [ref=e357]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e147]:
+        - generic [ref=e379]:
+          - generic [ref=e383]:
+            - generic "Related Party" [ref=e385]:
+              - generic [ref=e387]:
+                - generic [ref=e390]: Related Party
+                - combobox "Related Party" [ref=e391]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW
+              - generic [ref=e393] [cursor=pointer]: 
+            - link "Apply Filter" [ref=e395] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e396]: 
+          - generic [ref=e399]:
+            - generic [ref=e402]:
+              - generic [ref=e403]:
+                - generic [ref=e405]: 2 Record(s)
+                - generic [ref=e407]:
+                  - button "Filters" [ref=e409] [cursor=pointer]:
+                    - generic [ref=e410]:
+                      - generic [ref=e412]: 
+                      - generic [ref=e413]: Filters
+                  - button "Download" [ref=e415] [cursor=pointer]:
+                    - generic [ref=e416]:
+                      - generic [ref=e417]: 
+                      - generic [ref=e418]: Download
+                      - generic [ref=e419]: 
+                  - button "Manage Columns" [ref=e421] [cursor=pointer]:
+                    - generic [ref=e422]:
+                      - generic [ref=e424]: 
+                      - generic [ref=e425]: Manage Columns
+              - generic [ref=e427]:
+                - generic [ref=e428]:
+                  - generic [ref=e431]: Filter
+                  - textbox "Filter" [ref=e432]:
+                    - /placeholder: ""
+                - generic [ref=e434] [cursor=pointer]: 
+              - generic "null" [ref=e435]:
+                - application "null" [ref=e437]:
+                  - rowgroup [ref=e451]:
+                    - row "LC Number Applicant Name Beneficiary Name Customer Reference Number LC Amount Equivalent LC Amount Outstanding Amount Equivalent Outstanding Amount Issue Date Date of Expiry LC Status Obdx Reference Number" [ref=e452]:
+                      - columnheader "LC Number" [ref=e453]:
+                        - generic [ref=e454]:
+                          - generic [ref=e455]: LC Number
+                          - generic [ref=e457]: 
+                      - columnheader "Applicant Name" [ref=e458]:
+                        - generic [ref=e459]:
+                          - generic [ref=e460]: Applicant Name
+                          - generic [ref=e462]: 
+                      - columnheader "Beneficiary Name" [ref=e463]:
+                        - generic [ref=e464]:
+                          - generic [ref=e465]: Beneficiary Name
+                          - generic [ref=e467]: 
+                      - columnheader "Customer Reference Number" [ref=e468]:
+                        - generic [ref=e469]:
+                          - generic [ref=e470]: Customer Reference Number
+                          - generic [ref=e472]: 
+                      - columnheader "LC Amount" [ref=e473]:
+                        - generic [ref=e474]:
+                          - generic [ref=e475]: LC Amount
+                          - generic [ref=e477]: 
+                      - columnheader "Equivalent LC Amount" [ref=e478]:
+                        - generic [ref=e479]:
+                          - generic [ref=e480]: Equivalent LC Amount
+                          - generic [ref=e482]: 
+                      - columnheader "Outstanding Amount" [ref=e483]:
+                        - generic [ref=e484]:
+                          - generic [ref=e485]: Outstanding Amount
+                          - generic [ref=e487]: 
+                      - columnheader "Equivalent Outstanding Amount" [ref=e488]:
+                        - generic [ref=e489]:
+                          - generic [ref=e490]: Equivalent Outstanding Amount
+                          - generic [ref=e492]: 
+                      - columnheader "Issue Date" [ref=e493]:
+                        - generic [ref=e494]:
+                          - generic [ref=e495]: Issue Date
+                          - generic [ref=e497]: 
+                      - columnheader "Date of Expiry" [ref=e498]:
+                        - generic [ref=e499]:
+                          - generic [ref=e500]: Date of Expiry
+                          - generic [ref=e502]: 
+                      - columnheader "LC Status" [ref=e503]:
+                        - generic [ref=e504]:
+                          - generic [ref=e505]: LC Status
+                          - generic [ref=e507]: 
+                      - columnheader "Obdx Reference Number" [ref=e508]:
+                        - generic [ref=e509]:
+                          - generic [ref=e510]: Obdx Reference Number
+                          - generic [ref=e512]: 
+                  - rowgroup [ref=e513]:
+                    - row "PK2ILUN221108046 GOODCARE PLC MARKS AND SPENCER Hellllloo £1,000.00 £1,000.00 £900.00 £900.00 5/5/2021 8/3/2021 Active 13024A38EC92" [ref=e514]:
+                      - cell "PK2ILUN221108046" [ref=e515]:
+                        - link "PK2ILUN221108046" [ref=e520] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "GOODCARE PLC" [ref=e521]
+                      - cell "MARKS AND SPENCER" [ref=e522]
+                      - cell "Hellllloo" [ref=e523]
+                      - cell "£1,000.00" [ref=e524]:
+                        - generic [ref=e525]: £1,000.00
+                      - cell "£1,000.00" [ref=e526]:
+                        - generic [ref=e527]: £1,000.00
+                      - cell "£900.00" [ref=e528]:
+                        - generic [ref=e529]: £900.00
+                      - cell "£900.00" [ref=e530]:
+                        - generic [ref=e531]: £900.00
+                      - cell "5/5/2021" [ref=e532]:
+                        - generic [ref=e533]: 5/5/2021
+                      - cell "8/3/2021" [ref=e534]:
+                        - generic [ref=e535]: 8/3/2021
+                      - cell "Active" [ref=e536]:
+                        - generic [ref=e541]: Active
+                      - cell "13024A38EC92" [ref=e542]
+                    - row "PK2ILUN221108/047 GOODCARE PLC MARKS AND SPENCER Hellllloo £5,000.00 £5,000.00 £900.00 £900.00 5/5/2021 8/3/2021 Active 13024A38EC90" [ref=e543]:
+                      - cell "PK2ILUN221108/047" [ref=e544]:
+                        - link "PK2ILUN221108/047" [ref=e549] [cursor=pointer]:
+                          - /url: "#"
+                      - cell "GOODCARE PLC" [ref=e550]
+                      - cell "MARKS AND SPENCER" [ref=e551]
+                      - cell "Hellllloo" [ref=e552]
+                      - cell "£5,000.00" [ref=e553]:
+                        - generic [ref=e554]: £5,000.00
+                      - cell "£5,000.00" [ref=e555]:
+                        - generic [ref=e556]: £5,000.00
+                      - cell "£900.00" [ref=e557]:
+                        - generic [ref=e558]: £900.00
+                      - cell "£900.00" [ref=e559]:
+                        - generic [ref=e560]: £900.00
+                      - cell "5/5/2021" [ref=e561]:
+                        - generic [ref=e562]: 5/5/2021
+                      - cell "8/3/2021" [ref=e563]:
+                        - generic [ref=e564]: 8/3/2021
+                      - cell "Active" [ref=e565]:
+                        - generic [ref=e570]: Active
+                      - cell "13024A38EC90" [ref=e571]
+                - status [ref=e572]
+                - generic [ref=e577]: Select Row
+            - generic [ref=e584]:
+              - generic [ref=e585]: Total Equivalent Outstanding Amount £1,800.00
+              - generic [ref=e586]:
+                - generic [ref=e588]:
+                  - generic [ref=e589]: 
+                  - text: All authorized and on hold transactions are listed here. Others will be listed once approved. Please contact the bank for details.
+                - generic [ref=e591]:
+                  - generic [ref=e592]: 
+                  - text: Displayed Local currency amount is indicative and actual amount may differ.
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

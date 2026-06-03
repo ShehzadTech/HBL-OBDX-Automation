@@ -1,0 +1,20 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e7]:
+    - toolbar [ref=e12]:
+      - generic "Selected colour mode is Light" [ref=e13]:
+        - button "Selected colour mode is Light" [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]:
+            - generic [ref=e16]: 麗
+            - generic [ref=e17]: Selected colour mode is Light
+            - generic [ref=e18]: 
+            - text: 麗  
+    - link "Skip to main content" [ref=e19] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e20]:
+      - text: 麗  麗   
+      - main [ref=e22]
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:       

@@ -71,8 +71,7 @@
     },
     "remaining_blockers": [
       "TC-IMPLC-031 (Currency-filtered Account LOV) — needs the Add-Account flow to actually reveal the LOV in this env.",
-      "TC-IMPLC-032 (Multi-account collateral) — needs the same.",
-      "TC-IMPLC-033/034 (Deposit Linkage) — needs a seeded FD/TD account."
+      "TC-IMPLC-032 (Multi-account collateral) — needs the same."
     ]
   },
 
@@ -154,33 +153,18 @@
   "still_blocked_test_fixmes": {
     "needs_external_resources": {
       "TC-BS-014": "Non-RMA SWIFT BIC — needs a bank-supplied SWIFT that's verified-but-not-in-RMA for this env.",
-      "TC-BS-028": "Cross-currency collateral — needs a seeded EUR (or non-USD) collateral account.",
       "TC-BS-029": "Invalid SWIFT BIC — needs a synthetic invalid value + bank confirmation of expected error wording.",
       "TC-BS-031": "Maker submits, Checker approves — needs a corpchecker2 fixture + ApprovalQueuePage.",
       "TC-BS-032": "Checker rejects with reason — depends on TC-BS-031 unblocker."
     },
-    "needs_SG_entity_or_LOV_values": {
-      "TC-IMPLC-015": "SG 42A 35-char limit — needs SG Tab-1 advising-bank scrape on corpmaker3.",
-      "TC-IMPLC-018": "SG 44A/44B 65-char — needs SG Tab-1 mandatory-field scrape so Tab-2 can be reached.",
-      "TC-BS-021": "40A IRREVOCABLE STANDBY — value absent in AE build's 40A LOV (SG-only).",
-      "TC-BS-022": "40A IRREVOCABLE TRANSFERABLE — same as TC-BS-021."
-    },
     "needs_env_seeded_state": {
-      "TC-IMPLC-006": "Limits LOV — confirmed absent in AE/corpmaker2 build. Needs an entitled user.",
-      "TC-IMPLC-024": "Documents picker — confirmed NOT exposed in AE/corpmaker2 build (Tab 3 search-by-document-name returns empty for 'Commercial'/'Invoice').",
       "TC-IMPLC-031": "Currency-filtered Account LOV — Cash Collateral Add Account is a no-op in this env.",
-      "TC-IMPLC-032": "Multi-account collateral — same.",
-      "TC-IMPLC-033": "Deposit Linkage — no eligible deposits surfaced.",
-      "TC-IMPLC-034": "Linked amount exceeds balance — depends on TC-IMPLC-033 unblocker.",
-      "TC-IMPLC-047": "Preview Draft Copy — confirmed absent in this build."
+      "TC-IMPLC-032": "Multi-account collateral — same."
     },
     "needs_additional_POM_work": {
-      "TC-BS-003": "List saved templates — needs a TemplatesPage object.",
       "TC-BS-030": "View Import LC after submission — needs ViewImportLcFlowPage.searchByCustomerReference + assertLcRowVisible helpers.",
-      "TC-IMPLC-044": "Reject .exe / oversize file — needs a 25MB fixture + a .exe fixture under fixtures/attachments/.",
       "TC-IMPLC-023-RESUME": "Cross-session resume — needs a SavedDraftsPage object with searchByName + openDraft.",
-      "TC-IMPLC-035-RESUME": "Same.",
-      "TC-BS-036": "Usance LC USN-ACC-RY-05 — needs ILC-INU product to actually appear in the Revolving=Yes filtered product LOV. Verified not present in AE/corpmaker2 LOV."
+      "TC-IMPLC-035-RESUME": "Same."
     }
   }
 }

@@ -1,0 +1,80 @@
+{
+  "scrapedAt": "2026-06-01",
+  "env": "http://172.20.3.113:7777",
+  "user": "corpmaker2",
+  "navigation": "Menu → Trade Finance → Letter of Credit → Import LC → View Import LC Bill (ui-id-103)",
+  "listing": {
+    "url": "?ojr=view-import-bill;module=bills",
+    "heading": "View Import Bill",
+    "headingRole": "heading",
+    "headingLevel": 1,
+    "recordsLabel": "{N} Record(s)",
+    "buttons": [
+      { "name": "Filters", "role": "button" },
+      { "name": "Download", "role": "button" },
+      { "name": "Manage Columns", "role": "button" }
+    ],
+    "filterTextbox": { "role": "textbox", "name": "Filter" },
+    "columns": [
+      "Bill Reference Number",
+      "LC Reference Number",
+      "Customer Reference Number",
+      "Exporter Name",
+      "Importer Name",
+      "Obdx Reference Number",
+      "Released Against",
+      "Transaction Date",
+      "Bill Amount",
+      "Equivalent Amount",
+      "Outstanding Amount",
+      "Equivalent Outstanding Amount",
+      "Discrepancy Status",
+      "Status"
+    ],
+    "billRefLinkPattern": "a element whose accessible name === bill ref (e.g. 'PK2ISLA221108015'); duplicate id='LCNumber1123636' across all rows",
+    "footer": "Total Equivalent Outstanding Amount £{total}",
+    "sampleBillRefs": [
+      "ILC34970438621SG-CLM001",
+      "ILC34970438621SG-CLM002",
+      "ILC34970438621SG-CLM003",
+      "PK2ISLA221108015",
+      "PK2ISLA221108002",
+      "PK2ISLA221108009",
+      "PK2IUL1221106552",
+      "PK2IUL1221106554"
+    ],
+    "recordCount": 26
+  },
+  "detail": {
+    "url": "?ojr=view-bill-details;module=bills",
+    "heading": "View Import Bill Under LC",
+    "headingRole": "heading",
+    "headingLevel": 1,
+    "tabs": [
+      "View Bill Details",
+      "Discrepancies",
+      "Attached Documents",
+      "Shipping Guarantee",
+      "Linkages",
+      "Charges and Taxes",
+      "SWIFT Messages",
+      "Loans"
+    ],
+    "tabSelectorPattern": "a[title=\"Click here for {tabName}\"]",
+    "actionsMenu": {
+      "openSelector": "first nav-bar-item with title 'actions' OR a kebab/more-options button",
+      "items": [
+        "Modify Bills",
+        "Settle",
+        "Initiate Tracers"
+      ],
+      "note": "Per TC-VIMB-016 the more-options menu should list these three items"
+    },
+    "backButton": { "role": "button", "name": "Back" },
+    "readOnlyContract": "All inputs/fields on detail tabs are readonly per TC-VIMB-N01"
+  },
+  "knownEnvLimitations": {
+    "billDetailRendersEmpty": "Clicking SG-CLM bills (ILC34970438621SG-CLM001 etc.) shows the heading + tab strip but content panels render empty. Clicking PK2IUL1221106xxx bills shows page title 'HBL' with no content at all. Suggests the back-office bill data is broken or the test env is mid-reseed. Content-text assertions in the spec must be tolerant (fixme where unverifiable).",
+    "verifyDate": "2026-06-01"
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "_meta": {
+    "module": "Initiate Export Collection",
+    "scrapedOn": "2026-06-02",
+    "scrapedBy": "Playwright MCP — live AUT",
+    "envUrl": "http://172.20.3.113:7777/home.html?ojr=collection-init;module=collection",
+    "navigationPath": "Hamburger → Trade Finance → Export Collection → Initiate Export Collection",
+    "userContext": "corpmaker2 (AE entity)",
+    "completeness": {
+      "tab1_collectionDetails": "FULL (12 fields scraped live)",
+      "tab2_goodsAndShipment":  "DEFERRED — empty until Tab 1 mandatory fields filled and Next succeeds. POM should chain from #SelectProduct LOV before Tab 2 visit.",
+      "tab3_bankInstructions":  "DEFERRED — same reason",
+      "tab4_discount":          "DEFERRED — same reason",
+      "tab5_forexDeals":        "DEFERRED — same reason",
+      "tab6_attachments":       "DEFERRED — same reason",
+      "dialogs":                "FULL (16 oj-dialog containers captured with stable IDs)",
+      "tabNavigation":          "FULL (6 anchors with stable title attributes)",
+      "footerActions":          "FULL (Back / Next / Save as Draft / Cancel)"
+    },
+    "locatorStandard": {
+      "priorityOrder": [
+        "data-testid (not exposed by OBDX)",
+        "data-qa (not exposed by OBDX)",
+        "aria-label / getByRole",
+        "Unique id (preserved across reloads in OBDX 25.1 — verified during this scrape)",
+        "Label-based (getByLabel / oj-label[for=])",
+        "CSS attribute selectors (title^=, id*=, id^=)",
+        "XPath (last resort — not used)"
+      ],
+      "ojetCommitNote": "All oj-input-text / oj-input-number / oj-input-date inputs require the ojFillLocator pattern (native value setter + input/change dispatch) — Playwright's fill() does not reliably commit the bound Knockout model. See utils/ojHelper.ts."
+    }
+  },
+
+  "navigation": {
+    "menuChain": [
+      { "step": 1, "label": "Open Menu",           "locator": "getByRole('button', { name: 'Open Menu' })",                                  "reason": "aria-label is stable across OBDX builds" },
+      { "step": 2, "label": "Trade Finance",       "locator": "locator('[role=\"menuitem\"]').filter({ hasText: /^Trade Finance$/i })",      "reason": "menuitem role + exact text" },
+      { "step": 3, "label": "Export Collection",   "locator": "locator('[role=\"menuitem\"]').filter({ hasText: /^Export Collection$/i })",  "reason": "menuitem role + exact text" },
+      { "step": 4, "label": "Initiate Export Collection", "locator": "locator('[role=\"menuitem\"]').filter({ hasText: /Initiate Export Collection$/i })", "reason": "Avoids matching 'Initiate Export Collection-Islamic' by anchoring to end" }
+    ],
+    "landingPageStartButton": {
+      "elementName": "Initiate Collection (start new)",
+      "elementType": "button",
+      "primary":  "getByRole('button', { name: /^Initiate Collection$/i })",
+      "alternate": "locator('button').filter({ hasText: /^Initiate Collection$/i })",
+      "reason": "Role + name is unique on the landing page (Templates/Drafts area)"
+    },
+    "landingPageTabs": [
+      { "label": "Templates", "primary": "locator('a[title=\"Click here for Templates\"]')", "selectedAttr": "aria-selected" },
+      { "label": "Drafts",    "primary": "locator('a[title=\"Click here for Drafts\"]')",    "selectedAttr": "aria-selected" }
+    ]
+  },
+
+  "formTabs": [
+    {
+      "idx": 0,
+      "label": "Collection Details",
+      "primary":   "locator('a[title=\"Click here for Collection Details\"]')",
+      "alternate": "getByRole('tab', { name: /^Collection Details$/i })",
+      "reason":    "title attribute is the only stable hook — OBDX builds these as <a> not [role=\"tab\"]"
+    },
+    {
+      "idx": 1,
+      "label": "Goods and Shipment Details",
+      "primary":   "locator('a[title=\"Click here for Goods and Shipment Details\"]')",
+      "alternate": "getByRole('tab', { name: /^Goods and Shipment Details$/i })",
+      "reason":    "title attribute is the only stable hook"
+    },
+    {
+      "idx": 2,
+      "label": "Bank & Instructions",
+      "primary":   "locator('a[title=\"Click here for Bank & Instructions\"]')",
+      "alternate": "getByRole('tab', { name: /^Bank & Instructions$/i })",
+      "reason":    "title attribute is the only stable hook"
+    },
+    {
+      "idx": 3,
+      "label": "Discount",
+      "primary":   "locator('a[title=\"Click here for Discount\"]')",
+      "alternate": "getByRole('tab', { name: /^Discount$/i })",
+      "reason":    "title attribute is the only stable hook"
+    },
+    {
+      "idx": 4,
+      "label": "Forex Deals",
+      "primary":   "locator('a[title=\"Click here for Forex Deals\"]')",
+      "alternate": "getByRole('tab', { name: /^Forex Deals$/i })",
+      "reason":    "title attribute is the only stable hook"
+    },
+    {
+      "idx": 5,
+      "label": "Attachments",
+      "primary":   "locator('a[title=\"Click here for Attachments\"]')",
+      "alternate": "getByRole('tab', { name: /^Attachments$/i })",
+      "reason":    "title attribute is the only stable hook"
+    }
+  ],
+
+  "footerActions": [
+    { "label": "Back",         "primary": "getByRole('button', { name: /^Back$/i })",        "reason": "Last-button-in-form pattern. Role + exact name unique to the footer." },
+    { "label": "Next",         "primary": "getByRole('button', { name: /^Next$/i })",        "reason": "Role + exact name unique" },
+    { "label": "Save as Draft","primary": "getByRole('button', { name: /^Save as Draft$/i })","reason": "Role + exact name unique" },
+    { "label": "Cancel",       "primary": "getByRole('button', { name: /^Cancel$/i }).last()","reason": "Multiple Cancel buttons exist (one in each dialog) — .last() pins to the footer one" }
+  ],
+
+  "tab1_collectionDetails": [
+    {
+      "elementName": "Drawer Details (Applicant)",
+      "elementType": "oj-select-one",
+      "primary":     "locator('#DrawerDetails520905')",
+      "alternate":   "locator('oj-select-one[id^=\"DrawerDetails\"]')",
+      "reason":      "Numeric suffix is stable across reloads — verified live 2026-06-02. Substring fallback covers minor build variations.",
+      "required":    true,
+      "options":     ["JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW"]
+    },
+    {
+      "elementName": "Drawee Details (Existing / New)",
+      "elementType": "oj-radioset",
+      "primary":     "locator('#DraweeDetails8313642')",
+      "alternate":   "getByRole('radiogroup', { name: /Drawee Details/i })",
+      "reason":      "Stable id; role+name as resilient fallback",
+      "options":     ["Existing", "New"]
+    },
+    {
+      "elementName": "Drawee Name",
+      "elementType": "oj-select-one (LOV)",
+      "primary":     "locator('#BeneficiaryName8946066')",
+      "alternate":   "locator('oj-select-one[id^=\"BeneficiaryName\"]')",
+      "reason":      "Stable id. Note: the live id starts with 'BeneficiaryName' even though the visible label is 'Drawee Name' — OBDX reuses the beneficiary widget.",
+      "required":    true,
+      "options":     ["Shehzad"]
+    },
+    {
+      "elementName": "Customer Reference Number",
+      "elementType": "oj-input-text",
+      "primary":     "locator('input[id=\"CustomerReferenceNumber245436|input\"]')",
+      "alternate":   "locator('input[id^=\"CustomerReferenceNumber\"][id$=\"|input\"]')",
+      "reason":      "Pipe-delimited inner-input id is OBDX standard. Substring matches across minor numeric-suffix changes.",
+      "required":    false
+    },
+    {
+      "elementName": "Free Of Payment",
+      "elementType": "oj-radioset",
+      "primary":     "locator('#FreeOfPayment3523170')",
+      "alternate":   "getByRole('radiogroup', { name: /Free Of Payment/i })",
+      "reason":      "Stable id + role fallback",
+      "options":     ["No", "Yes"]
+    },
+    {
+      "elementName": "Payment Type",
+      "elementType": "oj-radioset",
+      "primary":     "locator('#PaymentType5825486')",
+      "alternate":   "getByRole('radiogroup', { name: /Payment Type/i })",
+      "reason":      "Drives downstream Tenor / Base Date conditional reveal",
+      "options":     ["Sight", "Usance", "Multi Tenor"]
+    },
+    {
+      "elementName": "Direct Dispatch",
+      "elementType": "oj-radioset",
+      "primary":     "locator('#DirectDispatch671623')",
+      "alternate":   "getByRole('radiogroup', { name: /Direct Dispatch/i })",
+      "reason":      "Stable id + role fallback",
+      "options":     ["Yes", "No"]
+    },
+    {
+      "elementName": "Document Attached",
+      "elementType": "oj-radioset",
+      "primary":     "locator('#DocumentAttached4717162')",
+      "alternate":   "getByRole('radiogroup', { name: /Document Attached/i })",
+      "reason":      "Toggles Documentary vs Clean flow — drives downstream Goods/Shipment requirements",
+      "options":     ["Yes (Documentary)", "No (Clean)"]
+    },
+    {
+      "elementName": "Select Product",
+      "elementType": "oj-select-one (LOV)",
+      "primary":     "locator('#SelectProduct4718910')",
+      "alternate":   "locator('oj-select-one[id^=\"SelectProduct\"]')",
+      "reason":      "Mandatory; options load AFTER Drawer + Drawee + Payment Type are selected. POMs MUST set those three fields first before opening this LOV.",
+      "required":    true,
+      "options":     "(loaded async; capture by spinning until length>0)"
+    },
+    {
+      "elementName": "Tenor (days)",
+      "elementType": "oj-input-text",
+      "primary":     "locator('input[id=\"Tenor6408505|input\"]')",
+      "alternate":   "locator('input[id^=\"Tenor\"][id$=\"|input\"]')",
+      "reason":      "Revealed when Payment Type = Usance / Multi Tenor"
+    },
+    {
+      "elementName": "Base Date Description",
+      "elementType": "oj-select-one",
+      "primary":     "locator('#BaseDateDescription2445423')",
+      "alternate":   "locator('oj-select-one[id^=\"BaseDateDescription\"]')",
+      "reason":      "Revealed alongside Tenor when Payment Type = Usance",
+      "options":     ["After date of Bill Of Exchange", "After Customs Clearance of Goods"]
+    },
+    {
+      "elementName": "Base Date",
+      "elementType": "oj-input-date",
+      "primary":     "locator('input[id=\"BaseDate5030493|input\"]')",
+      "alternate":   "locator('input[id^=\"BaseDate\"][id$=\"|input\"]')",
+      "reason":      "Date picker with text input. Format MM/DD/YYYY. Use ojFillLocator + blur to commit.",
+      "ojetNote":    "Native HTMLInputElement value setter + input/change events required — Playwright's .fill() commits visually but the Knockout-bound model can stay empty."
+    }
+  ],
+
+  "dialogs": [
+    {
+      "elementName": "Search SWIFT Code dialog",
+      "primary":     "locator('oj-dialog#menuButtonDialog')",
+      "openButtons": ["Search"],
+      "reason":      "Used by Bank & Instructions tab to look up bank SWIFTs"
+    },
+    {
+      "elementName": "Save As Draft dialog",
+      "primary":     "locator('oj-dialog#saveAsDialog')",
+      "openButtons": ["Save", "Cancel"],
+      "reason":      "Opens when footer 'Save as Draft' is clicked. Contains a single 'Draft Name' text input."
+    },
+    {
+      "elementName": "Save confirmation dialog",
+      "primary":     "locator('oj-dialog#savedDialog')",
+      "openButtons": ["Ok"],
+      "reason":      "Success modal shown after draft save succeeds"
+    },
+    {
+      "elementName": "Incoterm-driven 'Document Required' dialog",
+      "primary":     "locator('oj-dialog#incotermDialog')",
+      "openButtons": ["Continue", "Cancel"],
+      "reason":      "Warns when selected Incoterms imply Insurance / additional document"
+    },
+    {
+      "elementName": "Cancel Initiate Collection dialog",
+      "primary":     "locator('oj-dialog#cancelDialog')",
+      "openButtons": ["Yes", "No"],
+      "reason":      "Confirmation when footer 'Cancel' is clicked"
+    },
+    {
+      "elementName": "Goods validation warning dialog",
+      "primary":     "locator('oj-dialog#goodsDialog')",
+      "openButtons": ["Ok"],
+      "reason":      "Fires when goods total doesn't match collection amount"
+    },
+    {
+      "elementName": "Drafts Goods warning dialog",
+      "primary":     "locator('oj-dialog#draftsGoodsDialog')",
+      "openButtons": ["Ok"],
+      "reason":      "Drafts-specific goods validation"
+    },
+    {
+      "elementName": "Direct Dispatch warning dialog",
+      "primary":     "locator('oj-dialog#directDispactDialog')",
+      "openButtons": ["Ok"],
+      "reason":      "Spelling: 'directDispactDialog' (typo in OBDX source). Fires when Direct Dispatch = Yes + clean collection."
+    },
+    {
+      "elementName": "Accounts ownership warning",
+      "primary":     "locator('oj-dialog#accounts')",
+      "openButtons": ["Ok"],
+      "reason":      "Fires when selected accounts don't belong to Counterparty/Accountee/Obligor"
+    },
+    {
+      "elementName": "Session Expired dialog",
+      "primary":     "locator('oj-dialog#sessionExpired')",
+      "openButtons": ["Ok"],
+      "reason":      "Common to all OBDX forms; tests must dismiss with .click()"
+    },
+    {
+      "elementName": "Password Combination (DOB) dialog",
+      "primary":     "locator('oj-dialog#passwordDialogDOB')",
+      "reason":      "Help text for password-protected PDF attachments — DOB pattern"
+    },
+    {
+      "elementName": "Password Combination (Mobile) dialog",
+      "primary":     "locator('oj-dialog#passwordDialogMOB')",
+      "reason":      "Help text for password-protected PDF attachments — mobile pattern"
+    },
+    {
+      "elementName": "Password Combination (Username+Mobile) dialog",
+      "primary":     "locator('oj-dialog#passwordDialogUserNameMobile')",
+      "reason":      "Help text variant"
+    },
+    {
+      "elementName": "Session Warning (idle) dialog",
+      "primary":     "locator('oj-dialog#sessionGettingExpired')",
+      "openButtons": ["Stay Connected", "Logout"],
+      "reason":      "Idle-timeout warning"
+    },
+    {
+      "elementName": "Logout confirmation dialog",
+      "primary":     "locator('oj-dialog#logoutConfirmationModal')",
+      "openButtons": ["Cancel", "Logout"],
+      "reason":      "User-initiated logout flow"
+    },
+    {
+      "elementName": "Screen-size-limit warning",
+      "primary":     "locator('oj-dialog#screen-size-limit')",
+      "reason":      "Fires on small viewports"
+    }
+  ],
+
+  "validationAndToasts": {
+    "inlineFieldError": {
+      "primary":   "locator('.oj-messages-inline .oj-message-detail').first()",
+      "alternate": "locator('[role=\"alert\"]').first()",
+      "reason":    "OBDX renders inline validation as .oj-messages-inline inside the form-control container"
+    },
+    "globalErrorMessage": {
+      "primary":   "locator('.oj-message-summary.oj-message-title').first()",
+      "reason":    "Stale 'System cannot process the request' backend errors appear here"
+    },
+    "successToast": {
+      "primary":   "locator('oj-messages .oj-message[message-icon-style*=\"confirmation\"]')",
+      "alternate": "getByRole('alert').filter({ hasText: /success|submitted|saved/i }).first()"
+    }
+  },
+
+  "search": {
+    "globalSearchTransaction": {
+      "elementName": "Search Transaction (header)",
+      "primary":   "getByRole('textbox', { name: /Search Transaction/i })",
+      "alternate": "locator('input[placeholder=\"Search\"]').first()",
+      "reason":    "aria-label-based; lives in the topbar and is consistent across modules"
+    }
+  },
+
+  "deferredTabs": {
+    "instructions": "To capture Tabs 2-6 locators, drive a happy-path Tab 1 fill in a follow-up scrape: set DrawerDetails → DraweeDetails=Existing → BeneficiaryName=Shehzad → PaymentType=Sight → DocumentAttached=Yes(Documentary) → SelectProduct (first option) → click Next. Each downstream tab should then render its inputs.",
+    "tab2_goodsAndShipmentDetails": {
+      "expectedFields": [
+        "Bill Of Exchange Amount", "Currency", "Tolerance (Under/Above)",
+        "Place of Shipment (44E)", "Place of Discharge (44F)", "Latest Shipment Date (44C)",
+        "Goods Type LOV", "Goods Description", "Quantity", "Cost Per Unit",
+        "Incoterm + Place"
+      ],
+      "scrapeApproach": "After Tab 1 completion + Next, re-run the field probe (same selector set: oj-input-text, oj-input-number, oj-input-date, oj-text-area, oj-select-one, oj-radioset)."
+    },
+    "tab3_bankInstructions": {
+      "expectedFields": ["Drawee Bank (52A) SWIFT + Verify", "Collecting Bank (57A) SWIFT", "Instructions (72A/72Z)", "Charges (71D)"]
+    },
+    "tab4_discount": {
+      "expectedFields": ["Request Discount toggle", "Discount Rate / Amount"]
+    },
+    "tab5_forexDeals": {
+      "expectedFields": ["Forex Deal Reference", "Pre-booked Rate"]
+    },
+    "tab6_attachments": {
+      "expectedFields": ["File input", "Drag-drop zone", "Terms & Conditions checkbox", "Submit button"]
+    }
+  }
+}

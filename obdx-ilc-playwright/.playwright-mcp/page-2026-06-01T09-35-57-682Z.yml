@@ -1,0 +1,50 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e152]:
+    - link "Skip to main content" [ref=e792] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e154]:
+      - banner [ref=e155]:
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - generic [ref=e158]:
+              - generic "Toggle Menu" [ref=e793]:
+                - button "Open Menu" [ref=e794] [cursor=pointer]:
+                  - generic [ref=e163]: 
+              - link "Open Dashboard" [ref=e795] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e796]
+            - generic "Search Transaction" [ref=e797]:
+              - generic [ref=e172]: 
+              - combobox "Search Transaction" [ref=e798]:
+                - textbox "Search Transaction" [ref=e799]:
+                  - /placeholder: Search
+            - generic [ref=e175]:
+              - generic "99+" [ref=e800]:
+                - button "99+" [ref=e801] [cursor=pointer]:
+                  - generic [ref=e181]:
+                    - text: 
+                    - generic [ref=e182]: 99+
+              - button "corpmaker2" [ref=e802] [cursor=pointer]:
+                - generic [ref=e186]:
+                  - img "corpmaker2" [ref=e803]:
+                    - generic [ref=e191]: CM
+                  - text:  
+          - generic [ref=e196]:
+            - generic [ref=e804]:
+              - generic "Back" [ref=e806]:
+                - button "Back" [ref=e807] [cursor=pointer]:
+                  - generic [ref=e808]:
+                    - generic [ref=e810]: 
+                    - generic [ref=e811]: Back
+              - link "Click here for actions" [ref=e1613] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e1614]: 
+            - generic [ref=e197]:
+              - heading "View Import Bill Under LC" [level=1] [ref=e1615]
+              - generic [ref=e1616]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e207]
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

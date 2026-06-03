@@ -1,0 +1,130 @@
+- generic [ref=e1]:
+  - generic [ref=e129]:
+    - link "Skip to main content" [ref=e737] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e131]:
+      - banner [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic "Toggle Menu" [ref=e738]:
+                - button "Open Menu" [ref=e739] [cursor=pointer]:
+                  - generic [ref=e140]: 
+              - link "Open Dashboard" [ref=e740] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e741]
+            - generic "Search Transaction" [ref=e742]:
+              - generic [ref=e149]: 
+              - combobox "Search Transaction" [ref=e743]:
+                - textbox "Search Transaction" [ref=e744]:
+                  - /placeholder: Search
+            - generic [ref=e152]:
+              - generic "99+" [ref=e745]:
+                - button "99+" [ref=e746] [cursor=pointer]:
+                  - generic [ref=e158]:
+                    - text: 
+                    - generic [ref=e159]: 99+
+              - button "corpmaker2" [ref=e747] [cursor=pointer]:
+                - generic [ref=e163]:
+                  - img "corpmaker2" [ref=e748]:
+                    - generic [ref=e168]: CM
+                  - text:  
+          - generic [ref=e173]:
+            - generic "Back" [ref=e751]:
+              - button "Back" [ref=e752] [cursor=pointer]:
+                - generic [ref=e753]:
+                  - generic [ref=e755]: 
+                  - generic [ref=e756]: Back
+            - generic [ref=e174]:
+              - heading "Amend Transfer Letter Of Credit" [level=1] [ref=e758]
+              - generic [ref=e1343]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e184]:
+        - generic [ref=e1238]:
+          - generic [ref=e1240]:
+            - generic [ref=e1241]:
+              - generic [ref=e1246]:
+                - generic [ref=e1253]:
+                  - generic [ref=e1256]: LC Reference No.
+                  - textbox "LC Reference No." [ref=e1258]
+                - generic [ref=e1265]: ACTIVE
+              - generic [ref=e1270]:
+                - generic [ref=e1273]: Parent LC Number
+                - textbox "Parent LC Number" [ref=e1275]
+              - generic [ref=e1280]:
+                - generic [ref=e1283]: Product
+                - textbox "Product" [ref=e1285]
+              - generic [ref=e1290]:
+                - generic [ref=e1293]: Date of Issue
+                - textbox "Date of Issue" [ref=e1295]
+            - link "More Information" [ref=e1296] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e1303]:
+            - text: 
+            - tablist "Initiate LC Screens" [ref=e1306]:
+              - tab " LC Details" [ref=e1307] [cursor=pointer]:
+                - generic [ref=e1308]: 
+                - generic [ref=e1310]: LC Details
+              - tab " Goods and Shipment Details" [active] [selected] [ref=e1311] [cursor=pointer]:
+                - generic [ref=e1312]: 
+                - generic [ref=e1314]: Goods and Shipment Details
+              - tab " Documents and Conditions" [ref=e1315] [cursor=pointer]:
+                - generic [ref=e1316]: 
+                - generic [ref=e1318]: Documents and Conditions
+              - tab " Instructions" [ref=e1319] [cursor=pointer]:
+                - generic [ref=e1320]: 
+                - generic [ref=e1322]: Instructions
+              - tab " Attachments" [ref=e1323] [cursor=pointer]:
+                - generic [ref=e1324]: 
+                - generic [ref=e1326]: Attachments
+            - text: 
+          - generic [ref=e1345]:
+            - generic [ref=e1559]:
+              - heading "Goods and Shipment Details" [level=2] [ref=e1562]
+              - generic "Goods and Shipment Details" [ref=e1564]:
+                - generic [ref=e1566]:
+                  - generic [ref=e1569]: 43P
+                  - generic [ref=e1574]:
+                    - generic [ref=e1577]: Partial Shipment
+                    - textbox "Partial Shipment" [ref=e1579]
+                  - generic [ref=e1582]: 43T
+                  - generic [ref=e1587]:
+                    - generic [ref=e1590]: Transshipment
+                    - textbox "Transshipment" [ref=e1592]
+                  - generic [ref=e1595]: 44A
+                  - generic [ref=e1599]:
+                    - generic [ref=e1602]: Place of Taking in Charge
+                    - textbox "Place of Taking in Charge" [ref=e1604]
+                  - generic [ref=e1607]: 44E
+                  - generic [ref=e1611]:
+                    - generic [ref=e1614]: Port of Loading/Airport of Departure
+                    - textbox "Port of Loading/Airport of Departure" [ref=e1616]
+                  - generic [ref=e1619]: 44F
+                  - generic [ref=e1623]:
+                    - generic [ref=e1626]: Port of Discharge/Airport of Destination
+                    - textbox "Port of Discharge/Airport of Destination" [ref=e1628]
+                  - heading "44B" [level=4] [ref=e1631]
+                  - generic [ref=e1635]:
+                    - generic [ref=e1638]: Place of Final Destination/For Transportation
+                    - textbox "Place of Final Destination/For Transportation" [ref=e1640]
+                  - generic [ref=e1643]: 44C / 44D
+                  - generic [ref=e1648]:
+                    - generic [ref=e1651]: Shipment
+                    - textbox "Shipment" [ref=e1653]
+                  - generic [ref=e1658]:
+                    - generic [ref=e1661]: Shipment Date
+                    - textbox "Shipment Date" [ref=e1663]
+                  - generic [ref=e1668]:
+                    - generic [ref=e1671]: Substitute documents
+                    - textbox "Substitute documents" [ref=e1673]
+            - generic [ref=e1534]:
+              - button "Next" [ref=e1536] [cursor=pointer]:
+                - generic [ref=e1538]: Next
+              - button "Cancel" [ref=e1540] [cursor=pointer]:
+                - generic [ref=e1542]: Cancel
+              - button "Back" [ref=e1544] [cursor=pointer]:
+                - generic [ref=e1546]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

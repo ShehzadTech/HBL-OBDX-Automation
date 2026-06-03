@@ -1,0 +1,118 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e96]:
+    - link "Skip to main content" [ref=e97] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e98]:
+      - banner [ref=e99]:
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - generic "Toggle Menu" [ref=e103]:
+                - button "Open Menu" [ref=e104] [cursor=pointer]:
+                  - generic [ref=e107]: 
+              - link "Open Dashboard" [ref=e109] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e110]
+            - generic "Search Transaction" [ref=e114]:
+              - generic [ref=e116]: 
+              - combobox "Search Transaction" [ref=e117]:
+                - textbox "Search Transaction" [ref=e118]:
+                  - /placeholder: Search
+            - generic [ref=e119]:
+              - generic "99+" [ref=e121]:
+                - button "99+" [ref=e122] [cursor=pointer]:
+                  - generic [ref=e125]:
+                    - text: 
+                    - generic [ref=e126]: 99+
+              - button "corpmaker2" [ref=e129] [cursor=pointer]:
+                - generic [ref=e130]:
+                  - img "corpmaker2" [ref=e132]:
+                    - generic [ref=e135]: CM
+                  - text:  
+          - generic [ref=e140]:
+            - generic "Back" [ref=e192]:
+              - button "Back" [ref=e193] [cursor=pointer]:
+                - generic [ref=e194]:
+                  - generic [ref=e196]: 
+                  - generic [ref=e197]: Back
+            - generic [ref=e141]:
+              - heading "Initiate Collection" [level=1] [ref=e198]
+              - generic [ref=e199]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e151]:
+        - generic [ref=e208]:
+          - generic [ref=e209]:
+            - generic [ref=e213]:
+              - text: 
+              - tablist "Collection options" [ref=e216]:
+                - tab "Templates" [selected] [ref=e217] [cursor=pointer]:
+                  - generic [ref=e219]: Templates
+                - tab "Drafts" [ref=e220] [cursor=pointer]:
+                  - generic [ref=e222]: Drafts
+              - text: 
+            - button "Initiate Collection" [ref=e226] [cursor=pointer]:
+              - generic [ref=e228]: Initiate Collection
+          - generic [ref=e239]:
+            - generic [ref=e241]:
+              - generic [ref=e243]: Templates
+              - generic "Search..." [ref=e247]:
+                - generic [ref=e248]: 
+                - textbox "Search..." [ref=e250]:
+                  - /placeholder: Search
+              - toolbar [ref=e253]:
+                - generic "thumbView" [ref=e254] [cursor=pointer]:
+                  - generic [ref=e256]:
+                    - generic [ref=e257]: 
+                    - generic [ref=e258]: thumbView
+                  - radio " thumbView" [checked] [ref=e259]
+                - generic "listView" [ref=e260] [cursor=pointer]:
+                  - generic [ref=e262]:
+                    - generic [ref=e263]: 
+                    - generic [ref=e264]: listView
+                  - radio " listView" [ref=e265]
+            - generic [ref=e267]:
+              - grid "Template List View" [ref=e269]:
+                - 'row "Farhan template test public Delete Icon Updated on : 2/11/2026 Public Drawee Name Product Shehzad ul hassan ESCP Created By De174cf3d19412d38d7da69914b36424 Farhan template private Delete Icon Updated on : 2/11/2026 Private Drawee Name Product Shehzad ul hassan ESCP Created By De174cf3d19412d38d7da69914b36424" [ref=e270]':
+                  - 'gridcell "Farhan template test public Delete Icon Updated on : 2/11/2026 Public Drawee Name Product Shehzad ul hassan ESCP Created By De174cf3d19412d38d7da69914b36424" [ref=e271]':
+                    - generic [ref=e272]:
+                      - generic [ref=e273]:
+                        - generic [ref=e275]: Farhan template test public
+                        - generic [ref=e276]:
+                          - link "Delete Icon":
+                            - /url: "#"
+                            - generic [ref=e277] [cursor=pointer]: 
+                      - generic [ref=e279]:
+                        - generic [ref=e281]: "Updated on : 2/11/2026"
+                        - generic [ref=e283]: Public
+                      - generic [ref=e285]:
+                        - generic [ref=e289]: Drawee Name
+                        - generic [ref=e293]: Product
+                      - generic [ref=e294]:
+                        - generic [ref=e296]: Shehzad ul hassan
+                        - generic [ref=e298]: ESCP
+                      - generic [ref=e302]: Created By
+                      - generic [ref=e305]: De174cf3d19412d38d7da69914b36424
+                  - 'gridcell "Farhan template private Delete Icon Updated on : 2/11/2026 Private Drawee Name Product Shehzad ul hassan ESCP Created By De174cf3d19412d38d7da69914b36424" [ref=e307]':
+                    - generic [ref=e308]:
+                      - generic [ref=e309]:
+                        - generic [ref=e311]: Farhan template private
+                        - generic [ref=e312]:
+                          - link "Delete Icon":
+                            - /url: "#"
+                            - generic [ref=e313] [cursor=pointer]: 
+                      - generic [ref=e315]:
+                        - generic [ref=e317]: "Updated on : 2/11/2026"
+                        - generic [ref=e319]: Private
+                      - generic [ref=e321]:
+                        - generic [ref=e325]: Drawee Name
+                        - generic [ref=e329]: Product
+                      - generic [ref=e330]:
+                        - generic [ref=e332]: Shehzad ul hassan
+                        - generic [ref=e334]: ESCP
+                      - generic [ref=e338]: Created By
+                      - generic [ref=e341]: De174cf3d19412d38d7da69914b36424
+              - generic [ref=e344]: Use arrow keys to expand and collapse.
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                 

@@ -680,7 +680,16 @@ export class ImportLcFlowPage {
     await accountRow.click({ timeout: 5000 });
     await this.wait.shortPause(800);
 
-    await this.oj.ojFillLocator(this.contributionAmountInput, data.collateralContributionAmount);
+    // Derive the contribution from the live "Collateral Amount" cap. The
+    // AUT validator requires Total Contribution Amount = Collateral Amount
+    // EXACTLY (it rounds to the displayed integer), so the caller-supplied
+    // value is only used when the cap can't be read (older builds).
+    const liveCap = await this.getCashCollateralAmountCapNumeric();
+    const contribution = liveCap || data.collateralContributionAmount;
+    await this.oj.ojFillLocator(this.contributionAmountInput, contribution);
+    await this.wait.shortPause(400);
+    // Blur to commit and let the AUT recompute Total Collateral Amount.
+    await this.contributionAmountInput.blur().catch(() => { /* optional */ });
     await this.wait.shortPause(400);
 
     await expect(this.collateralTable).toBeVisible({ timeout: 10000 });
@@ -698,6 +707,174 @@ export class ImportLcFlowPage {
     await this.cashCollateralPercentInput.scrollIntoViewIfNeeded();
     await this.oj.ojFillLocator(this.cashCollateralPercentInput, String(value));
     await this.wait.shortPause(400);
+  }
+
+  // ── Tab 4: Cash Collateral multi-account helpers (TC-IMPLC-031/032) ─────
+  // Locators captured by rescrape-2026-05-25.
+  //   • AddAccount2665268        — first "Add Account" link (initial row)
+  //   • "Click here to add Collateral Linkage" — same affordance after first
+  //     row is filled (adds an additional row)
+  //   • account-input[id^="SettlementAccountNumber"] — wrapper per row;
+  //     clicking opens role="grid" aria-label="Select Account" dialog
+  //   • role="row" inside the grid carries cells like
+  //     "AT30008010036 MyAccount | MVR | AT3 | ACTIVE | SAVING | CON"
+  //     — Currency token = 2nd `|`-delimited slice after MyAccount.
+  //   • amount-check|input        — Contribution Amount input (live id is
+  //     reused for every row; query by nth())
+  //   • ContributionPercentage<n>|input — Contribution Percentage input
+  //   • role="link" "Remove"      — per-row delete affordance
+  //   • Total Collateral Amount    — display text sibling
+  private readonly addCollateralLinkageLink = this.page.getByRole('link', {
+    name: /Click here to add Collateral Linkage|^Add Account$/i,
+  }).first();
+  private readonly cashCollateralAccountWrappers = this.page.locator('account-input[id^="SettlementAccountNumber"]');
+  private readonly cashCollateralAmountInputs   = this.page.locator('input[aria-label="Contribution Amount for Collateral"]');
+  private readonly cashCollateralRemoveLinks    = this.page.getByRole('row').filter({ hasText: /Remove$/i }).getByRole('link', { name: /^Remove$/i });
+
+  /** Click "Add Account" / "Click here to add Collateral Linkage" — adds a
+   *  new Cash Collateral row (empty Account picker + Amount + Remove). */
+  async clickAddCollateralLinkage(): Promise<void> {
+    await this.addCollateralLinkageLink.waitFor({ state: 'visible', timeout: 8000 });
+    await this.addCollateralLinkageLink.scrollIntoViewIfNeeded();
+    await this.addCollateralLinkageLink.click();
+    await this.wait.shortPause(1500);
+  }
+
+  /** Number of cash collateral rows currently visible (one account-input
+   *  wrapper per row). */
+  async getCollateralRowCount(): Promise<number> {
+    return this.cashCollateralAccountWrappers.count();
+  }
+
+  /** Open the Account LOV for the given collateral row (0-indexed). */
+  async openCollateralAccountLov(rowIdx: number): Promise<void> {
+    const wrapper = this.cashCollateralAccountWrappers.nth(rowIdx);
+    await wrapper.waitFor({ state: 'visible', timeout: 10000 });
+    await wrapper.scrollIntoViewIfNeeded();
+    await wrapper.click();
+    await this.wait.shortPause(800);
+  }
+
+  /** Returns the visible Account LOV row text — one entry per eligible
+   *  account. Each row carries currency as the 2nd "|"-delimited token
+   *  after "MyAccount" (e.g. "AT30008010036 MyAccount | MVR | AT3 |
+   *  ACTIVE | SAVING | CON" → currency = "MVR"). */
+  async getAccountLovRowTexts(): Promise<string[]> {
+    const grid = this.page.getByRole('grid', { name: /Select Account/i });
+    await grid.waitFor({ state: 'visible', timeout: 8000 });
+    return grid.getByRole('row').allInnerTexts();
+  }
+
+  /** Parse the currency token out of each Account LOV row text. */
+  async getAccountLovCurrencies(): Promise<string[]> {
+    const rows = await this.getAccountLovRowTexts();
+    const currencies: string[] = [];
+    for (const r of rows) {
+      const parts = r.split('|').map(s => s.trim());
+      // Layout: "<acct> MyAccount" / "<CURRENCY>" / "<branch>" / "ACTIVE" / "<type>" / "CON"
+      if (parts.length >= 2) currencies.push(parts[1]);
+    }
+    return currencies;
+  }
+
+  /** Close the Account LOV dialog if open (Escape). */
+  async closeAccountLov(): Promise<void> {
+    const grid = this.page.getByRole('grid', { name: /Select Account/i });
+    if (await grid.isVisible({ timeout: 1000 }).catch(() => false)) {
+      await this.page.keyboard.press('Escape');
+      await this.wait.shortPause(500);
+    }
+  }
+
+  /** Pick an account by reference from the open Account LOV dialog. */
+  async selectAccountFromLov(accountRef: string): Promise<void> {
+    const row = this.page.getByRole('row', { name: new RegExp(accountRef, 'i') }).first();
+    await row.waitFor({ state: 'visible', timeout: 10000 });
+    await row.click();
+    await this.wait.shortPause(800);
+  }
+
+  /** Add a Cash Collateral row, pick an account, and fill its Contribution
+   *  Amount. Internally: (a) clicks "Click here to add Collateral Linkage"
+   *  if a row beyond the first is needed; (b) opens the account LOV on the
+   *  newest row; (c) picks `accountRef`; (d) fills `amount`. Returns the
+   *  resulting row count. */
+  async addCollateralAccount(opts: { accountRef: string; amount: number | string; rowIdx?: number }): Promise<number> {
+    const beforeCount = await this.getCollateralRowCount();
+    const targetIdx = opts.rowIdx ?? beforeCount;
+    if (targetIdx >= beforeCount) {
+      await this.clickAddCollateralLinkage();
+    }
+    await this.openCollateralAccountLov(targetIdx);
+    await this.selectAccountFromLov(opts.accountRef);
+    const amountInput = this.cashCollateralAmountInputs.nth(targetIdx);
+    await amountInput.waitFor({ state: 'visible', timeout: 8000 });
+    await this.oj.ojFillLocator(amountInput, String(opts.amount));
+    await this.wait.shortPause(500);
+    return this.getCollateralRowCount();
+  }
+
+  /** Click the Remove link on a given collateral row (0-indexed). */
+  async removeCollateralRow(rowIdx: number): Promise<void> {
+    const removeLink = this.cashCollateralRemoveLinks.nth(rowIdx);
+    await removeLink.waitFor({ state: 'visible', timeout: 8000 });
+    await removeLink.scrollIntoViewIfNeeded();
+    await removeLink.click();
+    await this.wait.shortPause(1000);
+  }
+
+  /** Read the "Total Collateral Amount" display value (text). */
+  async getTotalCollateralAmount(): Promise<string> {
+    return this.page.evaluate(() => {
+      const label = Array.from(document.querySelectorAll('*'))
+        .find(el => el.children.length === 0 && /^Total Collateral Amount$/i.test((el.textContent || '').trim()));
+      if (!label) return '';
+      const next = (label as HTMLElement).nextElementSibling;
+      return (next?.textContent || '').trim();
+    });
+  }
+
+  /**
+   * Read the "Collateral Amount" cap displayed in the Cash Collateral
+   * Linkages header (the value next to the "Collateral Amount" label).
+   * This is the AUT-computed cap = LC Amount × Cash Collateral Percent,
+   * including any tolerance the AUT applies. The Linkages submit validator
+   * requires Total Contribution = Collateral Amount, so tests should derive
+   * the contribution from this value rather than hard-coding it.
+   *
+   * Returns the raw numeric portion (e.g. "1050" from "€1,050.00") so callers
+   * can pass it straight to the contribution-amount input. Returns '' when
+   * the cap isn't on screen yet.
+   */
+  async getCashCollateralAmountCapNumeric(): Promise<string> {
+    // The Cash Collateral Linkages header renders the cap right after the
+    // "Collateral Amount" label, as a currency-formatted sibling. Find ALL
+    // visible elements that contain exactly "Collateral Amount" as their
+    // own text and look for the first one whose immediate next sibling is
+    // a currency-formatted value. This rejects "Total Collateral Amount",
+    // "Cash Collateral Amount" and any aria/template duplicates.
+    return this.page.evaluate(() => {
+      const all = Array.from(document.querySelectorAll<HTMLElement>('*'));
+      for (const el of all) {
+        if (el.children.length !== 0) continue;
+        const text = (el.textContent || '').trim();
+        if (text !== 'Collateral Amount') continue;
+        // Walk up to find a sibling with a currency-formatted value.
+        let cursor: HTMLElement | null = el;
+        for (let i = 0; i < 4 && cursor; i++) {
+          const sib = cursor.nextElementSibling as HTMLElement | null;
+          if (sib) {
+            const sibText = (sib.textContent || '').trim();
+            const m = sibText.match(/[€£¥$]?\s*([\d,]+(?:\.\d+)?)/);
+            if (m && /[\d]/.test(m[1])) {
+              return m[1].replace(/,/g, '').replace(/\..*$/, '');
+            }
+          }
+          cursor = cursor.parentElement;
+        }
+      }
+      return '';
+    });
   }
 
   // ────────────────────────────────────────────────────────────────────────
@@ -868,12 +1045,21 @@ export class ImportLcFlowPage {
     await this.wait.shortPause(300);
   }
 
-  // ── Tab 5: Confirmation Instructions radio (unblocks TC-IMPLC-039/040, TC-BS-005/006) ──
-  // NOTE: dependent Confirming-Bank section locators are NOT in the current scrape —
-  // a 2nd-pass scrape (toggle = Confirm → capture revealed widgets) is needed before
-  // tests can assert the dependent SWIFT/Name-and-Address Confirming Bank fields.
+  // ── Tab 5: Confirmation Instructions radio + dependent fields ───────────
+  // Scraped live 2026-05-25 (corpmaker2):
+  //   • ConfirmationInstructions2562782 (oj-radioset) — radio values are
+  //     [CONFIRM, MAY_ADD, WITHOUT]; visible labels: Confirm / May Add /
+  //     Without. The OJet bound model commits the uppercase value.
+  //   • When Confirm is selected, a SINGLE dependent LOV reveals —
+  //     RequestedConfirmationParty7376080 (oj-select-one) — offering
+  //     [Advising Bank, Advise Through Bank, Confirming Bank]. This is the
+  //     full Confirming-Bank workflow on this build (no separate SWIFT /
+  //     Name+Address radio + inputs).
   private readonly confirmationInstructionsRadio = this.page.locator(
     'oj-radioset#ConfirmationInstructions2562782'
+  );
+  private readonly requestedConfirmationPartyLov = this.page.locator(
+    'oj-select-one#RequestedConfirmationParty7376080'
   );
 
   async setConfirmationInstructions(mode: 'Confirm' | 'May Add' | 'Without'): Promise<void> {
@@ -881,6 +1067,31 @@ export class ImportLcFlowPage {
     const radio = this.confirmationInstructionsRadio.getByRole('radio', { name: mode });
     await radio.click();
     await this.wait.shortPause(800);
+  }
+
+  /** Read the OJet bound value of the Confirmation Instructions radio
+   *  (returns 'CONFIRM' | 'MAY_ADD' | 'WITHOUT'). Used by TC-BS-005/006
+   *  to assert the radio committed. */
+  async getConfirmationInstructionsValue(): Promise<string> {
+    return this.page.evaluate(() => {
+      const rs = document.getElementById('ConfirmationInstructions2562782') as { value?: string } | null;
+      return rs?.value ?? '';
+    });
+  }
+
+  /** Returns true when the Requested Confirmation Party LOV is visible
+   *  (renders after Confirmation Instructions = Confirm or May Add). */
+  async isRequestedConfirmationPartyVisible(): Promise<boolean> {
+    return this.requestedConfirmationPartyLov.isVisible({ timeout: 2000 }).catch(() => false);
+  }
+
+  /** Pick a Requested Confirmation Party from its LOV. Valid options on
+   *  this build: 'Advising Bank' | 'Advise Through Bank' | 'Confirming Bank'. */
+  async setRequestedConfirmationParty(party: 'Advising Bank' | 'Advise Through Bank' | 'Confirming Bank'): Promise<void> {
+    await this.requestedConfirmationPartyLov.waitFor({ state: 'visible', timeout: 8000 });
+    await this.requestedConfirmationPartyLov.scrollIntoViewIfNeeded();
+    await this.oj.ojSelectByText('oj-select-one#RequestedConfirmationParty7376080', party);
+    await this.wait.shortPause(400);
   }
 
   // ── Tab 5: Standard Instructions overlay (unblocks TC-IMPLC-042) ─────────
@@ -1319,6 +1530,20 @@ export class ImportLcFlowPage {
     }
   }
 
+  /** Assert that clicking Verify on the SWIFT field surfaced an error
+   *  matching the given pattern (e.g. "SWIFT code is invalid"). Used by
+   *  TC-BS-029 to validate the negative path on an invalid BIC. The error
+   *  surfaces as a toast / messaging-region entry rather than an inline
+   *  field error, so we match across the broader error-text selector set.
+   *  Verified live 2026-05-25 on corpmaker2: the error text reads exactly
+   *  "SWIFT code is invalid". */
+  async assertSwiftVerifyError(pattern: string | RegExp): Promise<void> {
+    const errLoc = this.page
+      .locator('.oj-message-error-text, [class*="error"], [role="alert"]')
+      .filter({ hasText: pattern });
+    await expect(errLoc.first()).toBeVisible({ timeout: 10000 });
+  }
+
   /** Assert SWIFT verify auto-populated bank-name field. */
   async assertSwiftBankAutoFilled(): Promise<void> {
     const bankName = this.page.locator(
@@ -1408,7 +1633,7 @@ export class ImportLcFlowPage {
   }
 
   // ════════════════════════════════════════════════════════════════════════
-  // Tab 3 — field-level helpers (TC-IMPLC-024…030)
+  // Tab 3 — field-level helpers (TC-IMPLC-025…030)
   // LIVE-APP UNKNOWNS: Presentation Days input + Incoterm LOV — locators
   // are educated guesses.
   // ════════════════════════════════════════════════════════════════════════

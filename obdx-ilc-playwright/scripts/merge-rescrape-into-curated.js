@@ -67,7 +67,7 @@ const TAB1_ADDS = [
 // with options Transferable / Non Transferable, not the 4-value IRREVOCABLE
 // set. Patch the field with a clarifying discrepancy note.
 const TAB1_FIELD_8_PATCH = {
-  discrepancyNote: 'Rescrape 2026-05-21 against AE/corpmaker2 confirms this radio is rendered with options ["Transferable","Non Transferable"], NOT the SG 4-value LOV ["IRREVOCABLE","IRREVOCABLE TRANSFERABLE","IRREVOCABLE STANDBY","IRREVOC TRANS STANDBY"]. The 4-value 40A LOV is SG-entity-only — tests TC-BS-021/022 cannot be unblocked on the AE build.',
+  discrepancyNote: 'Rescrape 2026-05-21 against AE/corpmaker2 confirms this radio is rendered with options ["Transferable","Non Transferable"], NOT the SG 4-value LOV ["IRREVOCABLE","IRREVOCABLE TRANSFERABLE","IRREVOCABLE STANDBY","IRREVOC TRANS STANDBY"]. The 4-value 40A LOV is SG-entity-only.',
 };
 
 const TAB2_ADDS = [
@@ -140,7 +140,7 @@ const TAB4_ADDS = [
     fallback: 'a[id^="AddAccount"]',
     role: { type: 'link', name: 'Add Account' },
     notes: 'Two "Add Account" links exist (id=AddAccount2665268 + id=AddAccount7209291) — one for the Collateral Linkages section, one for Deposit Linkage. Confirm which row each opens before wiring. Deposit Linkage sub-panel (Tab 4 second section) only renders after the second Add Account click — needs a 2nd scrape pass.',
-  }, ['TC-IMPLC-031', 'TC-IMPLC-032', 'TC-IMPLC-033', 'TC-IMPLC-034']),
+  }, ['TC-IMPLC-031', 'TC-IMPLC-032']),
 ];
 
 const TAB5_ADDS = [
@@ -161,7 +161,7 @@ const TAB5_ADDS = [
     fallback: 'oj-input-text[id^="Name"]',
     innerInputSelector: '#Name6443099 input',
     notes: 'Renders only after toggling Advising Bank to Name and Address. Free-text bank name (max length per SWIFT MT700 35-char rule on SG entity).',
-  }, ['TC-IMPLC-037', 'TC-IMPLC-015']),
+  }, ['TC-IMPLC-037']),
   f({
     field: 'Advising Bank Address line 1',
     type: 'oj-input-text',
@@ -227,7 +227,7 @@ const TAB5_ADDS = [
     fallback: 'oj-radioset[id^="ConfirmationInstructions"]',
     options: ['Confirm', 'May Add', 'Without'],
     notes: 'Drives the SWIFT field 49 value. Confirm + May Add reveal a dependent Confirming Bank section (radio + SWIFT or Name+Address). Without keeps the LC unconfirmed. Live OBDX uses radio buttons here, not the LOV dropdown described in earlier specs — the curated file initially assumed a dropdown; rescrape confirms it is a radioset.',
-  }, ['TC-IMPLC-039', 'TC-IMPLC-040', 'TC-BS-005', 'TC-BS-006', 'TC-BS-007']),
+  }, ['TC-IMPLC-039', 'TC-IMPLC-040', 'TC-BS-005', 'TC-BS-007']),
   f({
     field: 'Charges (Tab 5 textarea)',
     type: 'oj-text-area',
@@ -274,7 +274,7 @@ const TAB7_ADDS = [
     fallback: 'oj-radioset[id^="SaveAsTemplate"]',
     options: ['Yes', 'No'],
     notes: 'Renders on Tab 7 (Attachments). Selecting Yes reveals dependent Template-Name + Access-Type fields (rescrape did NOT click into the Yes path — Save-as-Template Yes-state sub-fields need a 2nd scrape pass).',
-  }, ['TC-IMPLC-045', 'TC-BS-003']),
+  }, ['TC-IMPLC-045']),
   f({
     field: 'File-picker (drag-and-drop attachments zone)',
     type: 'oj-file-picker',
@@ -282,7 +282,7 @@ const TAB7_ADDS = [
     fallback: 'oj-file-picker, [class*="oj-filepicker"]',
     dropZoneSelector: '.oj-filepicker-dropzone',
     notes: 'Live drop zone is an oj-file-picker with class "oj-filepicker oj-filepicker-no-trigger oj-complete". The hidden native <input type="file"> was NOT exposed in the rescrape capture (`fileInputs: []`) — for Playwright setInputFiles, query for it after the user clicks/focuses the picker, or use locator(\'input[type="file"]\').setInputFiles(...) with `{ force: true }`.',
-  }, ['TC-IMPLC-043', 'TC-IMPLC-044', 'TC-BS-035']),
+  }, ['TC-IMPLC-043', 'TC-BS-035']),
   f({
     field: 'Accept Terms and Conditions (checkbox — primaryId now known)',
     type: 'checkboxset',
@@ -357,8 +357,8 @@ function run() {
   json.notes = (json.notes || []).concat([
     `Rescrape merge (${RESCRAPE_TAG}): ${total} test.skip-blocker locators appended across Tabs 1-7. Each merged field carries source="${RESCRAPE_TAG}" + unblocks=["TC-..."] so future readers can trace them. The rescrape source file is in data/scraped/initiate-import-lc-locators-rescrape.json.`,
     `OBDX renders the 7 Initiate-LC tabs as <a href="#"> anchor links (NOT role=tab elements). Click them directly by accessible text to bypass Next-button validation. See scripts/scrape-initiate-import-lc.js for the multi-strategy entry pattern that survives draft-state pollution.`,
-    `Confirmed absent in the AE/corpmaker2 + ILC-INL Sight build: Limits LOV + View Limit Details + Reset (TC-IMPLC-006); Preview Draft Copy button (TC-IMPLC-047); 4-value 40A LOV ("IRREVOCABLE","IRREVOCABLE TRANSFERABLE","IRREVOCABLE STANDBY","IRREVOC TRANS STANDBY") — those test.skip cases need entity/entitlement changes, not better selectors.`,
-    `Sub-panels that exist but only render after explicit "Add" clicks (not captured in initial rescrape, need a 2nd scrape pass to capture): Documents checklist (TC-IMPLC-024), Deposit Linkage on Tab 4 (TC-IMPLC-033/034), Refer Codes overlay on Tab 3 (TC-IMPLC-027), Save-as-Template Yes-state sub-fields on Tab 7 (TC-IMPLC-045).`,
+    `Confirmed absent in the AE/corpmaker2 + ILC-INL Sight build: 4-value 40A LOV ("IRREVOCABLE","IRREVOCABLE TRANSFERABLE","IRREVOCABLE STANDBY","IRREVOC TRANS STANDBY") — those test.skip cases need entity/entitlement changes, not better selectors.`,
+    `Sub-panels that exist but only render after explicit "Add" clicks (not captured in initial rescrape, need a 2nd scrape pass to capture): Refer Codes overlay on Tab 3 (TC-IMPLC-027), Save-as-Template Yes-state sub-fields on Tab 7 (TC-IMPLC-045).`,
   ]);
 
   fs.writeFileSync(SRC, JSON.stringify(json, null, 2), 'utf8');

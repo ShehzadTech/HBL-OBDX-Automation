@@ -1,0 +1,906 @@
+{
+  "_meta": {
+    "scrapedOn": "2026-05-29T09:56:10.678Z",
+    "url": "http://172.20.3.113:7777/home.html?ojr=initiate-bank-guarantee%3Bmodule%3Dguarantee",
+    "title": "Initiate Outward Guarantee/Stand By LC - HBL",
+    "tabs": [
+      {
+        "idx": 0,
+        "text": "Outward Guarantee Details",
+        "ariaSelected": "true"
+      },
+      {
+        "idx": 1,
+        "text": "Commitment Details",
+        "ariaSelected": "false"
+      },
+      {
+        "idx": 2,
+        "text": "Presentation Terms and Conditions",
+        "ariaSelected": "false"
+      },
+      {
+        "idx": 3,
+        "text": "Instructions",
+        "ariaSelected": "false"
+      },
+      {
+        "idx": 4,
+        "text": "Delivery Details",
+        "ariaSelected": "false"
+      },
+      {
+        "idx": 5,
+        "text": "Local Undertaking",
+        "ariaSelected": "false"
+      },
+      {
+        "idx": 6,
+        "text": "Linkages",
+        "ariaSelected": "false"
+      },
+      {
+        "idx": 7,
+        "text": "Attachments",
+        "ariaSelected": "false"
+      }
+    ]
+  },
+  "perTab": {
+    "0-Outward Guarantee Details": {
+      "activeAfterClick": "Outward Guarantee Details",
+      "fields": [
+        {
+          "tag": "OJ-RADIOSET",
+          "id": "ApplicantDetails3883366",
+          "innerInputId": "ui-id-270|rb",
+          "label": "Applicant Details",
+          "options": [
+            "Existing customer"
+          ]
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "ApplicantName9506318",
+          "innerInputId": null,
+          "label": "Applicant DetailsExisting customer",
+          "options": [
+            "JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW"
+          ]
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "Accountee1428254",
+          "innerInputId": null,
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "FormofUndertaking6139672",
+          "innerInputId": null,
+          "label": "22D",
+          "options": [
+            "Demand Guarantee",
+            "Standby Letter of Credit"
+          ]
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "SelectProduct7767315",
+          "innerInputId": null,
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "TypeofUndertaking3147386",
+          "innerInputId": null,
+          "label": "Select ProductIGT-APY - Import Guarantee-Import Guarantee Advance Payment",
+          "options": [
+            "Bill of Lading Guarantee",
+            "Lease Guarantee",
+            "Payment Guarantee",
+            "Customs Guarantee",
+            "Other Guarantee",
+            "Credit Facilities Guarantee",
+            "Advance Payment Guarantee-New"
+          ]
+        },
+        {
+          "tag": "OJ-TEXT-AREA",
+          "id": "Narrative6054490",
+          "innerInputId": "Narrative6054490|input",
+          "label": "39F",
+          "options": []
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "PurposeofMessage8796355",
+          "innerInputId": null,
+          "label": "22A",
+          "options": [
+            "Issue of undertaking",
+            "Issuance of counter-counter-undertaking",
+            "Issuance of counter-undertaking"
+          ]
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "ApplicableRules8154198",
+          "innerInputId": null,
+          "label": "40C",
+          "options": [
+            "Uniform Rules For Demand Guarantees",
+            "Uniform Customs and Practice",
+            "International Standby Practices",
+            "Not subject to any rules",
+            "Other"
+          ]
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "InstructingPartyName9355999",
+          "innerInputId": "InstructingPartyName9355999|input",
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "Address3405290",
+          "innerInputId": "Address3405290|input",
+          "label": "Instructing Customer Name",
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "AddressLine6965212",
+          "innerInputId": "AddressLine6965212|input",
+          "label": "Address",
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "AddressLine2060910",
+          "innerInputId": "AddressLine2060910|input",
+          "label": "Address Line 2",
+          "options": []
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "Country6455917",
+          "innerInputId": null,
+          "label": "Address Line 3",
+          "options": [
+            "Andorra",
+            "United Arab Emirates",
+            "Afghanistan",
+            "Antigua And Barbuda",
+            "Anguilla",
+            "Albania",
+            "Armenia",
+            "Angola",
+            "Antarctica",
+            "Argentina",
+            "American Samoa",
+            "Austria",
+            "Australia",
+            "Aruba",
+            "Aland Islands",
+            "Azerbaijan",
+            "Bosnia And Herzegovina",
+            "Barbados",
+            "Bangladesh",
+            "Belgium",
+            "Burkina Faso",
+            "Bulgaria",
+            "Bahrain",
+            "Burundi",
+            "Benin",
+            "Saint Barthelemy",
+            "Bermuda",
+            "Brunei Darussalam",
+            "Bolivia, Plurinational State Of",
+            "Bonaire, Sint Eustatius And Saba",
+            "Brazil",
+            "Bahamas",
+            "Bhutan",
+            "Bouvet Island",
+            "Botswana",
+            "Belarus",
+            "Belize",
+            "Canada",
+            "Cocos Islands",
+            "Congo, The Democratic Republic Of The",
+            "Central African Republic",
+            "Congo",
+            "Switzerland",
+            "Cote D Ivoire",
+            "Cook Islands",
+            "Chile",
+            "Cameroon",
+            "China",
+            "Colombia",
+            "Costa Rica",
+            "Cuba",
+            "Cabo Verde",
+            "Curacao",
+            "Christmas Island",
+            "Cyprus",
+            "Czech Republic",
+            "Germany",
+            "Djibouti",
+            "Denmark",
+            "Dominica",
+            "Dominican Republic",
+            "Algeria",
+            "Ecuador",
+            "Estonia",
+            "Egypt",
+            "Western Sahara",
+            "Eritrea",
+            "Spain",
+            "Ethiopia",
+            "Europe",
+            "Finland",
+            "Fiji",
+            "Falkland Islands (Malvinas)",
+            "Micronesia, Federated States Of",
+            "Faroe Islands",
+            "France",
+            "Gabon",
+            "United Kingdom",
+            "Grenada",
+            "Georgia",
+            "French Guiana",
+            "Guernsey",
+            "Ghana",
+            "Gibraltar",
+            "Greenland",
+            "Gambia",
+            "Guinea",
+            "Guadeloupe",
+            "Equatorial Guinea",
+            "Greece",
+            "South Georgia And The South Sandwich Islands",
+            "Guatemala",
+            "Guam",
+            "Guinea Bissau",
+            "Guyana",
+            "Hong Kong",
+            "Heard Island And Mcdonald Islands",
+            "Honduras",
+            "Croatia",
+            "Haiti",
+            "Hungary",
+            "Indonesia",
+            "Ireland",
+            "Israel",
+            "Isle Of Man",
+            "India",
+            "British Indian Ocean Territory",
+            "Iraq",
+            "Iran, Islamic Republic Of",
+            "Iceland",
+            "Italy",
+            "Jersey",
+            "Jamaica",
+            "Jordan",
+            "Japan",
+            "Kenya",
+            "Kyrgyzstan",
+            "Cambodia",
+            "Kiribati",
+            "Comoros",
+            "Saint Kitts And Nevis",
+            "Korea, Democratic Peoples Republic Of",
+            "Korea, Republic Of",
+            "Kuwait",
+            "Cayman Islands",
+            "Kazakhstan",
+            "Lao Peoples Democratic Republic",
+            "Lebanon",
+            "Saint Lucia",
+            "Liechtenstein",
+            "Sri Lanka",
+            "Liberia",
+            "Lesotho",
+            "Lithuania",
+            "Luxembourg",
+            "Latvia",
+            "Libya",
+            "Morocco",
+            "Monaco",
+            "Moldova, Republic Of",
+            "Montenegro",
+            "Saint Martin (French Part)",
+            "Madagascar",
+            "Marshall Islands",
+            "Macedonia, The Former Yugoslav Republic Of",
+            "Mali",
+            "Myanmar",
+            "Mongolia",
+            "Macao",
+            "Northern Mariana Islands",
+            "Martinique",
+            "Mauritania",
+            "Montserrat",
+            "Malta",
+            "Mauritius",
+            "Maldives",
+            "Malawi",
+            "Mexico",
+            "Malaysia",
+            "Mozambique",
+            "Namibia",
+            "New Caledonia",
+            "Niger",
+            "Norfolk Island",
+            "Nigeria",
+            "Nicaragua",
+            "Netherlands",
+            "Norway",
+            "Nepal",
+            "Nauru",
+            "Niue",
+            "New Zealand",
+            "Oman",
+            "Panama",
+            "Peru",
+            "French Polynesia",
+            "Papua New Guinea",
+            "Philippines",
+            "Pakistan",
+            "Poland",
+            "Saint Pierre And Miquelon",
+            "Pitcairn",
+            "Puerto Rico",
+            "Palestine, State Of",
+            "Portugal",
+            "Palau",
+            "Paraguay",
+            "Qatar",
+            "Reunion",
+            "Romania",
+            "Serbia",
+            "Russian Federation",
+            "Rwanda",
+            "Saudi Arabia",
+            "Solomon Islands",
+            "Seychelles",
+            "Sudan",
+            "Sweden",
+            "Singapore",
+            "Saint Helena, Ascension And Tristan Da Cunha",
+            "Slovenia",
+            "Svalbard And Jan Mayen",
+            "Slovakia",
+            "Sierra Leone",
+            "San Marino",
+            "Senegal",
+            "Somalia",
+            "Suriname",
+            "South Sudan",
+            "Sao Tome And Principe",
+            "El Salvador",
+            "Sint Maarten",
+            "Syrian Arab Republic",
+            "Swaziland",
+            "Turks And Caicos Islands",
+            "Chad",
+            "French Southern Territories",
+            "Togo",
+            "Thailand",
+            "Tajikistan",
+            "Tokelau",
+            "Timor Leste",
+            "Turkmenistan",
+            "Tunisia",
+            "Tonga",
+            "Turkey",
+            "Trinidad And Tobago",
+            "Tuvalu",
+            "Taiwan, Province Of China",
+            "Tanzania, United Republic Of",
+            "Ukraine",
+            "Uganda",
+            "United States Minor Outlying Islands",
+            "United States",
+            "Uruguay",
+            "Uzbekistan",
+            "Holy See (Vatican City State)",
+            "Saint Vincent And The Grenadines",
+            "Venezuela, Bolivarian Republic Of",
+            "Virgin Islands, British",
+            "Virgin Islands, U.S.",
+            "Viet Nam",
+            "Vanuatu",
+            "Wallis And Futuna",
+            "Samoa",
+            "Yemen",
+            "Mayotte",
+            "South Africa",
+            "Zambia",
+            "Zimbabwe"
+          ]
+        },
+        {
+          "tag": "OJ-RADIOSET",
+          "id": "BeneficiaryDetails7688592",
+          "innerInputId": "ui-id-280|rb",
+          "label": "Beneficiary Details",
+          "options": [
+            "Existing",
+            "New"
+          ]
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "BeneficiaryName3225099",
+          "innerInputId": null,
+          "label": "Beneficiary DetailsExistingNew",
+          "options": [
+            "Shehzad"
+          ]
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "FileIdentification1709408",
+          "innerInputId": null,
+          "label": "23X",
+          "options": [
+            "Courier Delivery",
+            "Email Transfer",
+            "SWIFT Net File Act",
+            "Fax Transfer",
+            "Host-to-Host",
+            "Postal delivery",
+            "Other delivery Channel"
+          ]
+        },
+        {
+          "tag": "OJ-RADIOSET",
+          "id": "Medium541311",
+          "innerInputId": "ui-id-286|rb",
+          "label": "Medium",
+          "options": [
+            "SWIFT",
+            "Mail"
+          ]
+        },
+        {
+          "tag": "OJ-RADIOSET",
+          "id": "AdvisingBank7713648",
+          "innerInputId": "ui-id-289|rb",
+          "label": "Advising Bank",
+          "options": [
+            "SWIFT Code",
+            "Bank Address"
+          ]
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "advisingBankSwiftCode",
+          "innerInputId": "advisingBankSwiftCode|input",
+          "label": "Advising BankSWIFT CodeBank Address",
+          "options": []
+        },
+        {
+          "tag": "OJ-RADIOSET",
+          "id": "AdvisingThroughBank3972927",
+          "innerInputId": "ui-id-292|rb",
+          "label": "Advising Through Bank",
+          "options": [
+            "SWIFT Code",
+            "Bank Address"
+          ]
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "advisingThroughBankSwiftCode",
+          "innerInputId": "advisingThroughBankSwiftCode|input",
+          "label": "Advising Through BankSWIFT CodeBank Address",
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "swiftCode_obdx203v943165k1e1j7r31r2v7357273h7h5q4l2c",
+          "innerInputId": "swiftCode_obdx203v943165k1e1j7r31r2v7357273h7h5q4l2c|input",
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "city_obdx3i783f752m7o1l2b719595n6f3s2i5f683g3059",
+          "innerInputId": "city_obdx3i783f752m7o1l2b719595n6f3s2i5f683g3059|input",
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "bankName_obdx4s3d68m535s2a2h4g3d2n4f35m5p75447g1e7c",
+          "innerInputId": "bankName_obdx4s3d68m535s2a2h4g3d2n4f35m5p75447g1e7c|input",
+          "label": "SWIFT CodeCity",
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "swiftCode_obdx3c7j104s4r582q7p22691v374mf3o786lg6m3o",
+          "innerInputId": "swiftCode_obdx3c7j104s4r582q7p22691v374mf3o786lg6m3o|input",
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "city_obdx2d4r713h7b7g4v1i7s3g16735p2d0336q6o7q4n",
+          "innerInputId": "city_obdx2d4r713h7b7g4v1i7s3g16735p2d0336q6o7q4n|input",
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "bankName_obdx3i43o3c424d6q2p2rv4o577q3b653q2p4t6e1i",
+          "innerInputId": "bankName_obdx3i43o3c424d6q2p2rv4o577q3b653q2p4t6e1i|input",
+          "label": "SWIFT CodeCity",
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "NameoftheDraft1858837",
+          "innerInputId": "NameoftheDraft1858837|input",
+          "label": "Save",
+          "options": []
+        }
+      ]
+    },
+    "1-Commitment Details": {
+      "activeAfterClick": "Commitment Details",
+      "fields": [
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "ContractReferenceNumber915478",
+          "innerInputId": "ContractReferenceNumber915478|input",
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "undertaking-amount_currency",
+          "innerInputId": null,
+          "label": null,
+          "options": [
+            "KRW",
+            "NLG",
+            "NOK",
+            "NPR",
+            "NZD",
+            "PHP",
+            "PYG",
+            "QAR",
+            "SRG",
+            "TMM",
+            "UZS",
+            "WST",
+            "ZWD",
+            "TZS",
+            "BOB",
+            "CFA",
+            "COP",
+            "CRC",
+            "BIF",
+            "EEK",
+            "FRF",
+            "GBP",
+            "IEP",
+            "ITL",
+            "JMD",
+            "GWP",
+            "HKD",
+            "LAK",
+            "MVR",
+            "KYD",
+            "OMR",
+            "PGK",
+            "PKR",
+            "SGD",
+            "SAR",
+            "ZAR",
+            "UGX",
+            "ATS",
+            "AWG",
+            "BEF",
+            "BRL",
+            "BTN",
+            "BZD",
+            "CVE",
+            "CZK",
+            "EGP",
+            "DEM",
+            "HRK",
+            "IDR",
+            "IQD",
+            "LTL",
+            "LVL",
+            "MNT",
+            "MUR",
+            "PAB",
+            "MXN",
+            "TTD",
+            "VEB",
+            "VND",
+            "XEU",
+            "ZMK",
+            "ZRN",
+            "BSD",
+            "BWP",
+            "FJD",
+            "GTQ",
+            "DJF",
+            "LBP",
+            "LYD",
+            "MAD",
+            "MRO",
+            "MWK",
+            "SEK",
+            "SLL",
+            "SVC",
+            "SZL",
+            "SBD",
+            "XPF",
+            "ALL",
+            "BBD",
+            "CUP",
+            "BGL",
+            "FIM",
+            "GIP",
+            "GMD",
+            "DOP",
+            "ILS",
+            "KHR",
+            "GYD",
+            "HNL",
+            "MOP",
+            "KZT",
+            "NIO",
+            "PEN",
+            "PLZ",
+            "PTE",
+            "RWF",
+            "MYR",
+            "SHP",
+            "THB",
+            "TND",
+            "TOP",
+            "TPE",
+            "UYU",
+            "VUV",
+            "XCD",
+            "AON",
+            "AUD",
+            "BND",
+            "GRD",
+            "HUF",
+            "INR",
+            "KGS",
+            "KPW",
+            "MDL",
+            "ROL",
+            "RUR",
+            "MZM",
+            "SKK",
+            "SCR",
+            "SDD",
+            "XAF",
+            "XAU",
+            "YUN",
+            "ADP",
+            "AED",
+            "AMD",
+            "BDT",
+            "CAD",
+            "CHF",
+            "BHD",
+            "DZD",
+            "ECS",
+            "EUR",
+            "DKK",
+            "JPY",
+            "KES",
+            "KMF",
+            "LKR",
+            "LRD",
+            "LUF",
+            "NGN",
+            "SOS",
+            "USD",
+            "YER",
+            "TWD",
+            "UAK",
+            "ANG",
+            "ARS",
+            "BYB",
+            "CLP",
+            "CYP",
+            "BMD",
+            "ESP",
+            "FKP",
+            "GEK",
+            "GHC",
+            "IRR",
+            "ISK",
+            "JOD",
+            "LSL",
+            "MGF",
+            "MMK",
+            "KWD",
+            "SIT",
+            "STD",
+            "SYP",
+            "TRL",
+            "XOF",
+            "AFA",
+            "AZM",
+            "CNY",
+            "ETB",
+            "GNF",
+            "HTG",
+            "MTL"
+          ]
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "undertaking-amount",
+          "innerInputId": "undertaking-amount|input",
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-DATE",
+          "id": "EffectiveDate8582333",
+          "innerInputId": "EffectiveDate8582333|input",
+          "label": null,
+          "options": []
+        },
+        {
+          "tag": "OJ-RADIOSET",
+          "id": "TransferIndicator4238940",
+          "innerInputId": "ui-id-316|rb",
+          "label": "Transfer Indicator",
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "tag": "OJ-TEXT-AREA",
+          "id": "UnderlyingTransactionDetails3366057",
+          "innerInputId": "UnderlyingTransactionDetails3366057|input",
+          "label": "45L",
+          "options": []
+        },
+        {
+          "tag": "OJ-TEXT-AREA",
+          "id": "Charges272497",
+          "innerInputId": "Charges272497|input",
+          "label": "71D",
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "GoverningLawandorPlaceofJurisdiction3346165",
+          "innerInputId": "GoverningLawandorPlaceofJurisdiction3346165|input",
+          "label": "44J",
+          "options": []
+        },
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "DemandIndicator6760614",
+          "innerInputId": null,
+          "label": "48B",
+          "options": [
+            "Multiple demands not permitted",
+            "Multiple and partial demands not permitted",
+            "Partial demands not permitted"
+          ]
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "NameoftheDraft1858837",
+          "innerInputId": "NameoftheDraft1858837|input",
+          "label": "Save",
+          "options": []
+        }
+      ]
+    },
+    "2-Presentation Terms and Conditions": {
+      "activeAfterClick": "Presentation Terms and Conditions",
+      "fields": [
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "NameoftheDraft1858837",
+          "innerInputId": "NameoftheDraft1858837|input",
+          "label": "Save",
+          "options": []
+        }
+      ]
+    },
+    "3-Instructions": {
+      "activeAfterClick": "Instructions",
+      "fields": [
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "NameoftheDraft1858837",
+          "innerInputId": "NameoftheDraft1858837|input",
+          "label": "Save",
+          "options": []
+        }
+      ]
+    },
+    "4-Delivery Details": {
+      "activeAfterClick": "Delivery Details",
+      "fields": [
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "NameoftheDraft1858837",
+          "innerInputId": "NameoftheDraft1858837|input",
+          "label": "Save",
+          "options": []
+        }
+      ]
+    },
+    "5-Local Undertaking": {
+      "activeAfterClick": "Local Undertaking",
+      "fields": [
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "NameoftheDraft1858837",
+          "innerInputId": "NameoftheDraft1858837|input",
+          "label": "Save",
+          "options": []
+        }
+      ]
+    },
+    "6-Linkages": {
+      "activeAfterClick": "Linkages",
+      "fields": [
+        {
+          "tag": "OJ-SELECT-ONE",
+          "id": "Currency8451156",
+          "innerInputId": null,
+          "label": "Currency",
+          "options": [
+            "EUR",
+            "INR",
+            "USD"
+          ]
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "Percent2774746",
+          "innerInputId": "Percent2774746|input",
+          "label": "Percent",
+          "options": []
+        },
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "NameoftheDraft1858837",
+          "innerInputId": "NameoftheDraft1858837|input",
+          "label": "Save",
+          "options": []
+        }
+      ]
+    },
+    "7-Attachments": {
+      "activeAfterClick": "Attachments",
+      "fields": [
+        {
+          "tag": "OJ-INPUT-TEXT",
+          "id": "NameoftheDraft1858837",
+          "innerInputId": "NameoftheDraft1858837|input",
+          "label": "Save",
+          "options": []
+        }
+      ]
+    }
+  }
+}

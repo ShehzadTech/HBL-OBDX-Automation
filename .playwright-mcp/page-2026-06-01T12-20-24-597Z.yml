@@ -1,0 +1,130 @@
+- generic [active] [ref=e1]:
+  - complementary "Messages" [ref=e1245]:
+    - generic [ref=e1248]:
+      - generic [ref=e1249]:
+        - text: 
+        - generic [ref=e1250]: System cannot process the request, please try again later.
+      - generic "Close" [ref=e1253]:
+        - button "Close" [ref=e1254] [cursor=pointer]:
+          - generic [ref=e1255]:
+            - generic [ref=e1257]: 
+            - generic [ref=e1259]: Close
+    - generic [ref=e1263]:
+      - generic [ref=e1264]:
+        - text: 
+        - generic [ref=e1265]: System cannot process the request, please try again later.
+      - generic "Close" [ref=e1268]:
+        - button "Close" [ref=e1269] [cursor=pointer]:
+          - generic [ref=e1270]:
+            - generic [ref=e1272]: 
+            - generic [ref=e1274]: Close
+  - generic [ref=e113]:
+    - link "Skip to main content" [ref=e483] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e115]:
+      - banner [ref=e116]:
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic "Toggle Menu" [ref=e484]:
+                - button "Open Menu" [ref=e485] [cursor=pointer]:
+                  - generic [ref=e124]: 
+              - link "Open Dashboard" [ref=e486] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e487]
+            - generic "Search Transaction" [ref=e488]:
+              - generic [ref=e133]: 
+              - combobox "Search Transaction" [ref=e489]:
+                - textbox "Search Transaction" [ref=e490]:
+                  - /placeholder: Search
+            - generic [ref=e136]:
+              - generic "99+" [ref=e491]:
+                - button "99+" [ref=e492] [cursor=pointer]:
+                  - generic [ref=e142]:
+                    - text: 
+                    - generic [ref=e143]: 99+
+              - button "corpmaker2" [ref=e493] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - img "corpmaker2" [ref=e494]:
+                    - generic [ref=e152]: CM
+                  - text:  
+          - generic [ref=e157]:
+            - generic "Back" [ref=e497]:
+              - button "Back" [ref=e498] [cursor=pointer]:
+                - generic [ref=e499]:
+                  - generic [ref=e501]: 
+                  - generic [ref=e502]: Back
+            - generic [ref=e158]:
+              - heading "Review Bank Guarantee/Stand By LC amendment" [level=1] [ref=e1276]
+              - generic [ref=e1277]: "|"
+      - main [ref=e168]:
+        - generic [ref=e1285]:
+          - generic [ref=e1288]:
+            - generic [ref=e1290]: Review
+            - generic [ref=e1291]: You initiated a request for Outward Guarantee Amendment. Please review details before you confirm.
+          - generic [ref=e1292]:
+            - generic [ref=e1295]:
+              - generic [ref=e1300]: Guarantee Reference No.
+              - generic [ref=e1305]: Product
+              - generic [ref=e1310]: Undertaking Amount
+              - generic [ref=e1315]: Maturity Date
+            - generic [ref=e1317]:
+              - generic [ref=e1319]:
+                - generic [ref=e1321]: View Guarantee Details
+                - link "Click here to compare with previous values in Guarantee Details section." [ref=e1323] [cursor=pointer]:
+                  - /url: "#"
+                  - text: Compare with Previous Values
+              - generic [ref=e1326]:
+                - generic [ref=e1327]: "50"
+                - generic [ref=e1332]: Applicant Name
+                - generic [ref=e1337]: Address
+                - generic [ref=e1342]: Country
+                - generic [ref=e1347]: Date of Application
+              - generic [ref=e1382]:
+                - generic [ref=e1384]: Commitment Details
+                - link "Click here to compare with previous values in Commitment Details section." [ref=e1386] [cursor=pointer]:
+                  - /url: "#"
+                  - text: Compare with Previous Values
+              - generic [ref=e1389]:
+                - generic [ref=e1391]: Presentation Terms and Conditions
+                - link "Click here to compare with previous values in Presentation Terms and Conditions section." [ref=e1393] [cursor=pointer]:
+                  - /url: "#"
+                  - text: Compare with Previous Values
+              - generic [ref=e1394]:
+                - text: 77U
+                - generic [ref=e1399]: Other Amendments to Undertaking
+                - generic [ref=e1400]: 45C
+                - generic [ref=e1405]: Document and Presentation Instructions
+              - generic [ref=e1407]:
+                - generic [ref=e1409]: Instructions
+                - link "Click here to compare with previous values in Instructions section." [ref=e1411] [cursor=pointer]:
+                  - /url: "#"
+                  - text: Compare with Previous Values
+              - generic [ref=e1416]: Delivery Details
+              - generic [ref=e1418]:
+                - generic [ref=e1419]:
+                  - generic [ref=e1420]: 24E
+                  - generic [ref=e1425]: Delivery of Original Undertaking
+                - generic [ref=e1426]:
+                  - generic [ref=e1427]: 24G
+                  - generic [ref=e1428]:
+                    - generic [ref=e1432]: Delivery To/Collection by
+                    - generic [ref=e1433]: Other
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: "#"
+              - generic:
+                - link:
+                  - /url: "#"
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                
+  - log [ref=e1435]:
+    - generic [ref=e1436]: Messages region has new messages. Press F6 to navigate to the most recent message region.
+    - generic [ref=e1437]: Message category Error. System cannot process the request, please try again later.. Detail is not available.
+    - generic [ref=e1438]: Message category Error. System cannot process the request, please try again later.. Detail is not available.

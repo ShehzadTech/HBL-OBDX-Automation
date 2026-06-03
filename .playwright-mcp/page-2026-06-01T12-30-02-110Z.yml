@@ -1,0 +1,57 @@
+- generic [active] [ref=e1]:
+  - complementary "Messages" [ref=e112]:
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - text: 
+        - generic [ref=e117]: Access denied. User does not have permission to perform this action.
+      - generic "Close" [ref=e120]:
+        - button "Close" [ref=e121] [cursor=pointer]:
+          - generic [ref=e122]:
+            - generic [ref=e124]: 
+            - generic [ref=e126]: Close
+  - generic [ref=e129]:
+    - link "Skip to main content" [ref=e130] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e131]:
+      - banner [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic "Toggle Menu" [ref=e136]:
+                - button "Open Menu" [ref=e137] [cursor=pointer]:
+                  - generic [ref=e140]: 
+              - link "Open Dashboard" [ref=e142] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e143]
+            - generic "Search Transaction" [ref=e147]:
+              - generic [ref=e149]: 
+              - combobox "Search Transaction" [ref=e150]:
+                - textbox "Search Transaction" [ref=e151]:
+                  - /placeholder: Search
+            - generic [ref=e152]:
+              - generic "99+" [ref=e154]:
+                - button "99+" [ref=e155] [cursor=pointer]:
+                  - generic [ref=e158]:
+                    - text: 
+                    - generic [ref=e159]: 99+
+              - button "corpmaker2" [ref=e162] [cursor=pointer]:
+                - generic [ref=e163]:
+                  - img "corpmaker2" [ref=e165]:
+                    - generic [ref=e168]: CM
+                  - text:  
+          - generic [ref=e174]:
+            - heading "Overview" [level=1] [ref=e175]
+            - generic "Personalization Menu" [ref=e178]:
+              - button "Personalization Menu" [ref=e179] [cursor=pointer]:
+                - generic [ref=e180]:
+                  - generic [ref=e181]: Personalization Menu
+                  - generic [ref=e182]: 
+      - main [ref=e184]
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:   兩                                   
+  - log [ref=e200]:
+    - generic [ref=e201]: Messages region has new messages. Press F6 to navigate to the most recent message region.
+    - generic [ref=e202]: Message category Error. Access denied. User does not have permission to perform this action.. Detail is not available.

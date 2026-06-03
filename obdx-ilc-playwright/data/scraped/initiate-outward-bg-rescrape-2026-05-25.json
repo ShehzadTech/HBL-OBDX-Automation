@@ -1,0 +1,227 @@
+{
+  "_meta": {
+    "scrapedOn": "2026-05-25",
+    "scrapedBy": "claude-opus-4-7",
+    "purpose": "Capture firm locators for the remaining test.fixme / soft-check areas in initiate-outward-bg.spec.ts (TC-IOBG-034, 044, N03, BS-003, BS-004, and the Auto Extension nested fields).",
+    "envUrl": "http://172.20.3.113:7777/home.html?ojr=initiate-bank-guarantee;module=guarantee",
+    "userContext": "AE / corpmaker2 (default fixture)",
+    "formTabs": [
+      "Outward Guarantee Details",
+      "Commitment Details",
+      "Presentation Terms and Conditions",
+      "Instructions",
+      "Delivery Details",
+      "Local Undertaking",
+      "Linkages",
+      "Attachments"
+    ]
+  },
+
+  "tab2_commitmentDetails": {
+    "formOfUndertaking": {
+      "id": "FormofUndertaking6328013",
+      "tag": "OJ-SELECT-ONE",
+      "options": [
+        { "value": "Demand Guarantee", "text": "Demand Guarantee" },
+        { "value": "Standby Letter of Credit", "text": "Standby Letter of Credit" }
+      ],
+      "_note": "TC-IOBGBS-003: Selecting 'Standby Letter of Credit' filters the downstream Product LOV to STBYLC products only."
+    },
+    "product_underStandby": {
+      "samples": [
+        { "code": "IGT-DA", "label": "IGT-DA Import Guarantee-STBYLC DA" },
+        { "code": "IGT-DP", "label": "IGT-DP Import Guarantee-STBYLC DP" }
+      ]
+    }
+  },
+
+  "tab2_autoExtension": {
+    "_note": "TC-IOBGBS-004 — Auto Extension nested fields. POM previously used id*=\"AutoExtensionPeriod\" which does NOT match the live id (AutomaticExtensionPeriod). This is a confirmed selector bug.",
+    "trigger": {
+      "id": "AutomaticExtensionRequired6428646",
+      "tag": "OJ-RADIOSET",
+      "options": [
+        { "value": "Yes", "text": "Yes" },
+        { "value": "No", "text": "No" }
+      ]
+    },
+    "nestedFields": {
+      "period": {
+        "id": "AutomaticExtensionPeriod6832353",
+        "tag": "OJ-SELECT-ONE",
+        "options": [
+          { "value": "Please Select", "text": "Please Select" },
+          { "value": "Days", "text": "Days" },
+          { "value": "One Year", "text": "One Year" },
+          { "value": "Others", "text": "Others" }
+        ],
+        "_legacyPOMSelector": "[id*=\"AutoExtensionPeriod\" i]",
+        "_correctedSelector": "[id*=\"AutomaticExtensionPeriod\" i]"
+      },
+      "nonExtensionNotification": {
+        "id": "AutomaticExtensionNonExtensionNotification6270901",
+        "tag": "OJ-TEXT-AREA"
+      },
+      "notificationPeriod": {
+        "id": "AutomaticExtensionNotificationPeriod9143417",
+        "tag": "OJ-INPUT-NUMBER"
+      },
+      "finalExpiryDate": {
+        "id": "AutomaticExtensionFinalExpiryDate372216",
+        "tag": "OJ-INPUT-DATE"
+      }
+    }
+  },
+
+  "tab4_liabilitySchedule": {
+    "_note": "TC-IOBG-034 — Liability Schedule sub-form. Revealed after Yes + a Change Basis selection.",
+    "trigger": {
+      "id": "LiabilityScheduleRequired675430",
+      "tag": "OJ-RADIOSET",
+      "options": [
+        { "value": "Yes", "text": "Yes" },
+        { "value": "No", "text": "No" }
+      ]
+    },
+    "changeBasis": {
+      "id": "LiabilityChangeBasis2629003",
+      "tag": "OJ-RADIOSET",
+      "options": [
+        { "value": "Event Base", "text": "Event Base" },
+        { "value": "Time Base", "text": "Time Base" }
+      ]
+    },
+    "timeBaseNestedFields": {
+      "unit": {
+        "id": "Unit3772942",
+        "tag": "OJ-SELECT-ONE",
+        "options": [
+          { "value": "12", "text": "Yearly" },
+          { "value": "6", "text": "Half yearly" },
+          { "value": "3", "text": "Quarterly" },
+          { "value": "1", "text": "Monthly" }
+        ]
+      },
+      "frequency": {
+        "id": "Frequency6242365",
+        "tag": "OJ-INPUT-TEXT"
+      },
+      "amount": {
+        "id": "Amount6655861",
+        "tag": "OJ-RADIOSET",
+        "options": [
+          { "value": "Percentage", "text": "In Percentage" },
+          { "value": "Value", "text": "In Value" }
+        ]
+      },
+      "percentage": {
+        "id": "Percentage4626664",
+        "tag": "OJ-INPUT-NUMBER"
+      },
+      "liabilityType": {
+        "id": "LiabilityType9691970",
+        "tag": "OJ-RADIOSET",
+        "options": [
+          { "value": "Increase", "text": "Increase" },
+          { "value": "Decrease", "text": "Decrease" },
+          { "value": "Both", "text": "Both" }
+        ]
+      },
+      "getScheduleButton": {
+        "selector": "button:has-text(\"Get Schedule\")",
+        "_note": "No id — locate by visible label inside the Liability Schedule subform."
+      }
+    }
+  },
+
+  "tab7_linkages": {
+    "_note": "TC-IOBG-044 — Deposit Linkage panel. TC-IOBG-N03 — Collateral exceeds Cash Collateral Amount.",
+    "cashCollateralLinkages": {
+      "sectionHeading": "Cash Collateral Linkages",
+      "tableId": "CollateralLinkages401204",
+      "tableSemanticId": "collateral_table",
+      "addLink": {
+        "id": "AddAccount2665268",
+        "selector": "a.form-button-link:has-text(\"Click here to add Collateral Linkage\")",
+        "linkText": "Click here to add Collateral Linkage"
+      },
+      "cashCollateralAmountDisplay": {
+        "_note": "Read-only currency-formatted figure. Shown next to 'Collateral Amount' label inside the header strip. Acts as the cap.",
+        "labelText": "Collateral Amount",
+        "exampleValue": "€1,000.00"
+      },
+      "totalCollateralAmountDisplay": {
+        "labelText": "Total Collateral Amount",
+        "exampleValue": "€0.00"
+      },
+      "rowInputs": {
+        "accountCombobox": {
+          "selector": "input[placeholder=\"Select Account\"]",
+          "idPattern": "account-input-_oj<n>|input",
+          "_note": "Numeric suffix is dynamic — use placeholder or scoped-to-row selector."
+        },
+        "contributionAmount": {
+          "id": "amount-check|input",
+          "selector": "input[id=\"amount-check|input\"]",
+          "placeholder": "€0.00"
+        },
+        "contributionPercentage": {
+          "idPattern": "ContributionPercentage<n>|input",
+          "selector": "input[id^=\"ContributionPercentage\"][id$=\"|input\"]",
+          "placeholder": "0"
+        },
+        "removeLink": {
+          "selector": "a.form-button-link[id^=\"Remove\"]",
+          "_note": "Last cell of each row."
+        }
+      }
+    },
+    "selectDeposits": {
+      "sectionHeading": "Select Deposits",
+      "tableId": "Linkages436302",
+      "tableSemanticId": "linkages_table",
+      "addLink": {
+        "id": "AddAccount2822428",
+        "selector": "a.form-button-link:has-text(\"Click here to add deposit linkage\")",
+        "linkText": "Click here to add deposit linkage"
+      },
+      "totalDisplay": {
+        "labelText": "Total",
+        "exampleValue": "₩1,000"
+      },
+      "disclaimer": "Disclaimer: The total amount transactional currency may vary as per the rate applied during transaction by the bank.",
+      "rowColumns": [
+        "Sr. No.",
+        "Account Number",
+        "Amount",
+        "Exchange Rate",
+        "Amount in Transactional Currency",
+        "Maturity Date",
+        "(remove)"
+      ],
+      "rowInputs": {
+        "accountCombobox": {
+          "selector": "input[placeholder=\"Select Account\"]",
+          "idPattern": "account-input-_oj<n>|input"
+        },
+        "amount": {
+          "id": "amount-check|input",
+          "selector": "input[id=\"amount-check|input\"]",
+          "placeholder": "£0.00",
+          "_note": "Same id as the collateral row Contribution Amount field — only one row has this id visible at a time. Scope to the parent table when both rows exist."
+        },
+        "exchangeRate": "read-only cell",
+        "amountInTransactional": "read-only cell",
+        "maturityDate": "read-only cell"
+      }
+    },
+    "collateralExceedsError": {
+      "_note": "TC-IOBG-N03 — captured live by entering 5000 into Contribution Amount with Cash Collateral Amount cap = €1,000.00.",
+      "trigger": "Set Contribution Amount > Cash Collateral Amount and blur the field.",
+      "errorText": "Contribution Amount cannot be more than Collateral Amount",
+      "errorSelector": ".oj-messages-inline, .oj-message-detail, [role=\"alert\"]",
+      "_legacySpecPhrasing": "Collateral exceeds Undertaking",
+      "_note2": "Spec used 'Collateral exceeds Undertaking' but the live AUT phrasing is the line above. Tighten the soft-check to match the canonical wording."
+    }
+  }
+}

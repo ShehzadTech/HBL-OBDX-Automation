@@ -1,0 +1,54 @@
+{
+  "activeTab": "Outward Guarantee Details",
+  "errors": [
+    {
+      "outerId": "BeneficiaryName3225099",
+      "text": "Beneficiary NamePlease Select                                                                                           "
+    },
+    {
+      "outerId": "oj-select-choice-BeneficiaryName3225099",
+      "text": "Beneficiary NamePlease Select"
+    },
+    {
+      "outerId": "ui-id-309",
+      "text": "Beneficiary NameSelect a value."
+    }
+  ],
+  "requiredFields": [
+    {
+      "id": "ApplicantName9506318",
+      "tag": "OJ-SELECT-ONE",
+      "label": "Applicant DetailsExisting customer"
+    },
+    {
+      "id": "FormofUndertaking6139672",
+      "tag": "OJ-SELECT-ONE",
+      "label": "22D"
+    },
+    {
+      "id": "SelectProduct7767315",
+      "tag": "OJ-SELECT-ONE",
+      "label": "22D"
+    },
+    {
+      "id": "PurposeofMessage8796355",
+      "tag": "OJ-SELECT-ONE",
+      "label": "22A"
+    },
+    {
+      "id": "ApplicableRules8154198",
+      "tag": "OJ-SELECT-ONE",
+      "label": "40C"
+    },
+    {
+      "id": "BeneficiaryName3225099",
+      "tag": "OJ-SELECT-ONE",
+      "label": "Beneficiary DetailsExistingNew"
+    },
+    {
+      "id": "advisingBankSwiftCode",
+      "tag": "OJ-INPUT-TEXT",
+      "label": null
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "scrapedAt": "2026-06-01",
+  "env": "http://172.20.3.113:7777",
+  "user": "corpmaker2",
+  "navigation": "Menu → Trade Finance → Bank Guarantee/Stand By LC → Outward Bank Guarantee/Stand By LC → Amend Outward Guarantee/Stand By LC (ui-id-143)",
+  "listing": {
+    "url": "?ojr=amend-guarantee-list;module=guarantee",
+    "heading": "Amend Outward Guarantee",
+    "buttons": ["Filters", "Download", "Manage Columns"],
+    "columns": [
+      "Guarantee Number",
+      "Customer Name",
+      "Applicant Name",
+      "Beneficiary Name",
+      "Customer Reference Number",
+      "Undertaking Amount",
+      "Equivalent Undertaking Amount",
+      "Transaction Type"
+    ],
+    "recordCount": 1,
+    "bgRefs": ["PK2GUIR211250504"],
+    "bgRefLinkExample": { "id": "GuaranteeNumber2637749", "text": "PK2GUIR211250504" }
+  },
+  "detail": {
+    "url": "?ojr=initiate-amend-bank-guarantee;module=guarantee",
+    "heading": "Initiate Outward Guarantee Amendment",
+    "tablistName": "Amend Bank Guarantee Screens",
+    "tabSelector": "a[title=\"Click here for {tab}\"]",
+    "tabs": [
+      "Outward Guarantee Details",
+      "Commitment Details",
+      "Presentation Terms & Conditions",
+      "Instructions",
+      "Delivery Details",
+      "Local Undertaking",
+      "Linkages",
+      "Attachments"
+    ],
+    "headerSummary": {
+      "guaranteeNumber": "PK2GUIR211250504",
+      "status": "ACTIVE",
+      "product": "Guarantee Issuance Reissuance upon receiving request",
+      "contractAmount": "£9,000.00",
+      "expiryDate": "8/3/2021"
+    }
+  },
+  "tab1OutwardGuaranteeDetails": {
+    "note": "Read-only summary view: Applicant, Beneficiary, Banks, Product, Purpose of Message. No directly editable inputs on this tab.",
+    "fields": [
+      "50 Applicant Name + Address + Country",
+      "Date of Application (read-only)",
+      "59A Beneficiary Name + Address + Country",
+      "51 Instructing Party Medium (SWIFT)",
+      "56A Advising Bank Address",
+      "57A Advising Through Bank",
+      "Product",
+      "22A Purpose of Message",
+      "39F Supplementary Information About Amount"
+    ]
+  },
+  "tab2CommitmentDetails": {
+    "editableFields": {
+      "customerReferenceNo": {
+        "input": "input#CustomerReferenceNumber8368570|input",
+        "wrapper": "oj-input-text#CustomerReferenceNumber8368570",
+        "ariaLabel": "Customer Reference No"
+      },
+      "undertakingAmount": {
+        "editTrigger": "a#show-undertakingAmt (title='Click here to edit Undertaking Amount')",
+        "modifyRadioset": "oj-radioset#undAmtDetails",
+        "increaseRadio": "input#incrAmt|rb (value=INCREASEAMOUNT)",
+        "decreaseRadio": "input#dcrAmt|rb (value=DECREASEAMOUNT)",
+        "byLabel": "Increase Amount By / Decrease Amount By (the actual amount input appears after picking a radio)"
+      }
+    },
+    "displayOnlyFields": [
+      "Effective Date",
+      "48D Transfer Indicator",
+      "71D Charges (pre-populated value, no inline edit found)",
+      "45L Underlying Transaction Details (pre-populated, no inline edit found)",
+      "44J Governing Law and/or Place of Jurisdiction",
+      "48B Demand Indicator"
+    ],
+    "note": "Per TC sheet these fields are supposed to be amendable. In this build they appear as display-only with no Edit toggle. May require a different entry (FSD-specific) or a build update. Mark TCs editing these as fixme until inline-edit surface is found."
+  },
+  "tab4Instructions": {
+    "editableFields": {
+      "expiryType":         { "combo": "oj-select-one#expiryType" },
+      "guaranteeExpiryDate": { "input": "input#guaranteeExpiryDate|input", "required": true },
+      "senderToReceiverInformation": { "textarea": "textarea#senderToReceiverInformation|input", "wrapper": "oj-text-area#senderToReceiverInformation" },
+      "specialInstruction":  { "textarea": "textarea#specialInstruction|input", "wrapper": "oj-text-area#specialInstruction" }
+    },
+    "radioGroups": [
+      "Liability Schedule (Yes / No)",
+      "Liability Change Basis (Event Base / Time Base)"
+    ],
+    "autoExtensionFields": {
+      "note": "23F Period, 78 Non-Extension Notification, 26E Notification Period, 31S Final Expiry — all show '-' in display mode; editable affordance not captured (likely behind Edit toggles like Undertaking Amount on Tab 2).",
+      "displayLabels": [
+        "23F Automatic Extension Period",
+        "78 Automatic Extension Non-Extension Notification",
+        "26E Automatic Extension Notification Period",
+        "31S Automatic Extension Final Expiry Date"
+      ]
+    }
+  },
+  "tab8Attachments": {
+    "uploadConstraints": {
+      "maxSizeMb": 5,
+      "supportedExtensions": [".JPEG", ".PNG", ".DOC", ".PDF", ".TXT"]
+    },
+    "termsCheckbox": {
+      "wrapper": "oj-checkboxset#AcceptTermsandConditions9226903",
+      "inner":   "input#ui-id-310|cb",
+      "ariaLabel": "I accept Terms and Conditions"
+    },
+    "submitButton": { "role": "button", "name": "Submit" }
+  },
+  "knownEnvLimitations": {
+    "onlyOneBgInAmendableList": "Only PK2GUIR211250504 visible. Both Outward BGs in this env (per other modules) cannot be tested here unless seeded.",
+    "expiryDateInPast": "8/3/2021 expiry on PK2GUIR211250504 is 4+ years past but BG shows status ACTIVE; same env quirk as Import LCs.",
+    "displayOnlyFieldsOnTab2": "TC sheet expects beneficiary, 45L, 71D, 44J, 48B, 48D to be editable but inline edit affordances were not surfaced in 2026-06-01 scrape. May be FSD-only behavior. Mark relevant TCs fixme."
+  }
+}

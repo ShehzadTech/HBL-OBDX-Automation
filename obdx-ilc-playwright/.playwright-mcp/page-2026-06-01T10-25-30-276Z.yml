@@ -1,0 +1,153 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e128]:
+    - link "Skip to main content" [ref=e763] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e130]:
+      - banner [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - generic "Toggle Menu" [ref=e764]:
+                - button "Open Menu" [ref=e765] [cursor=pointer]:
+                  - generic [ref=e139]: 
+              - link "Open Dashboard" [ref=e766] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e767]
+            - generic "Search Transaction" [ref=e768]:
+              - generic [ref=e148]: 
+              - combobox "Search Transaction" [ref=e769]:
+                - textbox "Search Transaction" [ref=e770]:
+                  - /placeholder: Search
+            - generic [ref=e151]:
+              - generic "99+" [ref=e771]:
+                - button "99+" [ref=e772] [cursor=pointer]:
+                  - generic [ref=e157]:
+                    - text: 
+                    - generic [ref=e158]: 99+
+              - button "corpmaker2" [ref=e773] [cursor=pointer]:
+                - generic [ref=e162]:
+                  - img "corpmaker2" [ref=e774]:
+                    - generic [ref=e167]: CM
+                  - text:  
+          - generic [ref=e172]:
+            - generic "Back" [ref=e777]:
+              - button "Back" [ref=e778] [cursor=pointer]:
+                - generic [ref=e779]:
+                  - generic [ref=e781]: 
+                  - generic [ref=e782]: Back
+            - generic [ref=e173]:
+              - heading "Initiate Outward Guarantee Amendment" [level=1] [ref=e962]
+              - generic [ref=e963]: GOODCARE PLC | P000168
+      - main [ref=e183]:
+        - generic [ref=e971]:
+          - generic [ref=e974]:
+            - generic [ref=e976]:
+              - generic [ref=e979]: Guarantee Number
+              - text: PK2GUIR211250504
+              - generic [ref=e980]: ACTIVE
+            - generic [ref=e982]:
+              - generic [ref=e985]: Product
+              - text: Guarantee Issuance Reissuance upon receiving request
+            - generic [ref=e987]:
+              - generic [ref=e990]: Contract Amount
+              - text: £9,000.00
+            - generic [ref=e992]:
+              - generic [ref=e995]: Expiry Date
+              - text: 8/3/2021
+          - generic [ref=e998]:
+            - generic [ref=e1003]:
+              - text: 
+              - tablist "Amend Bank Guarantee Screens" [ref=e1006]:
+                - tab " Outward Guarantee Details" [ref=e1007] [cursor=pointer]:
+                  - generic [ref=e1008]: 
+                  - generic [ref=e1010]: Outward Guarantee Details
+                - tab " Commitment Details" [selected] [ref=e1011] [cursor=pointer]:
+                  - generic [ref=e1012]: 
+                  - generic [ref=e1014]: Commitment Details
+                - tab " Presentation Terms & Conditions" [ref=e1015] [cursor=pointer]:
+                  - generic [ref=e1016]: 
+                  - generic [ref=e1018]: Presentation Terms & Conditions
+                - tab " Instructions" [ref=e1019] [cursor=pointer]:
+                  - generic [ref=e1020]: 
+                  - generic [ref=e1022]: Instructions
+                - tab " Delivery Details" [ref=e1023] [cursor=pointer]:
+                  - generic [ref=e1024]: 
+                  - generic [ref=e1026]: Delivery Details
+                - tab " Local Undertaking" [ref=e1027] [cursor=pointer]:
+                  - generic [ref=e1028]: 
+                  - generic [ref=e1030]: Local Undertaking
+                - tab " Linkages" [ref=e1031] [cursor=pointer]:
+                  - generic [ref=e1032]: 
+                  - generic [ref=e1034]: Linkages
+                - tab " Attachments" [ref=e1035] [cursor=pointer]:
+                  - generic [ref=e1036]: 
+                  - generic [ref=e1038]: Attachments
+              - text: 
+            - generic [ref=e1040]:
+              - generic [ref=e1043]: Commitment Details
+              - generic [ref=e1181]:
+                - generic [ref=e1182]:
+                  - generic [ref=e1186]:
+                    - generic [ref=e1189]: Customer Reference No
+                    - textbox "Customer Reference No" [ref=e1190]:
+                      - /placeholder: ""
+                  - generic [ref=e1191]:
+                    - generic [ref=e1192]:
+                      - generic [ref=e1193]: 32B
+                      - generic [ref=e1197]: Undertaking Amount
+                      - link "Click here to edit Undertaking Amount" [ref=e1199] [cursor=pointer]:
+                        - /url: "#"
+                        - text: Edit
+                    - generic [ref=e1251]:
+                      - heading "Modify" [level=4] [ref=e1252]
+                      - radiogroup [ref=e1254]:
+                        - generic [ref=e1255]:
+                          - generic [ref=e1256]:
+                            - generic [ref=e1257]:
+                              - text: 
+                              - radio "Increase Amount" [checked] [ref=e1258]
+                            - generic [ref=e1261]: Increase Amount
+                          - generic [ref=e1262]:
+                            - generic [ref=e1263]:
+                              - text: 
+                              - radio "Decrease Amount" [ref=e1264]
+                            - generic [ref=e1267]: Decrease Amount
+                      - generic [ref=e1271]: Increase Amount By
+                - generic [ref=e1201]:
+                  - generic [ref=e1202]:
+                    - generic [ref=e1206]: Effective Date
+                    - generic [ref=e1208]: 5/5/2021
+                  - generic [ref=e1209]: 48D
+                  - generic [ref=e1210]:
+                    - generic [ref=e1214]: Transfer Indicator
+                    - generic [ref=e1216]: "No"
+                - generic [ref=e1217]:
+                  - generic [ref=e1218]:
+                    - generic [ref=e1219]: 71D
+                    - generic [ref=e1220]:
+                      - generic [ref=e1224]: Charges
+                      - generic [ref=e1226]: dfdfdf
+                  - generic [ref=e1227]:
+                    - generic [ref=e1228]: 45L
+                    - generic [ref=e1229]:
+                      - generic [ref=e1233]: Underlying Transaction Details
+                      - generic [ref=e1235]: dfdf dfdgfgf
+                - generic [ref=e1236]:
+                  - generic [ref=e1237]:
+                    - generic [ref=e1238]: 44J
+                    - generic [ref=e1243]: Governing Law and/or Place of Jurisdiction
+                  - generic [ref=e1244]:
+                    - generic [ref=e1245]: 48B
+                    - generic [ref=e1250]: Demand Indicator
+              - generic [ref=e1163]:
+                - button "Next" [ref=e1165] [cursor=pointer]:
+                  - generic [ref=e1167]: Next
+                - button "Cancel" [ref=e1169] [cursor=pointer]:
+                  - generic [ref=e1171]: Cancel
+                - button "Back" [ref=e1173] [cursor=pointer]:
+                  - generic [ref=e1175]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

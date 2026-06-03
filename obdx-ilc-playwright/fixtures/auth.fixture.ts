@@ -14,14 +14,19 @@
  *   loggedInDashboardSg — DashboardPage logged in as the SG-entity maker
  *                        (corpmaker3). Use for @sg-only tests that depend
  *                        on SG-customised field rendering.
+ *   loggedInCheckerSession — Separate browser context + page + DashboardPage
+ *                        + ApprovalQueuePage logged in as the AE Checker
+ *                        (corpchecker2). Use for Maker→Checker flows where
+ *                        both users need to act in the same test.
  *
  * The login fixtures run the login flow on every test (no storageState
  * caching yet — easy upgrade later if runs get slow).
  */
 
-import { test as base } from '@playwright/test';
+import { test as base, Browser, BrowserContext, Page } from '@playwright/test';
 import { LoginPage }              from '@pages/common/LoginPage';
 import { DashboardPage }          from '@pages/common/DashboardPage';
+import { ApprovalQueuePage }      from '@pages/common/ApprovalQueuePage';
 import { ImportLcFlowPage }       from '@pages/trade-finance/ImportLcFlowPage';
 import { AmendImportLcFlowPage }  from '@pages/trade-finance/AmendImportLcFlowPage';
 import { ViewImportLcFlowPage }   from '@pages/trade-finance/ViewImportLcFlowPage';
@@ -45,9 +50,22 @@ type PageFixtures = {
   viewOutwardBgFlowPage: ViewOutwardBgFlowPage;
 };
 
+/**
+ * Checker-side bundle: lives in a SEPARATE BrowserContext so the Maker
+ * (default `page` fixture) and the Checker can coexist within a single
+ * test. The fixture cleans up the context after `use`.
+ */
+export type CheckerSession = {
+  context: BrowserContext;
+  page:    Page;
+  dashboard: DashboardPage;
+  approvalQueue: ApprovalQueuePage;
+};
+
 type StateFixtures = {
   loggedInDashboard: DashboardPage;
   loggedInDashboardSg: DashboardPage;
+  loggedInCheckerSession: CheckerSession;
 };
 
 export const test = base.extend<PageFixtures & StateFixtures>({
@@ -109,6 +127,26 @@ export const test = base.extend<PageFixtures & StateFixtures>({
     await lp.login(LC_TEST_DATA.sgUsername, LC_TEST_DATA.sgPassword);
     await dp.waitForDashboard();
     await use(dp);
+  },
+
+  /**
+   * Spins up a SECOND browser context, logs in as the AE Checker
+   * (corpchecker2 / Admin@120 by default), and exposes the dashboard +
+   * ApprovalQueuePage on that context. The context is torn down after the
+   * test. Use this in Maker/Checker tests where the Maker uses the default
+   * `page` and the Checker uses `loggedInCheckerSession.page`.
+   */
+  loggedInCheckerSession: async ({ browser }: { browser: Browser }, use) => {
+    const ctx = await browser.newContext();
+    const checkerPage = await ctx.newPage();
+    const lp = new LoginPage(checkerPage);
+    const dp = new DashboardPage(checkerPage);
+    const aq = new ApprovalQueuePage(checkerPage);
+    await lp.navigate();
+    await lp.login(LC_TEST_DATA.checkerUsername, LC_TEST_DATA.checkerPassword);
+    await dp.waitForDashboard();
+    await use({ context: ctx, page: checkerPage, dashboard: dp, approvalQueue: aq });
+    await ctx.close();
   },
 });
 

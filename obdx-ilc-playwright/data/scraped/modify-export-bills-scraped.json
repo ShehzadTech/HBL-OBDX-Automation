@@ -1,0 +1,74 @@
+{
+  "scrapedAt": "2026-06-02",
+  "env": "http://172.20.3.113:7777",
+  "user": "corpmaker2",
+  "navigation": "Menu → Trade Finance → Letter Of Credit → Export Letter of Credit → Update Export LC Bills",
+  "menuNote": "The TC sheet calls this 'Modify Bill'; the live menu label is 'Update Export LC Bills'. Page title is 'Modify Bill' (listing) / 'Modify Bills' (form).",
+  "listing": {
+    "url": "?ojr=modify-bills;module=bills",
+    "heading": "Modify Bill",
+    "relatedPartySelect": { "wrapperInput": "input[id^=\"ExporterName\"][id$=\"|input\"]", "filterInput": "input[id^=\"oj-searchselect-filter-ExporterName\"][id$=\"|input\"] (placeholder 'All Parties')" },
+    "searchLink": { "role": "link", "name": "Search", "note": "present, but the grid auto-populates on navigation (26 records) without clicking it" },
+    "filterInput": "input#filter|input (the 'Filter' textbox above the grid)",
+    "table": "oj-table#enquiry-table",
+    "buttons": ["Filters", "Download", "Manage Columns"],
+    "columns": ["Bill Reference Number", "Exporter Name", "Importer Name", "Released Against", "Transaction Date", "Bill Amount", "Equivalent Amount"],
+    "recordCount": 26,
+    "billRefLink": { "class": "form-button-link", "idPattern": "session-scoped", "matchBy": "link text == Bill Reference Number" },
+    "tcRefNote": "TC-MEXB-002 references PK2ESUC221106501 — NOT present in this env. Live refs are PK2ISLA2211080xx (sight) and PK2IUL12211065xx (usance). Tests open the first row / a real ref.",
+    "sampleRefs": ["PK2ISLA221108007", "PK2IUL1221106550", "PK2IUL1221106556"]
+  },
+  "detail": {
+    "url": "?ojr=modify-bill-initiate;module=bills",
+    "heading": "Modify Bills",
+    "trackerContainer": "#modifyBillInitiateTracker (holds the wizard Next/Back/Submit buttons)",
+    "tablistName": "Initiate Screens",
+    "tabSelector": "a[title=\"Click here for {tab}\"]",
+    "tabs": ["Discount", "Forex Deals", "Attachments"],
+    "chargesTabAbsent": "NO Charges tab in this build (TC-MEXB-008 holds even on the AE default entity, not only SG/UAE).",
+    "headerSummary": { "fields": ["Party Name", "Export Bill Reference No.", "status (Active)", "Product Name", "Outstanding Amount"], "links": ["View Bill Details", "More Information (a[id^=\"MoreInformation\"])"] },
+    "wizardNav": "Tabs advance via Next / Back buttons inside #modifyBillInitiateTracker. The Attachments tab content lazy-renders — reach it by clicking Next through the wizard (a direct tab-anchor click can show an empty panel momentarily)."
+  },
+  "tab1Discount": {
+    "displayFields": ["Operation Type (e.g. ADVANCE)"],
+    "eligibilityGate": "For the reachable bill the tab shows: 'This application is not eligible for discounting, please contact bank for further details.' No discount inputs render.",
+    "expectedFieldsForEligibleBill": ["Apply for Discounting (Yes/No)", "Discounting Reference", "Financing Amount", "Fetch Interest button", "Interest Rate", "Interest Amount", "Reset button", "Interest Rate slider"],
+    "scrapeOutcome": "NOT CAPTURED — no discount-eligible bill in this env. TC-MEXB-004/005/006/N01 + BS-001/004 are fixme'd pending an eligible (USANCE/acceptance) bill."
+  },
+  "tab2ForexDeals": {
+    "scrapeOutcome": "Tab renders EMPTY for the reachable bill — no Deal Reference Number / Exchange Rate / Linked Amount fields and no 'Link Forex Deal' / Add affordance. TC-MEXB-007/N02 + BS-002 fixme'd pending an FX-linkable bill."
+  },
+  "tab3Attachments": {
+    "dragDrop": { "button": "role=button name='Add Files. Drag and Drop. Select or drop files here.'", "fileInput": "hidden until the button is clicked → opens a native file chooser (use filechooser / setInputFiles)" },
+    "uploadConstraints": { "maxSizeMb": 5, "supportedExtensions": [".JPEG", ".PNG", ".DOC", ".PDF", ".TXT"] },
+    "fileRowAfterSelect": {
+      "documentCategory": "oj-select-one[id^=\"doc_category\"] (pre-filled, e.g. NOPASS…)",
+      "documentType": "oj-select-one[id^=\"docType\"] (pre-filled, e.g. TESTING)",
+      "remarks": "remarks textbox",
+      "uploadButton": "button 'Upload' (must click to attach)",
+      "deleteAll": "button 'Delete All'"
+    },
+    "standardInstructionsCheckbox": { "wrapper": "oj-checkboxset[id^=\"StandardInstructions\"]", "inner": "input[type=checkbox] (id session-scoped ui-id-NNN|cb)", "aria": "Standard  Instructions", "visibleLink": "Kindly go through all the Standard Instructions" },
+    "specialInstructions": { "wrapper": "oj-text-area[id^=\"SpecialInstructions\"]", "input": "textarea[id^=\"SpecialInstructions\"][id$=\"|input\"]" },
+    "termsCheckbox": { "wrapper": "oj-checkboxset[id^=\"AcceptTermsandConditions\"]", "inner": "input[type=checkbox] (id session-scoped ui-id-NNN|cb)", "aria": "I accept Terms and Conditions", "visibleLink": "I accept the Terms & Conditions" },
+    "submitButton": { "container": "#modifyBillInitiateTracker", "name": "Submit", "enableRule": "Submit is DISABLED until a file is uploaded (drag-drop → pick file → Upload) AND both Standard Instructions + T&C are ticked. The attachment upload itself counts as the captured modification." }
+  },
+  "review": {
+    "url": "?ojr=review-modify-bills;module=bills",
+    "heading": "Modify Bills",
+    "perSectionEditLinks": 3,
+    "commitButton": { "role": "button", "name": "Confirm" },
+    "note": "Submit → Review renders 3 per-section Edit links + a Confirm button. Did NOT click Confirm during scrape (avoided posting a real modify against the draft)."
+  },
+  "knownEnvLimitations": {
+    "stuckDraftBill": "Every clicked listing row opened the SAME in-progress draft (Export Bill Ref ILC34970438621SG-CLM001, INCOMING CLEAN SIGHT BILLS UNDER LC ON PAYMENT, Outstanding £40,000). The form does not reflect the clicked row — a pre-existing modify draft is being resumed. Open a clean bill only after discarding that draft.",
+    "noDiscountEligibleBill": "All reachable bills are sight/ADVANCE and 'not eligible for discounting'. Discount-tab automation needs a USANCE/acceptance bill to be seeded.",
+    "emptyForexTab": "Forex Deals tab exposes no fields for the reachable bill.",
+    "deepLinkLogsOut": "Navigating directly to ?ojr=modify-bills logs the SPA out — always reach the flow via the hamburger menu walk."
+  },
+  "tcExercisability": {
+    "runnable": ["TC-MEXB-001 nav+columns", "TC-MEXB-002 filter", "TC-MEXB-003 open form (Discount active)", "TC-MEXB-008 Charges tab absent", "TC-MEXB-009 upload", "TC-MEXB-010 Standard Instructions", "TC-MEXB-011 T&C", "TC-MEXB-N03 Submit disabled w/o change", "TC-MEXB-012 Review + Edit links", "TC-MEXB-013 Confirm", "TC-MEXBBS-003 attach + submit + confirm"],
+    "fixme_needEligibleOrFxBill": ["TC-MEXB-004", "TC-MEXB-005", "TC-MEXB-006", "TC-MEXB-N01", "TC-MEXB-007", "TC-MEXB-N02", "TC-MEXBBS-001", "TC-MEXBBS-002", "TC-MEXBBS-004"]
+  },
+  "fixturesCreated": ["fixtures/attachments/modify_bill_support.pdf (459-byte valid PDF, used by TC-MEXB-009 / BS-003)"]
+}

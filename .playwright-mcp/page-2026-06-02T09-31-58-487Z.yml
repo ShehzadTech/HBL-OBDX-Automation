@@ -1,0 +1,87 @@
+- generic [ref=e1]:
+  - generic [ref=e93]:
+    - link "Skip to main content" [ref=e674] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e95]:
+      - banner [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e1293]:
+            - generic [ref=e1294]:
+              - generic "Toggle Menu" [ref=e1295]:
+                - button "Open Menu" [ref=e1296] [cursor=pointer]:
+                  - generic [ref=e1299]: 
+              - link "Open Dashboard" [ref=e1301] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e1302]
+            - generic "Search Transaction" [ref=e1306]:
+              - generic [ref=e1308]: 
+              - combobox "Search Transaction" [ref=e1309]:
+                - textbox "Search Transaction" [ref=e1310]:
+                  - /placeholder: Search
+            - generic [ref=e1311]:
+              - generic "99+" [ref=e1313]:
+                - button "99+" [ref=e1314] [cursor=pointer]:
+                  - generic [ref=e1317]:
+                    - text: 
+                    - generic [ref=e1318]: 99+
+              - button "corpmaker2" [ref=e1321] [cursor=pointer]:
+                - generic [ref=e1322]:
+                  - img "corpmaker2" [ref=e1324]:
+                    - generic [ref=e1327]: CM
+                  - text:  
+          - generic [ref=e137]:
+            - generic [ref=e686]:
+              - generic "Back" [ref=e688]:
+                - button "Back" [ref=e689] [cursor=pointer]:
+                  - generic [ref=e690]:
+                    - generic [ref=e692]: 
+                    - generic [ref=e693]: Back
+              - button "View Bill Details" [ref=e1171] [cursor=pointer]:
+                - generic [ref=e1173]: View Bill Details
+            - generic [ref=e138]:
+              - heading "Modify Bills" [level=1] [ref=e1174]
+              - generic [ref=e1291]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e148]:
+        - generic [ref=e1181]:
+          - generic [ref=e1185]:
+            - generic [ref=e1188]:
+              - generic [ref=e1192]: Party Name
+              - generic [ref=e1292]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW
+            - generic [ref=e1194]:
+              - generic [ref=e1199]: Export Bill Reference No.
+              - text: ILC34970438621SG-CLM001
+              - generic [ref=e1200]: Active
+            - generic [ref=e1202]:
+              - generic [ref=e1207]: Product Name
+              - text: INCOMING CLEAN SIGHT BILLS UNDER LC ON PAYMENT
+            - generic [ref=e1209]:
+              - generic [ref=e1214]: Outstanding Amount
+              - text: £40,000.00
+            - link "More Information" [ref=e1216] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e1217]:
+            - generic [ref=e1332]:
+              - text: 
+              - tablist "Initiate Screens" [ref=e1335]:
+                - tab " Discount" [ref=e1336] [cursor=pointer]:
+                  - generic [ref=e1337]: 
+                  - generic [ref=e1339]: Discount
+                - tab " Forex Deals" [active] [selected] [ref=e1340] [cursor=pointer]:
+                  - generic [ref=e1341]: 
+                  - generic [ref=e1343]: Forex Deals
+                - tab " Attachments" [ref=e1344] [cursor=pointer]:
+                  - generic [ref=e1345]: 
+                  - generic [ref=e1347]: Attachments
+              - text: 
+            - generic [ref=e1278]:
+              - button "Next" [ref=e1280] [cursor=pointer]:
+                - generic [ref=e1282]: Next
+              - button "Cancel" [ref=e1284] [cursor=pointer]:
+                - generic [ref=e1286]: Cancel
+              - button "Back" [ref=e1288] [cursor=pointer]:
+                - generic [ref=e1290]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

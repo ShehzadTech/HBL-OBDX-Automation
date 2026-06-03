@@ -1,0 +1,159 @@
+- generic [ref=e1]:
+  - generic [ref=e129]:
+    - link "Skip to main content" [ref=e737] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e131]:
+      - banner [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e1852]:
+            - generic [ref=e1853]:
+              - generic "Toggle Menu" [ref=e1854]:
+                - button "Open Menu" [ref=e1855] [cursor=pointer]:
+                  - generic [ref=e1858]: 
+              - link "Open Dashboard" [ref=e1860] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e1861]
+            - generic "Search Transaction" [ref=e1865]:
+              - generic [ref=e1867]: 
+              - combobox "Search Transaction" [ref=e1868]:
+                - textbox "Search Transaction" [ref=e1869]:
+                  - /placeholder: Search
+            - generic [ref=e1870]:
+              - generic "99+" [ref=e1872]:
+                - button "99+" [ref=e1873] [cursor=pointer]:
+                  - generic [ref=e1876]:
+                    - text: 
+                    - generic [ref=e1877]: 99+
+              - button "corpmaker2" [ref=e1880] [cursor=pointer]:
+                - generic [ref=e1881]:
+                  - img "corpmaker2" [ref=e1883]:
+                    - generic [ref=e1886]: CM
+                  - text:  
+          - generic [ref=e173]:
+            - generic "Back" [ref=e751]:
+              - button "Back" [ref=e752] [cursor=pointer]:
+                - generic [ref=e753]:
+                  - generic [ref=e755]: 
+                  - generic [ref=e756]: Back
+            - generic [ref=e174]:
+              - heading "Amend Transfer Letter Of Credit" [level=1] [ref=e758]
+              - generic [ref=e1343]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e184]:
+        - generic [ref=e1238]:
+          - generic [ref=e1240]:
+            - generic [ref=e1241]:
+              - generic [ref=e1246]:
+                - generic [ref=e1253]:
+                  - generic [ref=e1256]: LC Reference No.
+                  - textbox "LC Reference No." [ref=e1258]
+                - generic [ref=e1265]: ACTIVE
+              - generic [ref=e1270]:
+                - generic [ref=e1273]: Parent LC Number
+                - textbox "Parent LC Number" [ref=e1275]
+              - generic [ref=e1280]:
+                - generic [ref=e1283]: Product
+                - textbox "Product" [ref=e1285]
+              - generic [ref=e1290]:
+                - generic [ref=e1293]: Date of Issue
+                - textbox "Date of Issue" [ref=e1295]
+            - link "More Information" [ref=e1296] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e1891]:
+            - text: 
+            - tablist "Initiate LC Screens" [ref=e1894]:
+              - tab " LC Details" [ref=e1895] [cursor=pointer]:
+                - generic [ref=e1896]: 
+                - generic [ref=e1898]: LC Details
+              - tab " Goods and Shipment Details" [ref=e1899] [cursor=pointer]:
+                - generic [ref=e1900]: 
+                - generic [ref=e1902]: Goods and Shipment Details
+              - tab " Documents and Conditions" [ref=e1903] [cursor=pointer]:
+                - generic [ref=e1904]: 
+                - generic [ref=e1906]: Documents and Conditions
+              - tab " Instructions" [active] [selected] [ref=e1907] [cursor=pointer]:
+                - generic [ref=e1908]: 
+                - generic [ref=e1910]: Instructions
+              - tab " Attachments" [ref=e1911] [cursor=pointer]:
+                - generic [ref=e1912]: 
+                - generic [ref=e1914]: Attachments
+            - text: 
+          - generic [ref=e1345]:
+            - generic [ref=e1924]:
+              - heading "Instructions" [level=2] [ref=e1927]
+              - generic "Instructions" [ref=e1929]:
+                - generic [ref=e1931]:
+                  - generic [ref=e1933]:
+                    - generic [ref=e1936]: Advising Bank
+                    - text: CITIGB2LXXX
+                  - generic [ref=e1938]: CITII BANK
+                  - generic [ref=e1940]: CITIGB2LXXX
+                  - generic [ref=e1942]:
+                    - generic [ref=e1945]: Advise Through Bank
+                    - generic [ref=e1946]: 49G
+                  - generic [ref=e1948]:
+                    - generic [ref=e1951]: Special Payment Conditions for Beneficiary
+                    - text: SPECIAL PAYMENT Conditions for Beneficiary FIELD
+                  - generic [ref=e1954]: 49H
+                  - generic [ref=e1956]:
+                    - generic [ref=e1959]: Special Payment Conditions for Bank Only
+                    - text: SPECIAL PAYMENT FOR BANK
+                  - generic [ref=e1962]: "49"
+                  - radiogroup "Confirmation Instructions" [ref=e1965]:
+                    - generic [ref=e1968]: Confirmation Instructions
+                    - generic [ref=e1969]:
+                      - generic [ref=e1970]:
+                        - generic [ref=e1971]:
+                          - text: 
+                          - radio "Confirm" [disabled] [ref=e1972]
+                        - generic [ref=e1975]: Confirm
+                      - generic [ref=e1976]:
+                        - generic [ref=e1977]:
+                          - text: 
+                          - radio "May Add" [disabled] [ref=e1978]
+                        - generic [ref=e1981]: May Add
+                      - generic [ref=e1982]:
+                        - generic [ref=e1983]:
+                          - text: 
+                          - radio "Without" [checked] [disabled] [ref=e1984]
+                        - generic [ref=e1987]: Without
+                  - generic [ref=e1990]: 72Z
+                  - generic [ref=e1994]:
+                    - generic [ref=e1997]: Sender to Receiver Information
+                    - textbox "Sender to Receiver Information" [ref=e1998]:
+                      - /placeholder: ""
+                  - generic [ref=e2002]: 71N
+                  - generic [ref=e2005]:
+                    - combobox "Amendment Charge Payable By" [ref=e2006]:
+                      - generic [ref=e2007]:
+                        - generic [ref=e2010]: Amendment Charge Payable By
+                        - generic [ref=e2011]: Beneficiary
+                      - generic [ref=e2012]: 
+                    - text: 
+                  - generic [ref=e2017]: 71D
+                  - generic [ref=e2019]:
+                    - generic [ref=e2022]: Charges
+                    - generic [ref=e2024]:
+                      - generic [ref=e2027]: Charges
+                      - textbox "Charges" [ref=e2028]:
+                        - /placeholder: ""
+                        - text: TestTestTestTestTestTestTestTestTestTestTestTestTestTestTestTestTestTestTesTestTestTestTestTestTestTestTestTestTestTestTestTestTestTestTestTestTestTesTestTestTestTestTestTestTestTestTestTestTestTestTestTestTest
+                  - generic [ref=e2032]: 78D
+                  - generic [ref=e2037]: Instructions to Intermediary Bank
+                  - generic [ref=e2039]:
+                    - generic [ref=e2042]: Special Instructions
+                    - generic [ref=e2044]:
+                      - generic [ref=e2047]: Special Instructions
+                      - textbox "Special Instructions" [ref=e2048]:
+                        - /placeholder: ""
+            - generic [ref=e1534]:
+              - button "Next" [ref=e1536] [cursor=pointer]:
+                - generic [ref=e1538]: Next
+              - button "Cancel" [ref=e1540] [cursor=pointer]:
+                - generic [ref=e1542]: Cancel
+              - button "Back" [ref=e1544] [cursor=pointer]:
+                - generic [ref=e1546]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

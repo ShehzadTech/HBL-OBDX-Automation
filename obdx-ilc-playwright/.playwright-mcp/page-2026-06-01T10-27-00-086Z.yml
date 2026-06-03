@@ -1,0 +1,192 @@
+- generic [ref=e1]:
+  - generic [ref=e128]:
+    - link "Skip to main content" [ref=e763] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e130]:
+      - banner [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - generic "Toggle Menu" [ref=e764]:
+                - button "Open Menu" [ref=e765] [cursor=pointer]:
+                  - generic [ref=e139]: 
+              - link "Open Dashboard" [ref=e766] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e767]
+            - generic "Search Transaction" [ref=e768]:
+              - generic [ref=e148]: 
+              - combobox "Search Transaction" [ref=e769]:
+                - textbox "Search Transaction" [ref=e770]:
+                  - /placeholder: Search
+            - generic [ref=e151]:
+              - generic "99+" [ref=e771]:
+                - button "99+" [ref=e772] [cursor=pointer]:
+                  - generic [ref=e157]:
+                    - text: 
+                    - generic [ref=e158]: 99+
+              - button "corpmaker2" [ref=e773] [cursor=pointer]:
+                - generic [ref=e162]:
+                  - img "corpmaker2" [ref=e774]:
+                    - generic [ref=e167]: CM
+                  - text:  
+          - generic [ref=e172]:
+            - generic "Back" [ref=e777]:
+              - button "Back" [ref=e778] [cursor=pointer]:
+                - generic [ref=e779]:
+                  - generic [ref=e781]: 
+                  - generic [ref=e782]: Back
+            - generic [ref=e173]:
+              - heading "Initiate Outward Guarantee Amendment" [level=1] [ref=e962]
+              - generic [ref=e963]: GOODCARE PLC | P000168
+      - main [ref=e183]:
+        - generic [ref=e971]:
+          - generic [ref=e974]:
+            - generic [ref=e976]:
+              - generic [ref=e979]: Guarantee Number
+              - text: PK2GUIR211250504
+              - generic [ref=e980]: ACTIVE
+            - generic [ref=e982]:
+              - generic [ref=e985]: Product
+              - text: Guarantee Issuance Reissuance upon receiving request
+            - generic [ref=e987]:
+              - generic [ref=e990]: Contract Amount
+              - text: £9,000.00
+            - generic [ref=e992]:
+              - generic [ref=e995]: Expiry Date
+              - text: 8/3/2021
+          - generic [ref=e998]:
+            - generic [ref=e1003]:
+              - text: 
+              - tablist "Amend Bank Guarantee Screens" [ref=e1006]:
+                - tab " Outward Guarantee Details" [ref=e1007] [cursor=pointer]:
+                  - generic [ref=e1008]: 
+                  - generic [ref=e1010]: Outward Guarantee Details
+                - tab " Commitment Details" [ref=e1011] [cursor=pointer]:
+                  - generic [ref=e1012]: 
+                  - generic [ref=e1014]: Commitment Details
+                - tab " Presentation Terms & Conditions" [ref=e1015] [cursor=pointer]:
+                  - generic [ref=e1016]: 
+                  - generic [ref=e1018]: Presentation Terms & Conditions
+                - tab " Instructions" [active] [selected] [ref=e1019] [cursor=pointer]:
+                  - generic [ref=e1020]: 
+                  - generic [ref=e1022]: Instructions
+                - tab " Delivery Details" [ref=e1023] [cursor=pointer]:
+                  - generic [ref=e1024]: 
+                  - generic [ref=e1026]: Delivery Details
+                - tab " Local Undertaking" [ref=e1027] [cursor=pointer]:
+                  - generic [ref=e1028]: 
+                  - generic [ref=e1030]: Local Undertaking
+                - tab " Linkages" [ref=e1031] [cursor=pointer]:
+                  - generic [ref=e1032]: 
+                  - generic [ref=e1034]: Linkages
+                - tab " Attachments" [ref=e1035] [cursor=pointer]:
+                  - generic [ref=e1036]: 
+                  - generic [ref=e1038]: Attachments
+              - text: 
+            - generic [ref=e1040]:
+              - generic [ref=e1043]: Instructions
+              - generic [ref=e1274]:
+                - generic [ref=e1275]:
+                  - generic [ref=e1276]:
+                    - text: 23B
+                    - generic [ref=e1277]:
+                      - generic [ref=e1281]: Expiry Type
+                      - generic [ref=e1283]:
+                        - combobox "Expiry Type" [ref=e1284]:
+                          - generic [ref=e1286]: Fixed
+                          - generic [ref=e1287]: 
+                        - text: 
+                  - generic [ref=e1289]:
+                    - text: 23B
+                    - generic [ref=e1290]:
+                      - generic [ref=e1294]: Guarantee Expiry Date
+                      - generic [ref=e1296]:
+                        - generic [ref=e1297]:
+                          - combobox "Guarantee Expiry Date" [ref=e1299]
+                          - generic [ref=e1300]:
+                            - generic "Select Date." [ref=e1301] [cursor=pointer]: 
+                            - generic [ref=e1302]: Press Key down or Key up for access to Calendar.
+                        - generic [ref=e1304]: Required
+                - generic [ref=e1305]:
+                  - generic [ref=e1306]: 23F
+                  - generic [ref=e1308]:
+                    - generic [ref=e1312]: Automatic Extension Period
+                    - generic [ref=e1314]: "-"
+                - generic [ref=e1315]:
+                  - generic [ref=e1316]:
+                    - generic [ref=e1317]: "78"
+                    - generic [ref=e1318]:
+                      - generic [ref=e1322]: Automatic Extension Non-Extension Notification
+                      - generic [ref=e1324]: "-"
+                  - generic [ref=e1325]:
+                    - generic [ref=e1326]: 26E
+                    - generic [ref=e1327]:
+                      - generic [ref=e1331]: Automatic Extension Notification Period
+                      - generic [ref=e1333]: "-"
+                    - generic [ref=e1334]: 31S
+                    - generic [ref=e1335]:
+                      - generic [ref=e1339]: Automatic Extension Final Expiry Date
+                      - generic [ref=e1341]: "-"
+                - generic [ref=e1343]:
+                  - generic [ref=e1347]: Liability Schedule Required
+                  - radiogroup "Liability Schedule Required" [ref=e1349]:
+                    - generic [ref=e1350]:
+                      - generic [ref=e1351]:
+                        - generic [ref=e1352]:
+                          - text: 
+                          - radio "Yes" [checked] [disabled] [ref=e1353]
+                        - generic [ref=e1356]: "Yes"
+                      - generic [ref=e1357]:
+                        - generic [ref=e1358]:
+                          - text: 
+                          - radio "No" [disabled] [ref=e1359]
+                        - generic [ref=e1362]: "No"
+                  - generic [ref=e1366]: Liability Change Basis
+                  - radiogroup [ref=e1368]:
+                    - generic [ref=e1369]:
+                      - generic [ref=e1370]:
+                        - generic [ref=e1371]:
+                          - text: 
+                          - radio "Event Base" [disabled] [ref=e1372]
+                        - generic [ref=e1375]: Event Base
+                      - generic [ref=e1376]:
+                        - generic [ref=e1377]:
+                          - text: 
+                          - radio "Time Base" [disabled] [ref=e1378]
+                        - generic [ref=e1381]: Time Base
+                - generic [ref=e1382]:
+                  - generic [ref=e1383]: 72Z
+                  - generic [ref=e1387]: Sender to Receiver Information
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: Sender to Receiver Information
+                - textbox "Sender to Receiver Information" [ref=e1393]:
+                  - /placeholder: ""
+                - generic [ref=e1399]:
+                  - generic [ref=e1403]: Special instruction
+                  - generic [ref=e1404]:
+                    - textbox "Special instruction" [ref=e1408]:
+                      - /placeholder: ""
+                    - generic [ref=e1409]:
+                      - generic [ref=e1412]: Standard Instructions
+                      - generic [ref=e1413]:
+                        - group "I have read all the Standard Instructions" [ref=e1415]:
+                          - generic [ref=e1418]:
+                            - text: 
+                            - checkbox "I have read all the Standard Instructions" [ref=e1419]
+                        - link "Kindly go through all the Standard Instructions" [ref=e1421] [cursor=pointer]:
+                          - /url: "#"
+              - generic [ref=e1163]:
+                - button "Next" [ref=e1165] [cursor=pointer]:
+                  - generic [ref=e1167]: Next
+                - button "Cancel" [ref=e1169] [cursor=pointer]:
+                  - generic [ref=e1171]: Cancel
+                - button "Back" [ref=e1173] [cursor=pointer]:
+                  - generic [ref=e1175]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

@@ -1,0 +1,189 @@
+- generic [ref=e1]:
+  - dialog [ref=e370]:
+    - generic [ref=e373]:
+      - button "" [active] [ref=e375] [cursor=pointer]:
+        - generic [ref=e378]: 
+      - group "[[nls.rootLabel]]" [ref=e379]:
+        - generic [ref=e380]:
+          - generic [ref=e382]: Menu
+          - generic [ref=e383]: selected
+        - menu "Menu" [ref=e384]:
+          - button "" [ref=e385] [cursor=pointer]
+          - menuitem "兩 Accounts" [ref=e386] [cursor=pointer]:
+            - generic [ref=e387]: 兩
+            - generic [ref=e388]: Accounts
+          - text:   
+          - menuitem " Payments" [ref=e389] [cursor=pointer]:
+            - generic [ref=e390]: 
+            - generic [ref=e391]: Payments
+          - button "" [ref=e392] [cursor=pointer]
+          - menuitem " Trade Finance" [ref=e393] [cursor=pointer]:
+            - generic [ref=e394]: 
+            - generic [ref=e395]: Trade Finance
+          - text:             
+          - button "" [ref=e396] [cursor=pointer]
+          - menuitem " Bill Payments" [ref=e397] [cursor=pointer]:
+            - generic [ref=e398]: 
+            - generic [ref=e399]: Bill Payments
+          - button "" [ref=e400] [cursor=pointer]
+          - menuitem " File Upload" [ref=e401] [cursor=pointer]:
+            - generic [ref=e402]: 
+            - generic [ref=e403]: File Upload
+          - button "" [ref=e404] [cursor=pointer]
+          - menuitem " Reports" [ref=e405] [cursor=pointer]:
+            - generic [ref=e406]: 
+            - generic [ref=e407]: Reports
+          - button "" [ref=e408] [cursor=pointer]
+          - menuitem " Service Requests" [ref=e409] [cursor=pointer]:
+            - generic [ref=e410]: 
+            - generic [ref=e411]: Service Requests
+          - button "" [ref=e412] [cursor=pointer]
+          - menuitem " Workflow Transactions" [ref=e413] [cursor=pointer]:
+            - generic [ref=e414]: 
+            - generic [ref=e415]: Workflow Transactions
+          - button "" [ref=e416] [cursor=pointer]
+          - menuitem " Account Settings" [ref=e417] [cursor=pointer]:
+            - generic [ref=e418]: 
+            - generic [ref=e419]: Account Settings
+          - text: 
+          - button "" [ref=e420] [cursor=pointer]
+          - menuitem " Mailbox" [ref=e421] [cursor=pointer]:
+            - generic [ref=e422]: 
+            - generic [ref=e423]: Mailbox
+          - menuitem " Logout" [ref=e424] [cursor=pointer]:
+            - generic [ref=e425]: 
+            - generic [ref=e426]: Logout
+        - generic [ref=e427]: Use arrow keys to expand and collapse.
+  - complementary "Messages" [ref=e464]:
+    - generic [ref=e467]:
+      - generic [ref=e468]:
+        - text: 
+        - generic [ref=e469]: System cannot process the request currently. Please try later.
+      - generic "Close" [ref=e472]:
+        - button "Close" [ref=e473] [cursor=pointer]:
+          - generic [ref=e474]:
+            - generic [ref=e476]: 
+            - generic [ref=e478]: Close
+  - generic [ref=e113]:
+    - link [ref=e428] [cursor=pointer]:
+      - /url: "#maincontent"
+      - text: Skip to main content
+    - generic [ref=e115]:
+      - banner [ref=e116]:
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - button [ref=e430] [cursor=pointer]:
+                - generic [ref=e124]: 
+              - link [ref=e431] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e432]
+            - generic [ref=e433]:
+              - generic [ref=e133]: 
+              - combobox [ref=e434]:
+                - textbox [ref=e435]:
+                  - /placeholder: Search
+            - generic [ref=e136]:
+              - button [ref=e437] [cursor=pointer]:
+                - generic [ref=e142]:
+                  - text: 
+                  - generic [ref=e143]: 99+
+              - button [ref=e438] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - img [ref=e439]:
+                    - generic [ref=e152]: CM
+                  - text:  
+          - generic [ref=e158]:
+            - heading [level=1] [ref=e440]: Overview
+            - button [ref=e442] [cursor=pointer]:
+              - generic [ref=e164]:
+                - generic [ref=e165]: Personalization Menu
+                - generic [ref=e166]: 
+      - main [ref=e168]:
+        - generic [ref=e178]:
+          - generic [ref=e193]:
+            - heading [level=2] [ref=e443]: Bulk File Upload
+            - generic [ref=e203]:
+              - generic [ref=e206]:
+                - combobox [ref=e444]:
+                  - generic [ref=e211]: Identifier
+                  - generic [ref=e213]: 
+                - text: 
+                - generic [ref=e216]: Required
+              - generic [ref=e219]:
+                - generic [ref=e223]: Upload
+                - generic [ref=e226] [cursor=pointer]:  Choose File
+            - button [ref=e445] [cursor=pointer]:
+              - generic [ref=e233]: Submit
+          - generic [ref=e240]:
+            - heading [level=2] [ref=e446]: Quick Links
+            - list [ref=e249]:
+              - listitem [ref=e250]:
+                - link [ref=e447] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e252]: Make Payment
+              - listitem [ref=e253]:
+                - link [ref=e448] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e255]: File Upload
+              - listitem [ref=e256]:
+                - link [ref=e449] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e258]: Uploaded Files Inquiry
+          - generic [ref=e263]:
+            - heading [level=2] [ref=e450]: Transactions
+            - generic [ref=e271]:
+              - generic [ref=e275]:
+                - text: 
+                - tablist [ref=e451]:
+                  - tab [selected] [ref=e452] [cursor=pointer]:
+                    - generic [ref=e281]: Pending For Approval
+                  - tab [ref=e453] [cursor=pointer]:
+                    - generic [ref=e284]: My Initiated List
+                  - tab [ref=e454] [cursor=pointer]:
+                    - generic [ref=e287]: Transaction Log
+                  - tab [ref=e455] [cursor=pointer]:
+                    - generic [ref=e290]: My Approved List
+                  - tab [ref=e456] [cursor=pointer]:
+                    - generic [ref=e293]: Modification Requested
+                - button [ref=e295] [cursor=pointer]:
+                  - generic [ref=e296]: 
+              - generic [ref=e300]:
+                - generic [ref=e303]:
+                  - generic [ref=e304]: All
+                  - generic [ref=e307]: "0"
+                - generic [ref=e310]:
+                  - generic [ref=e311]: Financial
+                  - generic [ref=e314]: "0"
+                - generic [ref=e317]:
+                  - generic [ref=e318]: Non Financial
+                  - generic [ref=e321]: "0"
+                - generic [ref=e324]:
+                  - generic [ref=e325]: Urgent
+                  - generic [ref=e328]: "0"
+              - generic [ref=e329]:
+                - toolbar [ref=e457]:
+                  - generic [ref=e332] [cursor=pointer]:
+                    - generic [ref=e335]: Financial
+                    - radio [checked] [ref=e458]
+                  - generic [ref=e337] [cursor=pointer]:
+                    - generic [ref=e340]: Non Financial
+                    - radio [ref=e459]
+                - generic [ref=e342]:
+                  - toolbar [ref=e343]:
+                    - generic [ref=e344] [cursor=pointer]:
+                      - generic [ref=e347]: 隷
+                      - radio [checked] [ref=e460]
+                    - generic [ref=e349] [cursor=pointer]:
+                      - generic [ref=e352]: 
+                      - radio [ref=e461]
+                  - link [ref=e462] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e356]: 
+              - application [ref=e463]:
+                - img [ref=e361]:
+                  - generic [ref=e367]: No data to display
+                - img [ref=e368]
+  - log [ref=e480]:
+    - generic [ref=e481]: Messages region has new messages. Press F6 to navigate to the most recent message region.
+    - generic [ref=e482]: Message category Error. System cannot process the request currently. Please try later.. Detail is not available.

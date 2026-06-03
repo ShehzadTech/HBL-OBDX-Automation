@@ -1,0 +1,192 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e96]:
+    - link "Skip to main content" [ref=e97] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e98]:
+      - banner [ref=e99]:
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - generic "Toggle Menu" [ref=e103]:
+                - button "Open Menu" [ref=e104] [cursor=pointer]:
+                  - generic [ref=e107]: 
+              - link "Open Dashboard" [ref=e109] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e110]
+            - generic "Search Transaction" [ref=e114]:
+              - generic [ref=e116]: 
+              - combobox "Search Transaction" [ref=e117]:
+                - textbox "Search Transaction" [ref=e118]:
+                  - /placeholder: Search
+            - generic [ref=e119]:
+              - generic "99+" [ref=e121]:
+                - button "99+" [ref=e122] [cursor=pointer]:
+                  - generic [ref=e125]:
+                    - text: 
+                    - generic [ref=e126]: 99+
+              - button "corpmaker2" [ref=e129] [cursor=pointer]:
+                - generic [ref=e130]:
+                  - img "corpmaker2" [ref=e132]:
+                    - generic [ref=e135]: CM
+                  - text:  
+          - generic [ref=e140]:
+            - generic "Back" [ref=e192]:
+              - button "Back" [ref=e193] [cursor=pointer]:
+                - generic [ref=e194]:
+                  - generic [ref=e196]: 
+                  - generic [ref=e197]: Back
+            - generic [ref=e141]:
+              - heading "Initiate Collection" [level=1] [ref=e198]
+              - generic [ref=e345]: JZNNZI ZO AZNZM ULI KZKVI YLCVH ZMW | P000168
+      - main [ref=e151]:
+        - generic [ref=e353]:
+          - generic [ref=e360]:
+            - text: 
+            - tablist "Initiate Screens" [ref=e363]:
+              - tab " Collection Details" [selected] [ref=e364] [cursor=pointer]:
+                - generic [ref=e365]: 
+                - generic [ref=e367]: Collection Details
+              - tab " Goods and Shipment Details" [ref=e368] [cursor=pointer]:
+                - generic [ref=e369]: 
+                - generic [ref=e371]: Goods and Shipment Details
+              - tab " Bank & Instructions" [ref=e372] [cursor=pointer]:
+                - generic [ref=e373]: 
+                - generic [ref=e375]: Bank & Instructions
+              - tab " Discount" [ref=e376] [cursor=pointer]:
+                - generic [ref=e377]: 
+                - generic [ref=e379]: Discount
+              - tab " Forex Deals" [ref=e380] [cursor=pointer]:
+                - generic [ref=e381]: 
+                - generic [ref=e383]: Forex Deals
+              - tab " Attachments" [ref=e384] [cursor=pointer]:
+                - generic [ref=e385]: 
+                - generic [ref=e387]: Attachments
+            - text: 
+          - generic [ref=e389]:
+            - generic [ref=e398]:
+              - heading "Collection Details" [level=2] [ref=e401]
+              - generic "Collection Details" [ref=e403]:
+                - generic [ref=e411]:
+                  - generic [ref=e412]:
+                    - combobox "Drawer Details" [ref=e413]:
+                      - generic [ref=e417]: Drawer Details
+                      - generic [ref=e419]: 
+                    - text: 
+                    - generic [ref=e422]: Required
+                  - radiogroup "Drawee Details" [ref=e423]:
+                    - generic [ref=e426]: Drawee Details
+                    - generic [ref=e427]:
+                      - generic [ref=e428]:
+                        - generic [ref=e429]:
+                          - text: 
+                          - radio "Existing" [checked] [ref=e430]
+                        - generic [ref=e433]: Existing
+                      - generic [ref=e434]:
+                        - generic [ref=e435]:
+                          - text: 
+                          - radio "New" [ref=e436]
+                        - generic [ref=e439]: New
+                  - generic [ref=e441]:
+                    - combobox "Drawee Name" [ref=e442]:
+                      - generic [ref=e446]: Drawee Name
+                      - generic [ref=e448]: 
+                    - text: 
+                    - generic [ref=e451]: Required
+                  - generic [ref=e453]:
+                    - generic [ref=e456]: Customer Reference Number
+                    - textbox "Customer Reference Number" [ref=e457]:
+                      - /placeholder: ""
+                  - radiogroup "Free Of Payment" [ref=e463]:
+                    - generic [ref=e466]: Free Of Payment
+                    - generic [ref=e467]:
+                      - generic [ref=e468]:
+                        - generic [ref=e469]:
+                          - text: 
+                          - radio "No" [checked] [ref=e470]
+                        - generic [ref=e473]: "No"
+                      - generic [ref=e474]:
+                        - generic [ref=e475]:
+                          - text: 
+                          - radio "Yes" [ref=e476]
+                        - generic [ref=e479]: "Yes"
+                  - radiogroup "Payment Type" [ref=e485]:
+                    - generic [ref=e488]: Payment Type
+                    - generic [ref=e489]:
+                      - generic [ref=e490]:
+                        - generic [ref=e491]:
+                          - text: 
+                          - radio "Sight" [checked] [ref=e492]
+                        - generic [ref=e495]: Sight
+                      - generic [ref=e496]:
+                        - generic [ref=e497]:
+                          - text: 
+                          - radio "Usance" [ref=e498]
+                        - generic [ref=e501]: Usance
+                      - generic [ref=e502]:
+                        - generic [ref=e503]:
+                          - text: 
+                          - radio "Multi Tenor" [ref=e504]
+                        - generic [ref=e507]: Multi Tenor
+                  - radiogroup "Direct Dispatch" [ref=e513]:
+                    - generic [ref=e516]: Direct Dispatch
+                    - generic [ref=e517]:
+                      - generic [ref=e518]:
+                        - generic [ref=e519]:
+                          - text: 
+                          - radio "Yes" [ref=e520]
+                        - generic [ref=e523]: "Yes"
+                      - generic [ref=e524]:
+                        - generic [ref=e525]:
+                          - text: 
+                          - radio "No" [ref=e526]
+                        - generic [ref=e529]: "No"
+                  - radiogroup "Document Attached" [ref=e535]:
+                    - generic [ref=e538]: Document Attached
+                    - generic [ref=e539]:
+                      - generic [ref=e540]:
+                        - generic [ref=e541]:
+                          - text: 
+                          - radio "Yes (Documentary)" [ref=e542]
+                        - generic [ref=e545]: Yes (Documentary)
+                      - generic [ref=e546]:
+                        - generic [ref=e547]:
+                          - text: 
+                          - radio "No (Clean)" [checked] [ref=e548]
+                        - generic [ref=e551]: No (Clean)
+                  - generic [ref=e553]:
+                    - combobox "Select Product" [ref=e554]:
+                      - generic [ref=e558]: Select Product
+                      - generic [ref=e560]: 
+                    - text: 
+                    - generic [ref=e563]: Required
+                  - generic [ref=e565]:
+                    - generic [ref=e568]: Tenor
+                    - textbox "Tenor" [disabled] [ref=e569]:
+                      - /placeholder: ""
+                      - text: "0"
+                  - generic [ref=e571]:
+                    - combobox "Base Date Description" [ref=e572]:
+                      - generic [ref=e576]: Base Date Description
+                      - generic [ref=e578]: 
+                    - text: 
+                  - generic [ref=e582]:
+                    - generic [ref=e583]:
+                      - generic [ref=e586]: Base Date
+                      - combobox "Base Date" [ref=e587]: 5/8/2026
+                    - generic [ref=e588]:
+                      - generic "Select Date." [ref=e589] [cursor=pointer]: 
+                      - generic [ref=e590]: Press Key down or Key up for access to Calendar.
+                  - generic [ref=e594]: Maturity Date
+                  - text: 5/8/2026
+            - generic [ref=e609]:
+              - button "Next" [ref=e611] [cursor=pointer]:
+                - generic [ref=e613]: Next
+              - button "Save as Draft" [ref=e615] [cursor=pointer]:
+                - generic [ref=e617]: Save as Draft
+              - button "Cancel" [ref=e619] [cursor=pointer]:
+                - generic [ref=e621]: Cancel
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                 

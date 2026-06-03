@@ -1,0 +1,92 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e93]:
+    - link "Skip to main content" [ref=e674] [cursor=pointer]:
+      - /url: "#maincontent"
+    - generic [ref=e95]:
+      - banner [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - generic "Toggle Menu" [ref=e675]:
+                - button "Open Menu" [ref=e676] [cursor=pointer]:
+                  - generic [ref=e104]: 
+              - link "Open Dashboard" [ref=e677] [cursor=pointer]:
+                - /url: "#"
+                - img "Open Dashboard" [ref=e678]
+            - generic "Search Transaction" [ref=e679]:
+              - generic [ref=e113]: 
+              - combobox "Search Transaction" [ref=e680]:
+                - textbox "Search Transaction" [ref=e681]:
+                  - /placeholder: Search
+            - generic [ref=e116]:
+              - generic "99+" [ref=e682]:
+                - button "99+" [ref=e683] [cursor=pointer]:
+                  - generic [ref=e122]:
+                    - text: 
+                    - generic [ref=e123]: 99+
+              - button "corpmaker2" [ref=e684] [cursor=pointer]:
+                - generic [ref=e127]:
+                  - img "corpmaker2" [ref=e685]:
+                    - generic [ref=e132]: CM
+                  - text:  
+          - generic [ref=e137]:
+            - generic [ref=e686]:
+              - generic "Back" [ref=e688]:
+                - button "Back" [ref=e689] [cursor=pointer]:
+                  - generic [ref=e690]:
+                    - generic [ref=e692]: 
+                    - generic [ref=e693]: Back
+              - button "View Bill Details" [ref=e1171] [cursor=pointer]:
+                - generic [ref=e1173]: View Bill Details
+            - heading "Modify Bills" [level=1] [ref=e1174]
+      - main [ref=e148]:
+        - generic [ref=e1181]:
+          - generic [ref=e1185]:
+            - generic [ref=e1192]: Party Name
+            - generic [ref=e1194]:
+              - generic [ref=e1199]: Export Bill Reference No.
+              - text: ILC34970438621SG-CLM001
+              - generic [ref=e1200]: Active
+            - generic [ref=e1202]:
+              - generic [ref=e1207]: Product Name
+              - text: INCOMING CLEAN SIGHT BILLS UNDER LC ON PAYMENT
+            - generic [ref=e1209]:
+              - generic [ref=e1214]: Outstanding Amount
+              - text: £40,000.00
+            - link "More Information" [ref=e1216] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e1217]:
+            - generic [ref=e1224]:
+              - text: 
+              - tablist "Initiate Screens" [ref=e1227]:
+                - tab " Discount" [selected] [ref=e1228] [cursor=pointer]:
+                  - generic [ref=e1229]: 
+                  - generic [ref=e1231]: Discount
+                - tab " Forex Deals" [ref=e1232] [cursor=pointer]:
+                  - generic [ref=e1233]: 
+                  - generic [ref=e1235]: Forex Deals
+                - tab " Attachments" [ref=e1236] [cursor=pointer]:
+                  - generic [ref=e1237]: 
+                  - generic [ref=e1239]: Attachments
+              - text: 
+            - generic [ref=e1241]:
+              - generic [ref=e1251]:
+                - heading "Discount" [level=2] [ref=e1254]
+                - generic "Discount" [ref=e1256]:
+                  - generic [ref=e1263]:
+                    - generic [ref=e1264]:
+                      - generic [ref=e1267]: Operation Type
+                      - text: PAYMENT
+                    - generic [ref=e1275]: This application is not eligible for discounting, please contact bank for further details.
+              - generic [ref=e1278]:
+                - button "Next" [disabled] [ref=e1280]:
+                  - generic [ref=e1282]: Next
+                - button "Cancel" [ref=e1284] [cursor=pointer]:
+                  - generic [ref=e1286]: Cancel
+                - button "Back" [ref=e1288] [cursor=pointer]:
+                  - generic [ref=e1290]: Back
+      - contentinfo:
+        - generic:
+          - generic:
+            - log
+  - text:    兩                                

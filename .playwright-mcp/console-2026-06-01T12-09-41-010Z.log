@@ -1,0 +1,180 @@
+[    1687ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-common/user/v1/me?locale=en:0
+[    1696ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://172.20.3.113:7777/digx-common/lovlookup/cz/v1/lovlookup/OTP_TIMER/OTP_TIMER?locale=en:0
+[    2332ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://172.20.3.113:7777/home.html?ojr=login-form-main%3Bmodule%3Dlogin:0
+[    2477ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:184:63)
+[   12523ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://172.20.3.113:7777/digx-infra/login/v1/login?locale=en:0
+[  120238ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:172:71)
+[  121184ms] Error: Cannot find module './corporateDashboard/recent-payments/loader.js'
+    at webpackContextResolve (http://172.20.3.113:7777/js/components_file-upload_file-input_loader_js-components_origination_add-zip-code_loader_js-fra-fc5e9e.bundle.js:294:11)
+    at webpackContext (http://172.20.3.113:7777/js/components_file-upload_file-input_loader_js-components_origination_add-zip-code_loader_js-fra-fc5e9e.bundle.js:289:11)
+    at Module.getComponent (webpack-internal:///./modules/widgets.js:8:12)
+    at eval (webpack-internal:///./framework/js/utils.js:136:23)
+[  142760ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://172.20.3.113:7777/digx-common/account/v1/accounts?locale=en:0
+[  142810ms] TypeError: Cannot read properties of undefined (reading 'forEach')
+    at setData (webpack-internal:///./components/widgets/corporateDashboard/account-financial-summary/account-financial-summary.js:91:27)
+    at eval (webpack-internal:///./components/widgets/corporateDashboard/account-financial-summary/account-financial-summary.js:261:13)
+[  153486ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-common/user/v1/me/party?locale=en:0
+[  153492ms] TypeError: Cannot read properties of undefined (reading 'fatcaCheckRequired')
+    at eval (webpack-internal:///./extensions/components/core/dashboard/dashboard.js:676:48)
+[  171289ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-common/user/v1/me/party?locale=en:0
+[  207978ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/tradeproducts/bankguarantees/GUIS?type=CONVENTIONAL&locale=en:0
+[  208052ms] TypeError: Cannot read properties of undefined (reading 'currencies')
+    at eval (webpack-internal:///./extensions/components/guarantee/initiate-amend-bank-guarantee/hooks.js:958:64)
+[  208052ms] TypeError: Cannot read properties of undefined (reading 'currencies')
+    at eval (webpack-internal:///./extensions/components/guarantee/initiate-amend-bank-guarantee/hooks.js:461:68)
+[  221706ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/directDispatch/E49E9E8511BFE8D2D9F71EDFCF20069DD4D113A67BC3F5?locale=en:0
+[  221729ms] TypeError: Cannot read properties of undefined (reading 'collateralPercentage')
+    at eval (webpack-internal:///./extensions/components/guarantee/initiate-amend-bank-guarantee/hooks.js:387:43)
+[  221730ms] TypeError: Cannot read properties of undefined (reading 'collateralPercentage')
+    at eval (webpack-internal:///./extensions/components/guarantee/initiate-amend-bank-guarantee/hooks.js:387:43)
+[  535132ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/tradeproducts/bankguarantees/GUIS?type=CONVENTIONAL&locale=en:0
+[  630110ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/bankguarantees/?categoryType=CONVENTIONAL&locale=en:0
+[  630217ms] TypeError: Unable to process binding "if: function(){return ko.utils.unwrapObservable(guaranteeDetails.type) !=='INWARD' }"
+Message: Cannot read properties of undefined (reading 'type')
+    at if (eval at parseBindingsString (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js), <anonymous>:3:105)
+    at e (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:79:141)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:82:48)
+    at a.o.l (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:108:74)
+    at e.yd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:359)
+    at e.zd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:45)
+    at e.ha (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:58:384)
+    at a.o.a.$ (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:56:147)
+    at init (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:108:49)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:94)
+[  630218ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/tradeBicCodes?q=%7B%22criteria%22%3A%5B%7B%22operand%22%3A%22swiftCode%22%2C%22operator%22%3A%22EQUALS%22%2C%22value%22%3A%5Bnull%5D%7D%5D%7D&locale=en:0
+[  630267ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at eval (webpack-internal:///./extensions/components/guarantee/view-amend-guarantee/hooks.js:1124:39)
+[  630363ms] TypeError: Unable to process binding "_ojCustomElement: function () {
+            const isComposite = ojcustomelementRegistry.isComposite(name);
+            const isVComponent = ojcustomelementRegistry.isVComponent(name);
+            return { skipThrottling: isComposite || isVComponent };
+          }"
+Message: Unable to process binding "_ojCustomElement: function () {
+            const isComposite = ojcustomelementRegistry.isComposite(name);
+            const isVComponent = ojcustomelementRegistry.isVComponent(name);
+            return { skipThrottling: isComposite || isVComponent };
+          }"
+Message: Unable to process binding "if: function(){return $component.guaranteeDetails.applicantContractReferenceNo && $component.bgAmendmentDetails.applicantContractReferenceNo }"
+Message: Cannot read properties of undefined (reading 'applicantContractReferenceNo')
+    at if (eval at parseBindingsString (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js), <anonymous>:3:90)
+    at a.o.l (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:108:74)
+    at e.yd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:359)
+    at e.zd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:45)
+    at e.ha (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:58:384)
+    at a.o.a.$ (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:56:147)
+    at init (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:108:49)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:94)
+    at Object.G (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:45:458)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:75)
+[  630364ms] TypeError: Unable to process binding "text: function(){return $parent.formatter.getDomFormatter.formatDate($component.guaranteeDetails.issueDate) }"
+Message: Cannot read properties of undefined (reading 'issueDate')
+    at text (eval at parseBindingsString (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js), <anonymous>:3:137)
+    at update (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:115:138)
+    at a.$.l (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:379)
+    at e.yd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:359)
+    at e.zd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:45)
+    at e.ha (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:58:384)
+    at a.o.a.$ (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:56:147)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:366)
+    at Object.D (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:15:52)
+    at p (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:82:408)
+[  630374ms] TypeError: Unable to process binding "_ojCustomElement: function () {
+            const isComposite = ojcustomelementRegistry.isComposite(name);
+            const isVComponent = ojcustomelementRegistry.isVComponent(name);
+            return { skipThrottling: isComposite || isVComponent };
+          }"
+Message: Unable to process binding "ifnot: function(){return $component.mode()==='EDIT'|| $component.mode()==='CREATE' }"
+Message: Unable to process binding "text: function(){return $component.guaranteeDetails.confirmationInstruction }"
+Message: Cannot read properties of undefined (reading 'confirmationInstruction')
+    at text (eval at parseBindingsString (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js), <anonymous>:3:92)
+    at e (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:79:141)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:82:48)
+    at update (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:115:138)
+    at a.$.l (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:379)
+    at e.yd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:359)
+    at e.zd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:45)
+    at e.ha (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:58:384)
+    at a.o.a.$ (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:56:147)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:366)
+[  630375ms] TypeError: Unable to process binding "text: function(){return $component.guaranteeDetails.docPresentationInstruction }"
+Message: Cannot read properties of undefined (reading 'docPresentationInstruction')
+    at text (eval at parseBindingsString (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js), <anonymous>:3:92)
+    at update (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:115:138)
+    at a.$.l (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:379)
+    at e.yd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:359)
+    at e.zd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:45)
+    at e.ha (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:58:384)
+    at a.o.a.$ (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:56:147)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:366)
+    at Object.D (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:15:52)
+    at p (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:82:408)
+[  630376ms] TypeError: Unable to process binding "_ojCustomElement: function () {
+            const isComposite = ojcustomelementRegistry.isComposite(name);
+            const isVComponent = ojcustomelementRegistry.isVComponent(name);
+            return { skipThrottling: isComposite || isVComponent };
+          }"
+Message: Unable to process binding "text: function(){return $parent.domUtil.format($component.nls.labels.prevValueLabel,{prevValueLabel:$component.guaranteeDetails.orignalUndertaking}) }"
+Message: Cannot read properties of undefined (reading 'orignalUndertaking')
+    at text (eval at parseBindingsString (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js), <anonymous>:3:168)
+    at update (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:115:138)
+    at a.$.l (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:379)
+    at e.yd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:359)
+    at e.zd (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:59:45)
+    at e.ha (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:58:384)
+    at a.o.a.$ (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:56:147)
+    at eval (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:83:366)
+    at Object.D (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:15:52)
+    at p (webpack-internal:///./node_modules/knockout/build/output/knockout-latest.js:82:408)
+[53934316ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ http://172.20.3.113:7777/static/fonts/OracleSans_W_Ltf2a2dc711b34a1d61967.woff2:0
+[53938464ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ http://172.20.3.113:7777/static/fonts/OracleSans_W_Ltf416ef6c694bf4f2df1d.woff:0
+[72813518ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-common/user/v1/me/party?locale=en:0
+[72813544ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/tradeEnumerations/currencies?locale=en:0
+[72813616ms] TypeError: Cannot read properties of undefined (reading '0')
+    at eval (webpack-internal:///./extensions/components/letter-of-credit/view-import-lc-common/hooks.js:193:55)
+[72813571ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://172.20.3.113:7777/digx-common/user/v1/me/party/relations?locale=en:0
+[72817128ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-common/user/v1/me?locale=en:0
+[72817937ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://172.20.3.113:7777/home.html?ojr=login-form-main%3Bmodule%3Dlogin:0
+[72818240ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:184:63)
+[72866611ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:172:71)
+[72867892ms] Error: Cannot find module './corporateDashboard/recent-payments/loader.js'
+    at webpackContextResolve (http://172.20.3.113:7777/js/components_file-upload_file-input_loader_js-components_origination_add-zip-code_loader_js-fra-fc5e9e.bundle.js:294:11)
+    at webpackContext (http://172.20.3.113:7777/js/components_file-upload_file-input_loader_js-components_origination_add-zip-code_loader_js-fra-fc5e9e.bundle.js:289:11)
+    at Module.getComponent (webpack-internal:///./modules/widgets.js:8:12)
+    at eval (webpack-internal:///./framework/js/utils.js:136:23)
+[72921844ms] TypeError: Cannot read properties of undefined (reading 'periodIndicator')
+    at eval (webpack-internal:///./extensions/components/letter-of-credit/view-lc/hooks.js:609:62)
+[78605713ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/letterofcredits/ILC34970496526SG/amendments?transactionType=CONVENTIONAL&branchId=3497&locale=en:0
+[78607588ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-common/user/v1/me?locale=en:0
+[78609601ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://172.20.3.113:7777/home.html?ojr=login-form-main%3Bmodule%3Dlogin:0
+[78609871ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:184:63)
+[83132534ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:172:71)
+[83137637ms] Error: Cannot find module './corporateDashboard/recent-payments/loader.js'
+    at webpackContextResolve (http://172.20.3.113:7777/js/components_file-upload_file-input_loader_js-components_origination_add-zip-code_loader_js-fra-fc5e9e.bundle.js:294:11)
+    at webpackContext (http://172.20.3.113:7777/js/components_file-upload_file-input_loader_js-components_origination_add-zip-code_loader_js-fra-fc5e9e.bundle.js:289:11)
+    at Module.getComponent (webpack-internal:///./modules/widgets.js:8:12)
+    at eval (webpack-internal:///./framework/js/utils.js:136:23)
+[83190867ms] TypeError: BaseService.getInstance is not a function
+    at new LcLookupModel (webpack-internal:///./components/trade-finance/lc-lookup/model.js:26:39)
+    at Object.eval (webpack-internal:///./components/trade-finance/lc-lookup/model.js:94:12)
+    at eval (webpack-internal:///./components/trade-finance/lc-lookup/model.js:96:4)
+    at ./components/trade-finance/lc-lookup/model.js (http://172.20.3.113:7777/js/components_trade-finance_add-additional-condition_loader_js-components_trade-finance_add-clau-3d202f.bundle.js:1314:1)
+    at __webpack_require__ (http://172.20.3.113:7777/js/runtime~main.bundle.js:36:33)
+    at fn (http://172.20.3.113:7777/js/runtime~main.bundle.js:340:21)
+    at eval (webpack-internal:///./components/trade-finance/lc-lookup/lc-lookup.js:9:5)
+    at ./components/trade-finance/lc-lookup/lc-lookup.js (http://172.20.3.113:7777/js/components_trade-finance_add-additional-condition_loader_js-components_trade-finance_add-clau-3d202f.bundle.js:1300:1)
+    at __webpack_require__ (http://172.20.3.113:7777/js/runtime~main.bundle.js:36:33)
+    at fn (http://172.20.3.113:7777/js/runtime~main.bundle.js:340:21)
+[85967771ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/collections?locale=en:0
+[85968290ms] Object
+[88608394ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-tradefinance/tradefinance/v1/collections?locale=en:0
+[88609975ms] Object
+[88613279ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://172.20.3.113:7777/digx-common/user/v1/me?locale=en:0
+[88615375ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://172.20.3.113:7777/home.html?ojr=login-form-main%3Bmodule%3Dlogin:0
+[88615691ms] TypeError: Cannot read properties of null (reading 'style')
+    at eval (webpack-internal:///./components/login/oracle-live/oracle-live.js:184:63)
